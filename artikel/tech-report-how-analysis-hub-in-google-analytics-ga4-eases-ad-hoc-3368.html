@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: How Analysis Hub in Google Analytics GA4 Eases Ad-Hoc Analysis Workflows</title>
+    <meta name="description" content="In a recent development, analysts are demanding analytic tools deliver features that make fast, ad-hoc analysis easier to do. Google has worked to make its">
+    <meta name="keywords" content="tech, analysis, google, analytics, eases, workflows">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews3/artikel/tech-report-how-analysis-hub-in-google-analytics-ga4-eases-ad-hoc-3368.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Tech Report: How Analysis Hub in Google Analytics GA4 Eases Ad-Hoc Analysis Workflows">
+    <meta property="og:description" content="In a recent development, analysts are demanding analytic tools deliver features that make fast, ad-hoc analysis easier to do. Google has worked to make its">
+    <meta property="og:image" content="https://www.cmswire.com/-/media/5229a388f1774cab8136cd55967a6804.ashx?mw=1200">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews3/artikel/tech-report-how-analysis-hub-in-google-analytics-ga4-eases-ad-hoc-3368.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-28T22:23:03+07:00">
+    <meta name="pubdate" content="2021-03-19T00:27:59+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: How Analysis Hub in Google Analytics GA4 Eases Ad-Hoc Analysis Workflows", "image": ["https://www.cmswire.com/-/media/5229a388f1774cab8136cd55967a6804.ashx?mw=1200"], "datePublished": "2021-03-19T00:27:59+07:00", "dateModified": "2026-12-28T22:23:03+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews3/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews3/artikel/tech-report-how-analysis-hub-in-google-analytics-ga4-eases-ad-hoc-3368.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews3/"}, {"@type": "ListItem", "position": 2, "name": "AI & Tech", "item": "https://slametalbarkah.github.io/allnews3/category-ai-tech.html"}, {"@type": "ListItem", "position": 3, "name": "Tech Report: How Analysis Hub in Google Analytics GA4 Eases Ad-Hoc Analysis Workflows", "item": "https://slametalbarkah.github.io/allnews3/artikel/tech-report-how-analysis-hub-in-google-analytics-ga4-eases-ad-hoc-3368.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Tech Report: How Analysis Hub in Google Analytics GA4 Eases Ad-Hoc Analysis Work?", "acceptedAnswer": {"@type": "Answer", "text": "In a recent development, analysts are demanding analytic tools deliver features that make fast, ad-hoc analysis easier to do. Google has worked to make its latest version of Google Analytics, GA4, deliver ad-hoc insights faster through its analysis hub. The analysis hub relies on templates designed "}}, {"@type": "Question", "name": "What are the key details about Tech Report: How Analysis Hub in Google Analytics GA4 Eases Ad-Hoc Analysis Work?", "acceptedAnswer": {"@type": "Answer", "text": "According to recent reports, the Analysis Hub was introduced as an exclusive feature to Google Analytics 360. It was added as a menu feature in Google Analytics 4 to better arrange reports."}}]}</script>
+    <meta property="article:section" content="AI &amp; Tech">
+    <meta property="article:published_time" content="2021-03-19T00:27:59+07:00">
+    <meta property="article:modified_time" content="2026-12-28T22:23:03+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: How Analysis Hub in Google Analytics GA4 Eases Ad-Hoc Analysis Workflows">
+    <meta name="twitter:description" content="In a recent development, analysts are demanding analytic tools deliver features that make fast, ad-hoc analysis easier to do. Google has worked to make its">
+    <meta name="twitter:image" content="https://www.cmswire.com/-/media/5229a388f1774cab8136cd55967a6804.ashx?mw=1200">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ai-tech.html" class="cat-badge">AI & Tech</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: How Analysis Hub in Google Analytics GA4 Eases Ad-Hoc Analysis Workflows</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 <time datetime="2021-03-19T00:27:59+07:00">19 Mar 2021, 00:27 (2111 days ago)</time> &bull; ⏱️ 3 min read (640 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Tech Report: How Analysis Hub in Google Analytics GA4 Eases Ad-Hoc Analysis Workflows%20https://slametalbarkah.github.io/allnews3/artikel/tech-report-how-analysis-hub-in-google-analytics-ga4-eases-ad-hoc-3368.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Tech Report: How Analysis Hub in Google Analytics GA4 Eases Ad-Hoc Analysis Workflows&url=https://slametalbarkah.github.io/allnews3/artikel/tech-report-how-analysis-hub-in-google-analytics-ga4-eases-ad-hoc-3368.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>In a recent development, analysts are demanding analytic tools deliver features that make fast, ad-hoc analysis easier to do.</li><li style='margin-bottom:6px;'>According to recent reports, the Analysis Hub was introduced as an exclusive feature to Google Analytics 360.</li><li style='margin-bottom:6px;'>Industry observers note that to understand why we need the analysis hub, just look at the templates in the hub.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-3368"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-3368"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-3368"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Tech Report: How Analysis Hub in Google Analytics GA4 Eases Ad-Hoc Analysis Workflows" loading="lazy" src="https://www.cmswire.com/-/media/5229a388f1774cab8136cd55967a6804.ashx?mw=1200" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-3368">In a recent development, analysts are demanding analytic tools deliver features that make fast, ad-hoc analysis easier to do. Google has worked to make its latest version of Google Analytics, GA4, deliver ad-hoc insights faster through its analysis hub. The analysis hub relies on templates designed for ad hoc analysis, giving analysts a central location to find analysis and to decide what visualization should appear for stakeholders.</p>
+<p>According to recent reports, the Analysis Hub was introduced as an exclusive feature to Google Analytics 360. It was added as a menu feature in Google Analytics 4 to better arrange reports.</p>
+<p>Industry observers note that to understand why we need the analysis hub, just look at the templates in the hub. Google Analytics owners will see many familiar choices. The templates are the specialty reports that appeared in the previous versions of Google Analytics — path analysis, funnel and cohort analysis, which I explained in an earlier post. These reports were introduced well after the launch of Google Analytics.</p>
+<p>Although the reports usually required only a few drop-downs to access, the menu promptly grew longer to accommodate all the reporting features. Thus Google's objective with GA4 was to streamline account menus. Grouping the ad-hoc reporting makes searching for and finding reports less overwhelming and more intuitive, especially as users access accounts from smart devices as well as a standard computer.</p>
+<p>Related Article: Upcoming Data Import for Google Analytics GA4 Is a Workflow Boon.</p>
+<p>Industry observers note that the templates can be accessed through the Analysis Hub. To start, analysts navigate to the Analysis section of the main menu, then click Analysis Hub.</p>
+<p>Sources indicate that what appears is a selection of three columns: variable, tab setting and exploration. Each one of these has a different function to help create the desired final report.</p>
+<p>Recent findings suggest that the first column is the variable column. The variable column provides a place to set the dimension, metrics and segments for the desired report. Users can set the date range as well as name their dimensions. Two months of data is retained as a default.</p>
+<p id="sec-mid-3368">Sources indicate that the next column, Tab Settings, provides data visualization. The selection is the data visualization choices most familiar to analyst exist, such as bar charts, time series, and pie charts.</p>
+<p>In a recent development, you also have a section for selecting the cohort, funnel, segment overlap, or path analysis templates. A pre-selected visualization template can be used. The six selections are basic: a table, scatterplot, bar graph, line graph, donut graph and a geomap.</p>
+<p>According to recent reports, the last section, Exploration, is the end visual (or report). It displays what will be the final output. The report appears on tabs, allowing a side-by-side comparison between the templates. This is helpful in deciding what to use within the report on an ongoing basis.</p>
+<p>The base exploration template is a bar chart. Exploration helps analysts promptly explore how changes in the analytics data impact what the reporting would look like. Consumers can visualize data in a tabular graph, and apply filters and segments as needed.</p>
+<p>The Analysis hub templates can enhance a number of standard requests, such as anomaly detection. Because Google added data import feature — which I wrote about here — you now have an opportunity to explore how such ad-hoc analysis appear with additional data alongside GA4-collected data.</p>
+<p>Overall, Analysis Hubs give analysts a fresh feature to handle stakeholder what-if requests a bit faster.</p>
+<p>Learn how you can join our contributor community.</p>
+<p id="sec-end-3368">It has been revealed that pierre DeBois is the founder and CEO of Zimana, an analytics services firm that helps organizations achieve improvements in marketing, website development, and business operations. Zimana has provided analysis services using Google Analytics, R Programming, Python, JavaScript and other technologies where data and metrics abide.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="tech-report-how-to-set-up-google-analytics-on-your-website-3391.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: How to set up Google Analytics on your website</a></li><li><a href="tech-report-seo-google-analytics-webmaster-tools-improve-search-r-2207.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: SEO: Google Analytics, Webmaster Tools Improve Search Rank</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b327ed55a114f0a80951af9569f62de&amp;url=https%3a%2f%2fwww.cmswire.com%2fdigital-marketing%2fhow-analysis-hub-in-google-analytics-ga4-eases-ad-hoc-analysis-workflows%2f&amp;c=14855253098089412223&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="breaking-travel-ecommerce-advances-with-lufthansa-group-airlinesf-7521.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #7521. Breaking: Travel eCommerce advances with Lufthansa Grou</a></div>
+        <div><a href="commerceco-recap-google-ads-smart-bidding-explained-2353.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #2353. CommerceCo Recap: Google Ads Smart Bidding Explained &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="tech-report-google-analytics-set-up-checklist-for-ecommerce-8476.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #8476. Tech Report: Google Analytics Set-up Checklist for Ecommerce
+        </a>
+        
+        <a href="tech-report-how-to-set-up-google-analytics-on-your-website-3391.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3391. Tech Report: How to set up Google Analytics on your website
+        </a>
+        
+        <a href="tech-report-seo-google-analytics-webmaster-tools-improve-search-r-2207.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #2207. Tech Report: SEO: Google Analytics, Webmaster Tools Improve Search Rank
+        </a>
+        
+        <a href="latest-update-decile-launches-first-ecommerce-analytics-and-activ-8475.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #8475. Latest Update: Decile Launches First Ecommerce Analytics and Activation MCP, Bringing Customer Intelligence Directly into AI Workflows
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="openai-anthropic-face-ai-safety-allegations-as-7-researchers-flag-8568.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8568. OpenAI, Anthropic face AI safety allegations as 7 researchers flag concerns over model releases and safeguards</a></li><li style="margin-bottom:5px;"><a href="merchants-expect-ai-agents-to-capture-13-of-digital-sales-by-2028-8376.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8376. Merchants Expect AI Agents to Capture 13% of Digital Sales by 2028</a></li><li style="margin-bottom:5px;"><a href="tech-report-bloom-energy-vs-vistra-which-energy-stock-is-a-better-6831.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6831. Tech Report: Bloom Energy vs. Vistra: Which Energy Stock Is a Better Buy for 2027?</a></li><li style="margin-bottom:5px;"><a href="bloom-energy-vs-vistra-which-energy-stock-is-a-better-buy-for-202-6823.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6823. Bloom Energy vs. Vistra: Which Energy Stock Is a Better Buy for 2027?</a></li><li style="margin-bottom:5px;"><a href="in-2027-space-agencies-are-preparing-for-space-exploration-that-p-7383.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7383. In 2027, space agencies are preparing for space exploration that prioritizes people</a></li><li style="margin-bottom:5px;"><a href="tech-report-inside-the-classroom-and-out-ai-climate-change-and-mo-6982.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6982. Tech Report: Inside the classroom and out: AI, climate change and money shaped education news in 2026</a></li><li style="margin-bottom:5px;"><a href="breaking-crypto-faces-a-trust-crisis-after-a-devastating-2026-8190.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8190. Breaking: Crypto Faces A Trust Crisis After A Devastating 2026</a></li><li style="margin-bottom:5px;"><a href="latest-update-bessents-irs-car-break-has-a-600-problem-6633.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6633. Latest Update: Bessent’s IRS car break has a $600 problem</a></li><li style="margin-bottom:5px;"><a href="selling-the-second-car-in-retirement-what-happens-to-the-policy-t-6719.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6719. Selling the Second Car in Retirement: What Happens to the Policy, the Discount and the Bill</a></li><li style="margin-bottom:5px;"><a href="tech-report-4-legend-of-zelda-characters-that-need-to-be-in-the-2-7768.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #7768. Tech Report: 4 Legend of Zelda Characters That Need to Be in the 2027 Movie</a></li><li style="margin-bottom:5px;"><a href="industry-news-giants-vs-lions-odds-prediction-monday-night-footba-6386.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6386. Industry News: Giants vs. Lions odds, prediction, Monday Night Football: Use Kalshi promo code CBSSPORTS55 for $55 bonus</a></li><li style="margin-bottom:5px;"><a href="latest-update-army-vs-virginia-tech-prediction-top-picks-best-bet-6385.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #6385. Latest Update: Army vs Virginia Tech Prediction, Top Picks &amp; Best Bets Today: College Football Military Bowl</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
