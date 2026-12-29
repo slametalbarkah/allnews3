@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5 cloud design patterns to create resilient applications</title>
+    <meta name="description" content="When it comes to technology, failure isn’t a matter of ‘if,’ but ‘when.’ Explore these cloud design patterns and best practices to soften the blow. Rapid g">
+    <meta name="keywords" content="cloud, design, patterns, create, resilient, applications">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews3/artikel/5-cloud-design-patterns-to-create-resilient-applications-17548.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="5 cloud design patterns to create resilient applications">
+    <meta property="og:description" content="When it comes to technology, failure isn’t a matter of ‘if,’ but ‘when.’ Explore these cloud design patterns and best practices to soften the blow. Rapid g">
+    <meta property="og:image" content="https://imgproxy.divecdn.com/c8WsfT4WZlHJ5K0mLVafYUchO9a9CHD_23cy82xss7o/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9UZWNoVGFyZ2V0X2Jsb2ctaGVhZGVyMnguanBn.webp">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews3/artikel/5-cloud-design-patterns-to-create-resilient-applications-17548.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-30T00:49:45+07:00">
+    <meta name="pubdate" content="2025-04-07T20:00:00+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "5 cloud design patterns to create resilient applications", "image": ["https://imgproxy.divecdn.com/c8WsfT4WZlHJ5K0mLVafYUchO9a9CHD_23cy82xss7o/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9UZWNoVGFyZ2V0X2Jsb2ctaGVhZGVyMnguanBn.webp"], "datePublished": "2025-04-07T20:00:00+07:00", "dateModified": "2026-12-30T00:49:45+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews3/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews3/artikel/5-cloud-design-patterns-to-create-resilient-applications-17548.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews3/"}, {"@type": "ListItem", "position": 2, "name": "AI & Tech", "item": "https://slametalbarkah.github.io/allnews3/category-ai-tech.html"}, {"@type": "ListItem", "position": 3, "name": "5 cloud design patterns to create resilient applications", "item": "https://slametalbarkah.github.io/allnews3/artikel/5-cloud-design-patterns-to-create-resilient-applications-17548.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding 5 cloud design patterns to create resilient applications?", "acceptedAnswer": {"@type": "Answer", "text": "When it comes to technology, failure isn’t a matter of ‘if,’ but ‘when.’ Explore these cloud design patterns and best practices to soften the blow."}}, {"@type": "Question", "name": "What are the key details about 5 cloud design patterns to create resilient applications?", "acceptedAnswer": {"@type": "Answer", "text": "Rapid growth is a blessing and a curse for any application. It provides both increased revenue and increased technical challenges. To mitigate these challenges, developers should consider cloud design patterns."}}]}</script>
+    <meta property="article:section" content="AI &amp; Tech">
+    <meta property="article:published_time" content="2025-04-07T20:00:00+07:00">
+    <meta property="article:modified_time" content="2026-12-30T00:49:45+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="5 cloud design patterns to create resilient applications">
+    <meta name="twitter:description" content="When it comes to technology, failure isn’t a matter of ‘if,’ but ‘when.’ Explore these cloud design patterns and best practices to soften the blow. Rapid g">
+    <meta name="twitter:image" content="https://imgproxy.divecdn.com/c8WsfT4WZlHJ5K0mLVafYUchO9a9CHD_23cy82xss7o/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9UZWNoVGFyZ2V0X2Jsb2ctaGVhZGVyMnguanBn.webp">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ai-tech.html" class="cat-badge">AI & Tech</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>5 cloud design patterns to create resilient applications</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 <time datetime="2025-04-07T20:00:00+07:00">07 Apr 2025, 20:00 (631 days ago)</time> &bull; ⏱️ 10 min read (1961 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=5 cloud design patterns to create resilient applications%20https://slametalbarkah.github.io/allnews3/artikel/5-cloud-design-patterns-to-create-resilient-applications-17548.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=5 cloud design patterns to create resilient applications&url=https://slametalbarkah.github.io/allnews3/artikel/5-cloud-design-patterns-to-create-resilient-applications-17548.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>When it comes to technology, failure isn’t a matter of ‘if,’ but ‘when.’ Explore these cloud design patterns and best practices to soften the blow.</li><li style='margin-bottom:6px;'>Rapid growth is a blessing and a curse for any application.</li><li style='margin-bottom:6px;'>Design patterns that govern cloud-based applications aren't always discussed until companies reach a certain scale.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-17548"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-17548"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-17548"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="5 cloud design patterns to create resilient applications" loading="lazy" src="https://imgproxy.divecdn.com/c8WsfT4WZlHJ5K0mLVafYUchO9a9CHD_23cy82xss7o/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9UZWNoVGFyZ2V0X2Jsb2ctaGVhZGVyMnguanBn.webp" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-17548">When it comes to technology, failure isn’t a matter of ‘if,’ but ‘when.’ Explore these cloud design patterns and best practices to soften the blow.</p>
+<p>Rapid growth is a blessing and a curse for any application. It provides both increased revenue and increased technical challenges. To mitigate these challenges, developers should consider cloud design patterns.</p>
+<p>Design patterns that govern cloud-based applications aren't always discussed until companies reach a certain scale. While there are countless design patterns to choose from, one of the biggest challenges is dealing with scale when it becomes necessary. To better scale workloads, several design patterns can make any cloud-based application more fault-tolerant and resistant to problems from increased traffic.</p>
+<p>Review these five cloud design patterns to help developers better handle unexpected increases in throughput:.</p>
+<p>Also, learn about various best practices to build resilient applications.</p>
+<p>Named after the partitions of a ship that help isolate flooding, the bulkhead pattern prevents a single failure within an application from cascading into a total failure. While implementing this pattern isn't always obvious, it is typically found in applications that can operate under degraded performance.</p>
+<p>In a recent development, an application that implements the bulkhead pattern is built with resiliency in mind. While not all operations are possible when email or caching layers go down, the application can still function with enough foresight and communication to the end user.</p>
+<p>With isolated application sections that can operate independently of one another, subsystem failures can safely reduce the application's overall functionality without shutting everything down. A good example of the bulkhead pattern in action is any application that can operate in offline mode. While most cloud-based applications require an external API to reach their full potential, fault-tolerant clients can operate without the cloud by relying on cached resources and other workarounds to ensure the client is marginally usable.</p>
+<p>Industry observers note that in many applications, failure is a final state. However, in more resilient services, a failed request can potentially be resent.</p>
+<p>Industry observers note that the retry pattern, a common cloud design pattern for third-party interactions, encourages applications to expect failures. Processes that implement the retry pattern create fault-tolerant systems that require minimal long-term maintenance. These processes are implemented with the ability to retry failed operations safely.</p>
+<p>According to recent reports, the retry pattern is often seen in webhook implementations. When one service tries to send a webhook to another service, that request can do one of two things:.</p>
+<p>It has been revealed that the retry pattern only works when both the sender and receiver know that failed requests can be resent. In the webhook example, a unique identifier for each webhook is often provided. The receiver can then validate that a request is never processed more than once. This avoids duplicates, while enabling the sender to experience its own errors that could erroneously resend redundant data.</p>
+<p>Sources indicate that dealing with scale can be an incredibly nuanced problem in cloud-based applications, especially with processes with unpredictable performance. The circuit breaker pattern prevents processes from "running away" by cutting them short before they consume more resources than necessary.</p>
+<p>Industry observers note that imagine a webpage that generates a report from several different data sources. In a typical scenario, this operation might take only a few seconds. However, querying the back end might take much longer in rare circumstances, which ties up valuable resources. A circuit breaker could halt the execution of any report that takes more than 10 seconds to generate, which prevents long-running queries from monopolizing application resources.</p>
+<p>More modern implementations can take this further by pairing failure thresholds with dynamic recovery times, enabling more resiliency in systems with unpredictable resource constraints, such as serverless environments.</p>
+<p>QBLL is a common cloud design pattern that uses queues to execute requests. Rather than performing several complex operations at request time -- which adds latency to user-exposed functionality -- these operations enter a queue. This queue executes fewer requests within a given time period. This design pattern is valuable in systems where many operations do not need to show immediate results, such as sending emails or calculating aggregate values.</p>
+<p>Consider an API endpoint that must make retroactive changes to a large data set whenever it is executed. While this endpoint was built with a certain threshold of traffic in mind, a large burst in requests or rapid growth in users could negatively affect the application's latency. By offloading this functionality to a QBLL system, the application infrastructure can more easily withstand the increased throughput by processing a fixed number of operations at a time.</p>
+<p>An alternative design pattern to QBLL is the throttling pattern, which functions in relation to the noisy neighbor problem. While the QBLL pattern offloads excess workloads to a queue for more manageable processing, the throttling pattern sets and forces limits on how frequently a single client can use a service or endpoint to keep one noisy neighbor from negatively impacting the system for everyone. The throttling pattern can also supplement the QBLL pattern. This enables the managed processing of excess workloads and ensures the queue depth doesn't become full.</p>
+<p>In a recent development, looking back at the QBLL example, imagine the API endpoint could originally handle about 100 requests per minute before the heavy work was offloaded to a queue. An API can support a maximum throughput of about 10,000 requests per minute. That is a huge jump from 100, but the queue can only support 100 requests per minute without any noticeable impact on the end user. This means that 1,000 API requests could take 10 minutes to process, and 10,000 API requests could take two hours.</p>
+<p>According to recent reports, in a system with evenly distributed requests, every user experiences slower processing equally. But, if a single user sends all 10,000 requests, all other consumers experience a two-hour delay before their workloads start. A throttling schema that limits all users to 1,000 requests per second ensures that no single user could monopolize application resources at the expense of any other user.</p>
+<p id="sec-mid-17548">Recent findings suggest that building resilient applications isn't just about the patterns. It's also about how developers think about application development and their approach to risk management, architecture and application design. The following are just a few best practices that can help take the above patterns and successfully apply them in business systems.</p>
+<p>When it comes to technology, failure is never a matter of 'if,' but 'when.'.</p>
+<p>When it comes to technology, failure is never a matter of "if," but "when.".</p>
+<p>It has been revealed that A key component of designing resilient applications is to start with the assumption that every component eventually fails. This perspective creates a strategy of action by identifying areas where an application might be fragile or otherwise vulnerable to scale complications.</p>
+<p>According to recent reports, don't stop at just a plan for failure. Cause failures with a technique called chaos engineering. Chaos engineering is the process of intentionally introducing faults, errors and other failures into a running system to better understand the tolerances of that system. Popularized by Netflix, this is a common discipline that tests the resilience of a system and helps owners better understand how they should improve it.</p>
+<p>Sources indicate that there's a common software development pattern called separation of concerns. This pattern involves organizing a codebase into distinct components, each with a focus area of expertise. This loose coupling enables developers to build more scalable and maintainable systems. Since the individual concern of each component is tended to, the likelihood that a failure in one results in a failure of the overall application reduces.</p>
+<p>Industry observers note that while the bulkhead pattern accomplishes this at the infrastructure level, it is vital to consider other, more advanced techniques when scaling. Event-driven architecture, database sharding and workload partitioning can contain failures and increase a system's overall stability.</p>
+<p>Recovery is the act of returning a failed system to a healthy state. However, recovery can be time-consuming and drain resources and energy. Building a resilient application requires a culture of constant improvement, prioritizing the resolution of failures and automating recovery for the future.</p>
+<p>In any system, every known failure state has a corresponding recovery method. This could require scaling resources up, killing runaway processes or redirecting traffic. Once developers have identified their failure states and resolution procedures, they can start to identify the conditions that lead to those failure states through intelligent health checks and other monitoring techniques. This enables developers to build a comprehensive system that can recover from a failure before it even happens.</p>
+<p>While some of these design patterns can seem complicated, they don't all need to be built from scratch. Sometimes, it's worth it to offload some resiliency to a third party with more experience and expertise, such as an API gateway, load balancer or application cache. Many cloud provider services and features can reduce overhead and complexity, while increasing an application's stability and resiliency.</p>
+<p>Industry observers note that A common pattern implemented here is the ambassador pattern. This involves using an ambassador -- like an API gateway -- to act as a proxy between the application code or clients and the services the application depends on. In this pattern, the ambassador handles the circuit breaking and retry logic, enabling developers to focus their efforts on business logic.</p>
+<p>Sources indicate that in DevOps, the phrase "cattle, not pets" means that infrastructure should be built so that each service and component is interchangeable rather than being treated as irreplaceable. Put another way, don't care for infrastructure when it gets in a bad state; just raise a new resource.</p>
+<p>Recent findings suggest that this is called immutable infrastructure, which emphasizes replacing application instances and other services instead of patching them. While managing infrastructure in this way can ensure that nothing is ever stale, it has the added benefit of enabling more advanced deployment techniques, like blue-green and canary releases. These can help avoid downtime and make the release process far more stable.</p>
+<p>True resiliency means considering the physical location of your infrastructure and planning accordingly.</p>
+<p>Sources indicate that in layman's terms, the cloud is a bunch of computers that exist somewhere in the world. No amount of chaos engineering and QBLL can save an application from an asteroid crash-landing into a data center in Palo Alto. True resiliency means considering the physical location of your infrastructure and planning accordingly.</p>
+<p>Sources indicate that deploying across multiple regions or availability zones can help safely fail over in the event a business's primary data center is out of commission. Devs that want to cover their bases should adopt a multi-cloud strategy to weather the loss of not just a regional data center, but an entire cloud provider.</p>
+<p>It can be incredibly difficult to scale a cloud-based application. Often, IT teams must choose between implementing a design pattern that can support application growth for another six months or a design pattern that can support application growth for another six years.</p>
+<p>Sources indicate that in my experience, options that fall under the six-month timeline are the most cost-effective. Spend a few weeks to buy in for six months to support the business's and users' needs. It's more effective than spending a year building a more extensive system that is harder to change.</p>
+<p>A midterm focus is not the same as shortsighted hacks and Band-Aids. The careful implementation of common design patterns can support an application's long-term maintenance, while also being flexible enough to adapt as circumstances change.</p>
+<p>Editor's note: This article was updated to reflect changes in the best practices for cloud design patterns.</p>
+<p id="sec-end-17548">Zachary Flower, a freelance web developer, writer and polymath, strives to build products with end user and business goals in mind and an eye toward simplicity and usability.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="ai-powered-kitchen-design-agents-coming-to-3d-cloud-platform-20074.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">AI-Powered Kitchen Design Agents Coming to 3D Cloud Platform</a></li><li><a href="mastering-cloud-centric-application-design-strategies-for-modern--17545.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Mastering Cloud-Centric Application Design: Strategies for Modern Development Success</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b33f2b39fdb4f9d8443f80bb106ad85&amp;url=https%3a%2f%2fwww.techtarget.com%2fit-infrastructure%2ftip%2f5-cloud-design-patterns-to-create-resilient-applications&amp;c=57269233224435428&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="breaking-how-web3-gaming-is-disrupting-traditional-gaming-models-17126.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #17126. Breaking: How Web3 Gaming Is Disrupting Traditional Gam</a></div>
+        <div><a href="latest-update-engine-introduces-auto-insights-engine-an-always-on-12915.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #12915. Latest Update: Engine Introduces Auto Insights Engine:  &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="3-ways-to-apply-security-by-design-in-the-cloud-20076.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #20076. 3 ways to apply security by design in the cloud
+        </a>
+        
+        <a href="samsung-provides-one-stop-foundry-design-environment-with-the-lau-20075.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #20075. Samsung Provides One-Stop Foundry Design Environment with the Launch of 'SAFE™ Cloud Design Platform' Powered by Rescale
+        </a>
+        
+        <a href="ai-powered-kitchen-design-agents-coming-to-3d-cloud-platform-20074.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #20074. AI-Powered Kitchen Design Agents Coming to 3D Cloud Platform
+        </a>
+        
+        <a href="breaking-generative-design-on-the-cloud-17547.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #17547. Breaking: Generative Design on the Cloud
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="latest-update-where-to-find-legal-jobs-posted-directly-by-employe-20521.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #20521. Latest Update: Where to find legal jobs posted directly by employers</a></li><li style="margin-bottom:5px;"><a href="10-must-watch-sci-fi-movies-ranked-19811.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #19811. 10 Must-Watch Sci-Fi Movies, Ranked</a></li><li style="margin-bottom:5px;"><a href="spacex-ceo-elon-musk-just-delivered-fantastic-news-for-nvidia-sha-19448.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #19448. SpaceX CEO Elon Musk Just Delivered Fantastic News for Nvidia Shareholders for 2027</a></li><li style="margin-bottom:5px;"><a href="how-accurate-is-artificial-inside-the-deep-research-and-legal-vet-19874.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #19874. How Accurate Is ‘Artificial’? Inside the Deep Research and Legal Vetting That Went Into Capturing OpenAI’s Rise</a></li><li style="margin-bottom:5px;"><a href="breaking-bitcoins-45-crash-may-be-masking-an-even-bigger-threat-t-19332.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #19332. Breaking: Bitcoin&#x27;s 45% crash may be masking an even bigger threat to crypto</a></li><li style="margin-bottom:5px;"><a href="the-top-10-most-read-music-stories-of-2026-19910.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #19910. The top 10 most-read music stories of 2026</a></li><li style="margin-bottom:5px;"><a href="live-coverage-spacex-falcon-9-to-launch-data-satellite-for-us-spa-19466.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #19466. Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force</a></li><li style="margin-bottom:5px;"><a href="ap-police-to-strengthen-cyber-security-ai-based-policing-in-2027-17847.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17847. AP Police To Strengthen Cyber Security, AI-Based Policing In 2027</a></li><li style="margin-bottom:5px;"><a href="will-your-cyber-insurance-pay-for-the-promises-in-your-contracts-17979.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17979. Will Your Cyber Insurance Pay For The Promises In Your Contracts?</a></li><li style="margin-bottom:5px;"><a href="bmw-may-have-a-luxury-ev-hit-on-its-hands-and-the-sales-numbers-b-18749.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #18749. BMW may have a luxury EV hit on its hands, and the sales numbers back it up</a></li><li style="margin-bottom:5px;"><a href="oil-crisis-electric-car-boom-and-standout-reviews-2026-in-review-18501.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #18501. Oil crisis, electric-car boom and standout reviews: 2026 in review</a></li><li style="margin-bottom:5px;"><a href="im-71-and-buying-tesla-shares-because-it-is-a-car-company-17225.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17225. I’m 71 And, Buying Tesla Shares Because It Is A Car Company</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

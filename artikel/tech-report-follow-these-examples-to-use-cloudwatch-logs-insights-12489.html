@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: Follow these examples to use CloudWatch Logs Insights</title>
+    <meta name="description" content="In a recent development, cloudWatch Logs Insights helps organizations gain insights from a deluge of log data on applications and services. Learn how to im">
+    <meta name="keywords" content="tech, follow, these, examples, cloudwatch, logs">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews3/artikel/tech-report-follow-these-examples-to-use-cloudwatch-logs-insights-12489.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Tech Report: Follow these examples to use CloudWatch Logs Insights">
+    <meta property="og:description" content="In a recent development, cloudWatch Logs Insights helps organizations gain insights from a deluge of log data on applications and services. Learn how to im">
+    <meta property="og:image" content="https://imgproxy.divecdn.com/c8WsfT4WZlHJ5K0mLVafYUchO9a9CHD_23cy82xss7o/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9UZWNoVGFyZ2V0X2Jsb2ctaGVhZGVyMnguanBn.webp">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews3/artikel/tech-report-follow-these-examples-to-use-cloudwatch-logs-insights-12489.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-29T22:16:17+07:00">
+    <meta name="pubdate" content="2022-04-26T20:54:00+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: Follow these examples to use CloudWatch Logs Insights", "image": ["https://imgproxy.divecdn.com/c8WsfT4WZlHJ5K0mLVafYUchO9a9CHD_23cy82xss7o/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9UZWNoVGFyZ2V0X2Jsb2ctaGVhZGVyMnguanBn.webp"], "datePublished": "2022-04-26T20:54:00+07:00", "dateModified": "2026-12-29T22:16:17+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews3/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews3/artikel/tech-report-follow-these-examples-to-use-cloudwatch-logs-insights-12489.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews3/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnews3/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Tech Report: Follow these examples to use CloudWatch Logs Insights", "item": "https://slametalbarkah.github.io/allnews3/artikel/tech-report-follow-these-examples-to-use-cloudwatch-logs-insights-12489.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Tech Report: Follow these examples to use CloudWatch Logs Insights?", "acceptedAnswer": {"@type": "Answer", "text": "In a recent development, cloudWatch Logs Insights helps organizations gain insights from a deluge of log data on applications and services. Learn how to implement key features."}}, {"@type": "Question", "name": "What are the key details about Tech Report: Follow these examples to use CloudWatch Logs Insights?", "acceptedAnswer": {"@type": "Answer", "text": "Developers and ops teams can use Amazon CloudWatch Logs to debug applications on AWS, but log analysis can quickly become complicated. AWS CloudWatch Logs Insights can improve that process."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2022-04-26T20:54:00+07:00">
+    <meta property="article:modified_time" content="2026-12-29T22:16:17+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: Follow these examples to use CloudWatch Logs Insights">
+    <meta name="twitter:description" content="In a recent development, cloudWatch Logs Insights helps organizations gain insights from a deluge of log data on applications and services. Learn how to im">
+    <meta name="twitter:image" content="https://imgproxy.divecdn.com/c8WsfT4WZlHJ5K0mLVafYUchO9a9CHD_23cy82xss7o/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9UZWNoVGFyZ2V0X2Jsb2ctaGVhZGVyMnguanBn.webp">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: Follow these examples to use CloudWatch Logs Insights</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 <time datetime="2022-04-26T20:54:00+07:00">26 Apr 2022, 20:54 (1708 days ago)</time> &bull; ⏱️ 7 min read (1349 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Tech Report: Follow these examples to use CloudWatch Logs Insights%20https://slametalbarkah.github.io/allnews3/artikel/tech-report-follow-these-examples-to-use-cloudwatch-logs-insights-12489.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Tech Report: Follow these examples to use CloudWatch Logs Insights&url=https://slametalbarkah.github.io/allnews3/artikel/tech-report-follow-these-examples-to-use-cloudwatch-logs-insights-12489.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>In a recent development, cloudWatch Logs Insights helps organizations gain insights from a deluge of log data on applications and services.</li><li style='margin-bottom:6px;'>Developers and ops teams can use Amazon CloudWatch Logs to debug applications on AWS, but log analysis can quickly become complicated.</li><li style='margin-bottom:6px;'>Recent findings suggest that A search through log files and plotting statistics is the most basic way to diagnose complications and dig into potential application issues.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-12489"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-12489"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-12489"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Tech Report: Follow these examples to use CloudWatch Logs Insights" loading="lazy" src="https://imgproxy.divecdn.com/c8WsfT4WZlHJ5K0mLVafYUchO9a9CHD_23cy82xss7o/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9UZWNoVGFyZ2V0X2Jsb2ctaGVhZGVyMnguanBn.webp" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-12489">In a recent development, cloudWatch Logs Insights helps organizations gain insights from a deluge of log data on applications and services. Learn how to implement key features.</p>
+<p>Developers and ops teams can use Amazon CloudWatch Logs to debug applications on AWS, but log analysis can quickly become complicated. AWS CloudWatch Logs Insights can improve that process.</p>
+<p>Recent findings suggest that A search through log files and plotting statistics is the most basic way to diagnose complications and dig into potential application issues. Logs are also the first place IT teams look when there's an attack on an application. But there is a downside. Logs have been notoriously expensive to parse at scale. They often take a significant amount of time to sort through for useful information. This is especially true if the logs come from multiple sources, some of which -- such as an API gateway -- might be out of your control.</p>
+<p>Developers can use CloudWatch Logs to set up analytics based on preconfigured queries. Alternatively, they can use CloudWatch Logs Insights to dig into logs that are already stored, to plot statistics. While CloudWatch Logs Insights can improve log analytics, the tool has some limitations. Learn about its main querying and chart-building features, as well as helpful tips for filtering and use, with plenty of examples below.</p>
+<p>It has been revealed that to understand the utility of CloudWatch Logs Insights, let's start with an example scenario. You log how long it takes to deliver a file via FTP servers. You track the time from when the file is received on the organization's FTP servers to when it's delivered to the customer's FTP servers. These logs come from legacy systems that run on EC2 instances and output JSON-formatted logs to CloudWatch Logs. While these logs show how long a specific file takes to deliver, they cannot reveal an average delivery time from the manufacturer's FTP server to the customer's. With CloudWatch Logs Insights, AWS customers can quickly build ad hoc queries to do such things as plot the average file delivery time. Therefore, they can avoid using a third-party log aggregation tool. Queries set up through CloudWatch Logs Insights can reveal sundry information about application operations and performance.</p>
+<p>As another example, in my role at a content syndication firm, I can see how many stories of each publication type we've received in the last hour if I enter the simple query shown in Figure 1.</p>
+<p>This works because AWS already parses a pub_type field since it's sent in via a JSON format. It's also possible to parse a message that's provided as text. For example, the following query parses a log line that includes a story ID, which comprises the publisher ID followed by a publication ID and a unique ID. I can parse this line using the parse command and then graph how many stories per publication were received, grouping the results into 30-minute intervals.</p>
+<p>Sources indicate that this results in a list of events that can be exported to a spreadsheet tool such as Microsoft Excel and graphed. At the time of publication, CloudWatch Logs Insights does not support graphing more than one dimension on a time series graph. You can filter for a specific publisher or publication in this example, but can't plot all of them on one graph. I can use the Visualization tab if I remove the , publication modifier at the end of the parsing command sequence.</p>
+<p>It has been revealed that you can also add these charts to CloudWatch dashboards to identify key metrics at a glance in the future. These dashboards can be shared with other members of DevOps teams, or even shared publicly to give non-AWS people insights into behind-the-scene metrics on how a system is operating.</p>
+<p>CloudWatch Logs Insights makes it possible to perform complex math, such as plotting differences between two timestamps, right within the CloudWatch Logs platform rather than via a separate tool. Let's use another example from content syndication that you can extrapolate to apply in other fields with other products. The following example queries how long it takes to receive an article after it has published, by publication type, averaged over 30 minutes.</p>
+<p>With a different setup, the filter command can track a specific publication and graph that information over time.</p>
+<p>Or, identify any publications that have a number of stories delayed more than 15 minutes.</p>
+<p>Sources indicate that cloudWatch Logs Insights owners can pipe commands, which means they send output from one command for further processing by another. For example, you can use the output of the fields command to filter on a newly created field, and the output of the stats command to sort by publications with the highest number of delayed stories first.</p>
+<p id="sec-mid-12489">CloudWatch Logs Insights allows parsing ad hoc text strings into structured data. However, it's often better to output relevant log metrics into pre-parsed JSON text strings. For example, an application is logging information about a request. Rather than outputting a line like GET /foo 200, consider instead outputting the code below.</p>
+<p>{ "method": "GET", "path": "/foo", "status": 200 }.</p>
+<p>This text string is formatted so that CloudWatch Logs Insights can pre-parse this message. Rather than having to filter and then parse this specific message, the query can simply look for those specific fields.</p>
+<p>stats count() by status, method, path.</p>
+<p>Sources indicate that as part of CloudWatch Logs Insights, AWS owners may also produce basic bar, stacked area and pie charts from metrics. Consider using these charts in CloudWatch dashboards to identify information such as the average HTTP status response code. For example, from an AWS HTTP API Gateway log, use the following query to plot status code responses.</p>
+<p>Select the Visualization tab and choose Pie.</p>
+<p>In the above example, I can see that the majority -- about 95% -- of responses for this particular API endpoint are status code 200 for OK, meaning the request succeeded.</p>
+<p>Recent findings suggest that to plot multiple metrics over a single dimension, such as time, separate them with a comma. For example, to see both the number of requests and the number of unique IP addresses making those requests over a timeline, use the code below.</p>
+<p>stats count(), count_distinct(ip) by bin(1h).</p>
+<p>Recent findings suggest that cloudWatch Logs Insights can parse AWS Lambda logs to identify the frequency and severity of Lambda cold start delays. Since AWS Lambda logs a line that indicates the total "Init Delay," first filter for messages that include a cold start, and then summarize those statistics.</p>
+<p>Graphed onto a line chart, this information illustrates the average and maximum delay (in milliseconds) that a cold start creates, as well as the total number of cold starts that occurred on a specific day.</p>
+<p>Industry observers note that cloudWatch Logs Insights offers two ways to filter data by time: absolute and relative. Relative time filtering can identify recent activity. Relative filtering is beneficial for dashboard graphs, as the start and end date will always adjust relative to the current date on the dashboard. The default filtering option offers ranges for minutes, hours, days and weeks.</p>
+<p>Industry observers note that alternatively, the absolute filtering option highlights a specific point in time. Use it to track down complications, such as an anomalous amount of activity during certain hours. When AWS people define Start date and End date for this filter, they can see all data from between those two dates.</p>
+<p id="sec-end-12489">It has been revealed that for performance reasons, the CloudWatch Logs agents are configured by default to only send logs once every five seconds. This interval, combined with slow indexing times, can delay the appearance of a log, sometimes up to a few minutes, in CloudWatch Logs. This delay can be detrimental to the development process, if a developer has to wait from issuing a request to seeing the related logs in the back end. Users can configure the default five-second delay for CloudWatch agents, but only in certain situations. For example, you cannot change this on Lambda, but can change it for EC2 instances logging to CloudWatch Logs.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="use-these-5-data-driven-insights-to-sell-smarter-save-money-and-s-20456.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Use These 5 Data-Driven Insights to Sell Smarter, Save Money — and Stay Ahead of The Competition</a></li><li><a href="tech-report-the-average-social-security-check-will-be-2170-in-202-12484.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: The Average Social Security Check Will Be $2,170 in 2027. About $575,000 in These 3 ETFs Pays You a Second One</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b33cebb5f8b4db3b0edf364ba1de8ee&amp;url=https%3a%2f%2fwww.techtarget.com%2fsearchcloudcomputing%2ftip%2fFollow-these-examples-to-use-CloudWatch-Logs-Insights&amp;c=8491974096654372124&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="keep-your-digital-banking-safe-tips-for-consumers-and-banks-10998.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #10998. Keep your digital banking safe: Tips for consumers and </a></div>
+        <div><a href="ashrae-advanced-energy-design-guide-for-multifamily-buildings-is--18908.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #18908. ASHRAE Advanced Energy Design Guide for Multifamily Bui &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="use-these-5-data-driven-insights-to-sell-smarter-save-money-and-s-20456.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #20456. Use These 5 Data-Driven Insights to Sell Smarter, Save Money — and Stay Ahead of The Competition
+        </a>
+        
+        <a href="tech-report-how-to-use-affiliate-marketing-to-level-up-your-ecomm-20234.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #20234. Tech Report: How to Use Affiliate Marketing to Level Up Your Ecommerce Strategy
+        </a>
+        
+        <a href="world-fund-closes-first-300m-climate-tech-fund-seeking-to-follow--19024.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #19024. World Fund closes first €300M climate tech fund, seeking to follow on and back hardware
+        </a>
+        
+        <a href="tech-report-apple-facilities-now-use-100-percent-clean-energy-18933.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #18933. Tech Report: Apple facilities now use 100 percent clean energy
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="latest-update-where-to-find-legal-jobs-posted-directly-by-employe-20521.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #20521. Latest Update: Where to find legal jobs posted directly by employers</a></li><li style="margin-bottom:5px;"><a href="10-must-watch-sci-fi-movies-ranked-19811.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #19811. 10 Must-Watch Sci-Fi Movies, Ranked</a></li><li style="margin-bottom:5px;"><a href="spacex-ceo-elon-musk-just-delivered-fantastic-news-for-nvidia-sha-19448.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #19448. SpaceX CEO Elon Musk Just Delivered Fantastic News for Nvidia Shareholders for 2027</a></li><li style="margin-bottom:5px;"><a href="how-accurate-is-artificial-inside-the-deep-research-and-legal-vet-19874.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #19874. How Accurate Is ‘Artificial’? Inside the Deep Research and Legal Vetting That Went Into Capturing OpenAI’s Rise</a></li><li style="margin-bottom:5px;"><a href="breaking-bitcoins-45-crash-may-be-masking-an-even-bigger-threat-t-19332.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #19332. Breaking: Bitcoin&#x27;s 45% crash may be masking an even bigger threat to crypto</a></li><li style="margin-bottom:5px;"><a href="the-top-10-most-read-music-stories-of-2026-19910.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #19910. The top 10 most-read music stories of 2026</a></li><li style="margin-bottom:5px;"><a href="live-coverage-spacex-falcon-9-to-launch-data-satellite-for-us-spa-19466.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #19466. Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force</a></li><li style="margin-bottom:5px;"><a href="ap-police-to-strengthen-cyber-security-ai-based-policing-in-2027-17847.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17847. AP Police To Strengthen Cyber Security, AI-Based Policing In 2027</a></li><li style="margin-bottom:5px;"><a href="will-your-cyber-insurance-pay-for-the-promises-in-your-contracts-17979.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17979. Will Your Cyber Insurance Pay For The Promises In Your Contracts?</a></li><li style="margin-bottom:5px;"><a href="bmw-may-have-a-luxury-ev-hit-on-its-hands-and-the-sales-numbers-b-18749.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #18749. BMW may have a luxury EV hit on its hands, and the sales numbers back it up</a></li><li style="margin-bottom:5px;"><a href="oil-crisis-electric-car-boom-and-standout-reviews-2026-in-review-18501.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #18501. Oil crisis, electric-car boom and standout reviews: 2026 in review</a></li><li style="margin-bottom:5px;"><a href="im-71-and-buying-tesla-shares-because-it-is-a-car-company-17225.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #17225. I’m 71 And, Buying Tesla Shares Because It Is A Car Company</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
