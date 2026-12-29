@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: How to merge data in Python using Pandas merge</title>
+    <meta name="description" content="Industry observers note that in December 2019 my InfoWorld colleague Sharon Machlis wrote an article called “How to merge data in R using R merge, dplyr, o">
+    <meta name="keywords" content="tech, merge, data, python, using, pandas">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews3/artikel/tech-report-how-to-merge-data-in-python-using-pandas-merge-10571.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Tech Report: How to merge data in Python using Pandas merge">
+    <meta property="og:description" content="Industry observers note that in December 2019 my InfoWorld colleague Sharon Machlis wrote an article called “How to merge data in R using R merge, dplyr, o">
+    <meta property="og:image" content="https://www.infoworld.com/wp-content/uploads/2024/06/convergence-railroad-tracks-merge-aquisitions-100613703-orig.jpg?quality=50&strip=all&w=1024">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews3/artikel/tech-report-how-to-merge-data-in-python-using-pandas-merge-10571.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-29T09:40:50+07:00">
+    <meta name="pubdate" content="2021-01-06T18:00:00+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: How to merge data in Python using Pandas merge", "image": ["https://www.infoworld.com/wp-content/uploads/2024/06/convergence-railroad-tracks-merge-aquisitions-100613703-orig.jpg?quality=50&strip=all&w=1024"], "datePublished": "2021-01-06T18:00:00+07:00", "dateModified": "2026-12-29T09:40:50+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews3/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews3/artikel/tech-report-how-to-merge-data-in-python-using-pandas-merge-10571.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews3/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnews3/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Tech Report: How to merge data in Python using Pandas merge", "item": "https://slametalbarkah.github.io/allnews3/artikel/tech-report-how-to-merge-data-in-python-using-pandas-merge-10571.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Tech Report: How to merge data in Python using Pandas merge?", "acceptedAnswer": {"@type": "Answer", "text": "Industry observers note that in December 2019 my InfoWorld colleague Sharon Machlis wrote an article called “How to merge data in R using R merge, dplyr, or data.table.” Sharon is a whiz at R programming, and analytics in general, which comes through in the article. But suppose you’re planning on do"}}, {"@type": "Question", "name": "What are the key details about Tech Report: How to merge data in Python using Pandas merge?", "acceptedAnswer": {"@type": "Answer", "text": "In this article, I’ll discuss how to accomplish data merging natively in Python, which will make it easy to pass the in-memory merged dataset on to one of the Python AI frameworks. I’ll use the same public datasets as Sharon did, which record US airline flight delays, but I’ll stick to the best fram"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2021-01-06T18:00:00+07:00">
+    <meta property="article:modified_time" content="2026-12-29T09:40:50+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: How to merge data in Python using Pandas merge">
+    <meta name="twitter:description" content="Industry observers note that in December 2019 my InfoWorld colleague Sharon Machlis wrote an article called “How to merge data in R using R merge, dplyr, o">
+    <meta name="twitter:image" content="https://www.infoworld.com/wp-content/uploads/2024/06/convergence-railroad-tracks-merge-aquisitions-100613703-orig.jpg?quality=50&strip=all&w=1024">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: How to merge data in Python using Pandas merge</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 <time datetime="2021-01-06T18:00:00+07:00">06 Jan 2021, 18:00 (2182 days ago)</time> &bull; ⏱️ 4 min read (884 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Tech Report: How to merge data in Python using Pandas merge%20https://slametalbarkah.github.io/allnews3/artikel/tech-report-how-to-merge-data-in-python-using-pandas-merge-10571.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Tech Report: How to merge data in Python using Pandas merge&url=https://slametalbarkah.github.io/allnews3/artikel/tech-report-how-to-merge-data-in-python-using-pandas-merge-10571.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Industry observers note that in December 2019 my InfoWorld colleague Sharon Machlis wrote an article called “How to merge data in R using R merge, dplyr, or data.table.” Sharon is a whiz at R programming, and analytics in general, which comes through in the article.</li><li style='margin-bottom:6px;'>In this article, I’ll discuss how to accomplish data merging natively in Python, which will make it easy to pass the in-memory merged dataset on to one of the Python AI frameworks.</li><li style='margin-bottom:6px;'>Pandas is a BSD-licensed open source library that provides high-performance, easy-to-use data structures and data analysis tools for Python.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-10571"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-10571"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-10571"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Tech Report: How to merge data in Python using Pandas merge" loading="lazy" src="https://www.infoworld.com/wp-content/uploads/2024/06/convergence-railroad-tracks-merge-aquisitions-100613703-orig.jpg?quality=50&amp;strip=all&amp;w=1024" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-10571">Industry observers note that in December 2019 my InfoWorld colleague Sharon Machlis wrote an article called “How to merge data in R using R merge, dplyr, or data.table.” Sharon is a whiz at R programming, and analytics in general, which comes through in the article. But suppose you’re planning on doing machine learning or deep learning on the data using Python and (for example) Scikit-learn, PyTorch, or TensorFlow? While it’s possible to pass data from R to Python, it’s not the best solution to the problem.</p>
+<p>In this article, I’ll discuss how to accomplish data merging natively in Python, which will make it easy to pass the in-memory merged dataset on to one of the Python AI frameworks. I’ll use the same public datasets as Sharon did, which record US airline flight delays, but I’ll stick to the best framework for the purpose, which is currently Pandas.</p>
+<p>Pandas is a BSD-licensed open source library that provides high-performance, easy-to-use data structures and data analysis tools for Python. The R dataframe data structure has a close equivalent in Pandas, the DataFrame. As the Pandas project describes it:.</p>
+<p>DataFrame is a two-dimensional labeled data structure with columns of potentially different types. You can think of it like a spreadsheet or SQL table, or a dict of Series objects. It is generally the most commonly used Pandas object.</p>
+<p>The Pandas method for joining two DataFrame objects is merge(), which is the single entry point for all standard database join operations between DataFrame or named Series objects. (Series objects are one-dimensional.) The merge method specification is:.</p>
+<p>As you might expect, Pandas has a method for reading CSV files, pd.read_csv(), which returns a DataFrame. It has many optional arguments, but for our purposes only the basic arguments are required:.</p>
+<p>Either a path to a file (a str, pathlib.Path, or py._path.local.LocalPath), URL (including HTTP, FTP, and Amazon S3 locations), or any object with a read() method (such as an open file or StringIO).</p>
+<p>Sep : str, defaults to ',' for read_csv(), t for read_table().</p>
+<p>According to recent reports, delimiter to use. If sep is None, the C engine cannot automatically detect the separator, but the Python parsing engine can, meaning the latter will be used and automatically detect the separator by Python’s built-in sniffer tool, csv.Sniffer. In addition, separators longer than one character and different from 's+' will be interpreted as regular expressions and will also force the use of the Python parsing engine. Note that regex delimiters are prone to ignoring quoted data. Regex example: 'rt'.</p>
+<p>delim_whitespace : boolean, default False.</p>
+<p>Sources indicate that specifies whether or not whitespace (e.g. ' ' or 't') will be used as the delimiter. Equivalent to setting sep='s+'. If this option is set to True, nothing should be passed in for the delimiter parameter.</p>
+<p id="sec-mid-10571">Industry observers note that sharon used two tables from the US Bureau of Transportation Statistics Flight Delays dataset, the actual flight delays data and the lookup table for the reporting airline. To make this comparable to Sharon’s analysis, let’s download her files, found here.</p>
+<p>The zip file you’ll get also includes Sharon’s R code and a PowerPoint presentation. Go ahead and unzip the file rmerges3ways.zip. Then unzip the file 673598238_T_ONTIME_REPORTING.zip to yield 673598238_T_ONTIME_REPORTING.csv. We’ll use that CSV file along with L_UNIQUE_CARRIERS.csv_. Note the trailing underscore in the latter filename. The file is actually in a valid comma-separated variables format; the USBoTS site adds the underscore when it generates lookup tables.</p>
+<p>Recent findings suggest that looking at the first 20 lines of the two CSV files in a text editor (below), we see that both have header rows and do use commas as separators. That implies that the defaults of read_csv() will be fine; we just need to specify the file paths.</p>
+<p>“FL_DATE”,”OP_UNIQUE_CARRIER”,”ORIGIN”,”DEST”,”DEP_DELAY_NEW”,
+2019-08-01,”DL”,”ATL”,”DFW”,31.00,
+2019-08-01,”DL”,”DFW”,”ATL”,0.00,
+2019-08-01,”DL”,”IAH”,”ATL”,40.00,
+2019-08-01,”DL”,”PDX”,”SLC”,0.00,
+2019-08-01,”DL”,”SLC”,”PDX”,0.00,
+2019-08-01,”DL”,”DTW”,”ATL”,10.00,
+2019-08-01,”DL”,”ATL”,”DTW”,0.00,
+2019-08-01,”DL”,”MSP”,”JFK”,22.00,
+2019-08-01,”DL”,”JFK”,”MSP”,0.00,
+2019-08-01,”DL”,”BHM”,”ATL”,0.00,
+2019-08-01,”DL”,”ATL”,”BHM”,0.00,
+2019-08-01,”DL”,”ATL”,”BOS”,17.00,
+2019-08-01,”DL”,”BOS”,”ATL”,5.00,
+2019-08-01,”DL”,”SEA”,”LAX”,2.00,
+2019-08-01,”DL”,”LAX”,”SEA”,0.00,
+2019-08-01,”DL”,”GSP”,”ATL”,0.00,
+2019-08-01,”DL”,”ATL”,”GSP”,8.00,
+2019-08-01,”DL”,”MSP”,”BOS”,0.00,
+2019-08-01,”DL”,”BOS”,”MSP”,51.00,.</p>
+<p>Code,Description
+“02Q”,”Titan Airways”
+“04Q”,”Tradewind Aviation”
+“05Q”,”Comlux Aviation, AG”
+“06Q”,”Master Top Linhas Aereas Ltd.”
+“07Q”,”Flair Airlines Ltd.”
+“09Q”,”Swift Air, LLC d/b/a Eastern Air Lines d/b/a Eastern”
+“0BQ”,”DCA”
+“0CQ”,”ACM AIR CHARTER GmbH”
+“0FQ”,”Maine Aviation Aircraft Charter, LLC”
+“0GQ”,”Inter Island Airways, d/b/a Inter Island Air”
+“0HQ”,”Polar Airlines de Mexico d/b/a Nova Air”
+“0J”,”JetClub AG”
+“0JQ”,”Vision Airlines”
+“0LQ”,”Metropix UK, LLP.”
+“0MQ”,”Multi-Aero, Inc. d/b/a Air Choice One”
+“0OQ”,”Open Skies”
+“0Q”,”Flying Service N.V.”
+“0QQ”,”TAG Aviation (UK) Ltd.”
+“0RQ”,”TAG Aviation Espana S.L.”.</p>
+<p>Unless you want to check out Pandas from GitHub and compile it yourself, you can install Pandas via the Pip package installer:.</p>
+<p>Alternatively, if you are running the Anaconda Python distribution, you can install Pandas via Conda:.</p>
+<p>Because I have both Python 2.7 and Python 3.7 installed and I want to use the latter, I used pip3 install pandas, and discovered that I already had Pandas on my machine. I did upgrade it, though, as the version I had was kind of old.</p>
+<p>At this point, the code pretty much writes itself.</p>
+<p>If we run these lines in the Python 3 console, we get:.</p>
+<p>Recent findings suggest that and there we have it. Or do we? If you run the code as a file from the command line, instead of line by line in the interactive Python console, there won’t be any output. We need to add some print() function calls:.</p>
+<p id="sec-end-10571">Now python3 pymerge.py will emit the output we want.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="7-newer-data-science-tools-you-should-be-using-with-python-7285.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">7 newer data science tools you should be using with Python</a></li><li><a href="this-open-source-project-is-using-python-sql-and-docker-to-unders-4783.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">This open source project is using Python, SQL and Docker to understand coronavirus health data</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b331db0960b46b79796a77e5c70b14f&amp;url=https%3a%2f%2fwww.infoworld.com%2farticle%2f2261509%2fhow-to-merge-data-in-python-using-pandas-merge.html&amp;c=8567297075476045921&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="wsl-distros-can-now-run-linux-commands-on-startup-in-windows-10-10402.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #10402. WSL distros can now run Linux commands on startup in Wi</a></div>
+        <div><a href="a-beginners-guide-to-data-visualization-with-python-and-seaborn-10726.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #10726. A beginner’s guide to data visualization with Python an &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="nvidia-gpus-for-data-science-analytics-and-distributed-machine-le-10073.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #10073. Nvidia GPUs for data science, analytics, and distributed machine learning using Python with Dask
+        </a>
+        
+        <a href="7-newer-data-science-tools-you-should-be-using-with-python-7285.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #7285. 7 newer data science tools you should be using with Python
+        </a>
+        
+        <a href="this-open-source-project-is-using-python-sql-and-docker-to-unders-4783.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4783. This open source project is using Python, SQL and Docker to understand coronavirus health data
+        </a>
+        
+        <a href="tech-report-indie-retails-evolving-sales-data-increasingly-young--11361.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #11361. Tech Report: Indie Retail’s Evolving Sales Data & Increasingly Young Customer Base Get Spotlight at Music Biz 2025 Panel
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="latest-update-vodafone-data-breach-may-have-exposed-bank-details--10732.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10732. Latest Update: Vodafone Data Breach May Have Exposed Bank Details: Check for Unknown Direct Debits</a></li><li style="margin-bottom:5px;"><a href="industry-news-should-you-buy-tesla-stock-before-earnings-10136.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10136. Industry News: Should You Buy Tesla Stock Before Earnings?</a></li><li style="margin-bottom:5px;"><a href="tech-report-should-you-buy-tesla-stock-before-earnings-10107.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10107. Tech Report: Should You Buy Tesla Stock Before Earnings?</a></li><li style="margin-bottom:5px;"><a href="android-auto-has-a-secret-menu-heres-what-it-can-do-9401.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #9401. Android Auto Has A &#x27;Secret&#x27; Menu – Here&#x27;s What It Can Do</a></li><li style="margin-bottom:5px;"><a href="fresno-mission-fresno-rop-partnership-creates-pathway-to-automoti-9018.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #9018. Fresno Mission, Fresno ROP partnership creates pathway to automotive careers</a></li><li style="margin-bottom:5px;"><a href="should-you-buy-tesla-stock-before-earnings-10146.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10146. Should You Buy Tesla Stock Before Earnings?</a></li><li style="margin-bottom:5px;"><a href="breaking-health-and-education-as-job-creators-8787.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8787. Breaking: Health and education as job creators</a></li><li style="margin-bottom:5px;"><a href="industry-news-youlife-group-incs-lanyu-xingtu-and-galbots-astrada-10576.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10576. Industry News: Youlife Group Inc.&#x27;s Lanyu Xingtu and Galbot&#x27;s AstraData Enter into Strategic Cooperation to Advance Global Embodied AI Data Collection</a></li><li style="margin-bottom:5px;"><a href="industry-news-vs-code-with-wsl-makes-my-windows-pc-build-code-lik-9677.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #9677. Industry News: VS Code with WSL makes my Windows PC build code like a Linux machine</a></li><li style="margin-bottom:5px;"><a href="tech-report-soccer-star-kylian-mbapp-kisses-netflix-actress-ester-9399.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #9399. Tech Report: Soccer Star Kylian Mbappé Kisses Netflix Actress Ester Expósito in Romantic Maldives Selfie</a></li><li style="margin-bottom:5px;"><a href="ai-leads-tech-companies-to-seek-fewer-programmers-more-senior-man-8853.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8853. AI Leads Tech Companies to Seek Fewer Programmers, More Senior Managers</a></li><li style="margin-bottom:5px;"><a href="forget-gpus-for-a-moment-amazon-has-another-way-to-profit-from-th-9710.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #9710. Forget GPUs for a Moment. Amazon Has Another Way to Profit From the AI Boom.</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

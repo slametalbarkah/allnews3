@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Building a Home Automation and Security System with Python</title>
+    <meta name="description" content="Industry observers note that in this article, I describe the process I used to create a home automation system using off-the-shelf products, Python and Lin">
+    <meta name="keywords" content="building, home, automation, security, system, python">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews3/artikel/building-a-home-automation-and-security-system-with-python-10481.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Building a Home Automation and Security System with Python">
+    <meta property="og:description" content="Industry observers note that in this article, I describe the process I used to create a home automation system using off-the-shelf products, Python and Lin">
+    <meta property="og:image" content="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews3/artikel/building-a-home-automation-and-security-system-with-python-10481.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-29T09:36:41+07:00">
+    <meta name="pubdate" content="2006-01-01T23:00:00+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Building a Home Automation and Security System with Python", "image": ["https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk"], "datePublished": "2006-01-01T23:00:00+07:00", "dateModified": "2026-12-29T09:36:41+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews3/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews3/artikel/building-a-home-automation-and-security-system-with-python-10481.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews3/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnews3/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Building a Home Automation and Security System with Python", "item": "https://slametalbarkah.github.io/allnews3/artikel/building-a-home-automation-and-security-system-with-python-10481.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Building a Home Automation and Security System with Python?", "acceptedAnswer": {"@type": "Answer", "text": "Industry observers note that in this article, I describe the process I used to create a home\nautomation system using off-the-shelf products, Python and Linux. I start by describing the Serial I/O Kit, drive alert, water\nalarm, smoke detector and cameras that make up the hardware portion\nof the syste"}}, {"@type": "Question", "name": "What are the key details about Building a Home Automation and Security System with Python?", "acceptedAnswer": {"@type": "Answer", "text": "The idea for\nthis system was born when some of my neighbor's party guests parked in\nmy drive for several minutes while they were trying to figure out if\nthey were at the correct house. I was caught off-guard, because I didn't\nimmediately notice that someone had pulled up. It became very clear\nto me "}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2006-01-01T23:00:00+07:00">
+    <meta property="article:modified_time" content="2026-12-29T09:36:41+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Building a Home Automation and Security System with Python">
+    <meta name="twitter:description" content="Industry observers note that in this article, I describe the process I used to create a home automation system using off-the-shelf products, Python and Lin">
+    <meta name="twitter:image" content="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Building a Home Automation and Security System with Python</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 <time datetime="2006-01-01T23:00:00+07:00">01 Jan 2006, 23:00 (7666 days ago)</time> &bull; ⏱️ 14 min read (2746 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Building a Home Automation and Security System with Python%20https://slametalbarkah.github.io/allnews3/artikel/building-a-home-automation-and-security-system-with-python-10481.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Building a Home Automation and Security System with Python&url=https://slametalbarkah.github.io/allnews3/artikel/building-a-home-automation-and-security-system-with-python-10481.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Industry observers note that in this article, I describe the process I used to create a home
+automation system using off-the-shelf products, Python and Linux.</li><li style='margin-bottom:6px;'>The idea for
+this system was born when some of my neighbor's party guests parked in
+my drive for several minutes while they were trying to figure out if
+they were at the correct house.</li><li style='margin-bottom:6px;'>Sources indicate that because I have coded several programs at work in Python, I have had firsthand experience with the rapid development provided by Python.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-10481"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-10481"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-10481"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Building a Home Automation and Security System with Python" loading="lazy" src="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-10481">Industry observers note that in this article, I describe the process I used to create a home
+automation system using off-the-shelf products, Python and Linux. I start by describing the Serial I/O Kit, drive alert, water
+alarm, smoke detector and cameras that make up the hardware portion
+of the system. Next, I give a short description of the command-line
+programs and packages that are used by the Python program. I finish
+up by giving a brief run-down of the major parts of the Python program
+that ties all of the hardware and packages together.</p>
+<p>The idea for
+this system was born when some of my neighbor's party guests parked in
+my drive for several minutes while they were trying to figure out if
+they were at the correct house. I was caught off-guard, because I didn't
+immediately notice that someone had pulled up. It became very clear
+to me that they could have entered my residence or shop unnoticed. I decided to create a system on my own, because I knew that a commercial
+security system that would monitor driveway traffic and capture images
+from the various cameras positioned around my property would be expensive.</p>
+<p>Sources indicate that because I have coded several programs at work in Python, I have had firsthand experience with the rapid development provided by Python. It allowed
+me to concentrate on the problem at hand rather than the complicated
+language syntax and semantics. I would recommend Python for any program
+that crunches text-based data, because it is easy enough for beginning
+programmers, but powerful and flexible enough to handle larger tasks.</p>
+<p>In a recent development, the Python home automation system is centered around an Isolated Serial
+I/O Kit (Figure 1) from Quality Kits,
+which is available assembled for an extra $10 US. The kit contains
+four inputs and eight relays. The inputs detect DC voltage from a source
+within the 6-24 volt range. The relays can be used to turn voltage to
+a source on or off, so they can be used to control the power to multiple
+12v light bulbs or any other gadget that requires DC voltage within the
+relay's specified voltage range. The Serial I/O Kit uses simple read
+and write commands to a serial port connection for setting the relays
+and monitoring the inputs. The inputs and relay circuits are isolated,
+which means there is no direct connection between these circuits and
+the computer's serial connection. This prevents damage to the computer
+if something goes wrong with the Serial I/O box. Figure 2 shows how to
+connect the Mier Drive Alert and alarms to the Serial I/O box inputs.</p>
+<p>Industry observers note that figure 1. Isolated Serial I/O Kit (courtesy of store.qkits.com).</p>
+<p>Figure 2. Connecting the Mier Drive Alert and Alarms to the Serial I/O
+Box Inputs.</p>
+<p>Industry observers note that the second major part of the system is the Mier Drive Alert (Figure 3). This system is reliable, and it also
+provides an adjustable timed 24-volt output when activity is detected. If you decide to use the Mier Drive Alert, connect one of the Serial
+I/O inputs to the terminals marked Neg and NO on the Mier Drive Alert
+controller. Otherwise, any drive alert system that provides a voltage
+output in the 6-24 volt range when activity is detected should work. If you are not sure that the unit you chose provides this type of output,
+you probably need to contact the tech giant.</p>
+<p>The Mier controller box
+detects very small changes in voltage, which are produced by the sensor
+probe due to changes in the earth's magnetic field when a metal object
+passes by the sensor probe. This is why the sensor probe cannot be
+connected directly to the Serial I/O Kit's input, because the voltage
+produced by the probe is much smaller than the input's minimum voltage
+detection value of 5 volts.</p>
+<p>Other drive alert systems are available that
+use a beam or a pressure-activated switch and a rubber hose. This type
+was once pretty common at drive-throughs and full-service gas stations. I didn't choose the beam type, because it would detect anything that
+moves, and I doubt that a rubber hose would have held up very well on
+my gravel drive. The Mier unit produces an occasional false alarm due
+to inclement weather and lighting strikes, but these are minimal and
+could be reduced if the controller sensitivity were adjusted.</p>
+<p>Figure 3. Mier Drive Alert (courtesy of absoluteautomation.com).</p>
+<p>In a recent development, as we all know, water and house interiors don't mix, which is why I added
+this cheap and simple water-detection circuit to the mix. The circuit
+performed well in a test environment using a pan of water, but lacks
+any real-life testing. The circuit shown in Figure 4 was created from
+a schematic that is listed in the on-line Resources. I removed the
+timer, buzzer and other unnecessary components,
+leaving a single switching transistor and a resistor. The circuit
+can be powered by a DC adapter in the 6-9-volt range. The probes in my
+system are simply a short piece of scrap copper tubing, and they just sit
+on the floor of my shop bathroom several inches apart. I have multiple
+probes connected to the same water alarm circuit, which provides multiple
+monitoring points per circuit at the loss of being able to identify the
+exact location of the leak. I leave it up to you to determine the
+correct probe separation for your application, because I don't have any
+exact distances. The water alarm (Figure 5) that I created contains two
+transistors and thus two alarm circuits on the same board.</p>
+<p>The smoke alarm has never been tested in a real emergency and was added
+as an afterthought. Do not replace any existing smoke alarms with
+this modified version, because it must be tampered with. The following
+reasons are very good reasons not to rely on it in case a fire
+occurs, because if your computer, the Serial I/O Kit connection, and/or
+your Internet connection is the first to go, the alarm is useless. If you decide to duplicate this portion of the project, do so at your
+own risk. The smoke detector used in this portion of the project is
+just a model with an exit light that should be available from your local
+home hardware center. It employs two 9-volt batteries; one to power
+the alarm, and the other to power the light. Now, you need to void
+the warranty by modifying the detector as follows. Begin by removing
+the cover and locating the exit light. Use a volt meter to determine
+the positive and negative connections to the light. Then just solder a
+couple of wires to the proper connection points and connect them to one
+of the Serial I/O Kit's inputs.</p>
+<p>According to recent reports, the system uses several relatively inexpensive Logitech Webcams along
+with a couple of network cameras. Any cam that's supported by video for
+Linux should work along with most network camera models. The best advice
+I can offer is to verify that the camera is supported by Linux and that
+a driver is available. Logitech Quickcam Pro models perform quite well,
+but not all of the Logitech models are supported by the same driver. The Quickcam Pro models use the pwc module available from saillard.org.</p>
+<p id="sec-mid-10481">The system uses several command-line programs available for Linux that
+handle WAV-file playback, zip file creation and image file captures. The SOX package is a sound conversion and utility package for Linux. It provides the play command, which is used for playing the various alarm
+warning sounds. Several sound wrapper modules are available for Python,
+but I found that it was fairly easy to make a system call to the play
+command. The zip command is used to create zip files from the camera
+image captures. Python includes a zipfile module, but it was easier to
+use the command-line version, which easily can be replaced with another
+command, such as tar.</p>
+<p>Recent findings suggest that image file captures are handled using Motion and Curl. The later
+is a fairly powerful program that will transfer data from a server. According to the man page, it handles http, https, ftp, telnet and
+some other formats. I make a system call to it to retrieve images from
+the D-Link network camera's HTTP server by using a command similar to
+this one, curl http://192.168.0.98/IMAGE.JPG -uusername:password -m2
+&gt;outputfile.jpg, where -m2 tells it to stop trying after two seconds. Motion creates MPEG motion capture and time-lapse movie files along with
+single JPEG image files at a preset rate. The simple HTTP server built
+into Motion provides an image stream, but it does not allow for single
+image retrieval using Curl. For more information on Motion, see the
+Linux Journal March 2005 article, “GNU Motion:
+Your Eye in the Sky for Computer Room Surveillance” by Phil
+Hollenback, because it does a good job
+explaining the details required to get it up and running.</p>
+<p>According to recent reports, once you have a working Motion setup, you should change the
+snapshot_interval in Motion's config file to a one or a value acceptable
+to your application. Lower values are better, because they prevent
+duplicate image captures. Now set the snapshot_filename value to a
+temporary filename, such as, tempmotionimagefile, so that Motion
+creates only a single capture file. Leaving the default motion.conf
+snapshot_filename will work, but Motion will create a latest file using
+the snapshot interval value, which can result in a very large number
+of stored image files. These settings cause Motion to create a
+symbolic link named lastsnap.jpg that always points to the latest
+snapshot file, which in the case of the settings above, always is
+overwritten with the most recent image.</p>
+<p>Now that all of the hardware and required programs above are configured,
+installed and are functioning on their own, it is time to discuss the
+Python program that glues all of it together. I briefly touch on
+the most vital parts of the program, along with any second-party
+modules that are required. The pyserial module contains a posix serial
+I/O implementation for Linux and is used to handle reads and writes to
+the Serial I/O Kit. A thread-enabled Python installation is required
+by the program, because it must perform several simultaneous operations
+in order to monitor input activity and so forth.</p>
+<p>The MonitorInputs class is one of the most vital, because it handles
+input monitoring by employing the GetInputStatus method (Listing 1). This method checks for input activity by writing the input name (I1 to I4)
+to the serial port. The write method is provided by the Serial class
+in the pyserial module. Notice that there is a Python list defined as
+Expect in the example code. This is a list of the expected output from
+the serial class read command executions that are required to clear and
+validate information that is returned from the write request. If an
+unexpected read result is obtained, the serial port connection is reset. This allows the program to recover from serial communication failures
+and short power losses to the Serial I/O Kit.</p>
+<p>According to recent reports, listing 1. Employing the GetInputStatus Method.</p>
+<p>In a recent development, when activity is detected, MonitorInputs checks to make sure that input
+activity has not occurred within the input activity timeout. The timeout
+is used to keep the alarm threads, which simply send a plain-text e-mail,
+from executing too many times during a single input activity voltage
+on condition. The timeout is not the best solution, because the smoke
+and/or water alarm would still send a latest e-mail every 60 seconds. This is acceptable to me, because if I receive a water alarm e-mail
+while at work, I'm going to rush home. The unused Serial I/O Kit
+relays could be used to correct this shortcoming, because each input
+positive connection could be routed through a relay, which could be
+turned off to disable the alarm voltage.</p>
+<p>Recent findings suggest that another solution is to signal
+the GetInputStatus method to ignore input activity on a specific input. Either method will work, but a remote trigger mechanism will be required
+in either case, because the serial port connection is maintained by the
+home automation program. A possible solution adds a server thread to the
+home automation program that would accept simple string commands from a
+client connection. This would allow a simple Python CGI script to send
+commands that could control input monitoring and/or the relay states. Pyro is a Python distributed object system that provides another more
+complex solution using an event server. This is very similar to the
+client/server approach, but Pyro is more robust and provides opportunities
+beyond the scope of this article. One of these solutions will probably
+find its way into a future upgrade to the home automation program.</p>
+<p>Now that the program is monitoring for input activity, it needs to
+produce notifications, such as a warning sound or e-mail when activity
+is detected. Smoke and water alarm activity is handled by the generic
+threaded Alarm class, and drive alert activity is handled separately. The Alarm class plays a WAV file using the PlayWav class, and it also
+sends a notification e-mail using the MailAttachment class. The PlayWav
+class uses a popen call to the wavcmd value (sox play command) set in
+the configuration file. The PlayWav class is threaded to prevent a busy
+sound device from holding up the e-mail notifications. The end result
+of all of the threaded classes is that the input activity is monitored
+almost continuously with only slight delays.</p>
+<p>Recent findings suggest that the DriveAlert class handles detected input activity for the drive
+alert signal. This class employs the GetImage (Listing 2), PlayWav
+and SSHRemote threaded classes. A newly introduced GetImage instance is created
+for each camera command (camcmd) set in the configuration file, so
+that images can be collected from each camera at about the same time. The GetImage class makes a popen call to the camera command and waits
+until it has completed. This is repeated until the number of images
+set in the configuration file have been collected and saved in the
+directories defined in the camdir section of the configuration file. Once all of the images have been collected, the GetImage class uses the
+ZipIt class to create a zip file via a popen call to the zip command. When all of the image files are zipped up, the MailAttachment routine is
+used to e-mail the zip files. If you would like to stagger the images
+collected from the cameras, you can add a camera image delay section to
+the configuration file and modify the GetImage class by adding a call
+to the sleep function using the preset camera delay as input.</p>
+<p>I briefly mention the SSHRemote class because the name is ambiguous. This class could be used to execute any command by replacing the ssh
+remote command in the configuration file with another one. I currently
+use it to play some tunes on my shop machine to make it appear that
+someone is home. The ssh call executes another simple Python script on
+the remote machine, which uses the play command to play all WAV files
+in a specified directory.</p>
+<p>According to recent reports, this article indicates how Linux, Python and some cheap off-the-shelf
+hardware can be used to create a home automation system in a reasonable
+amount of time. The article focuses on the main parts of the system and
+cannot possibly describe the setup of all of the required components
+in detail. I must also stress that this system has not been tested in a
+production environment and therefore comes with no guarantees, express or
+implied, as to its suitability for any of the purposes listed above,
+so use it at your own risk. I am looking forward to making future
+enhancements, such as a voice modem that will dial a preset number and
+play a message. This will supplement the unreliable e-mail
+notifications,
+which are often delayed. I hope this article sparks your interest
+in simple monitoring systems and the flexibility of the Serial I/O Kit
+used in this project.</p>
+<p>Resources for this article:
+/article/8696.</p>
+<p id="sec-end-10481">Fred Stelter has a BS in Computer Science from Baylor University in Waco. When he's not writing code for a local organization, he likes to pop some tires
+at the local mountain bike trails, work on his hot rod or occasionally
+hit the water for some kneeboarding.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="boost-soc-efficiency-with-python-security-automation-10532.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Boost SOC efficiency with Python security automation</a></li><li><a href="google-nest-home-security-system-2026-reviewed-tested-9392.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Google Nest Home Security System 2026: Reviewed &amp; Tested</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b331cb72e55422bbaf1f47134de6f37&amp;url=https%3a%2f%2fwww.linuxjournal.com%2farticle%2f8513&amp;c=153772052799606029&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="breaking-security-mavens-reviews-of-the-movie-firewall-5794.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #5794. Breaking: Security Mavens’ Reviews of the Movie Firewal</a></div>
+        <div><a href="tomorrow-the-world-google-maps-vs-microsoft-virtual-earth-5146.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #5146. Tomorrow, The World: Google Maps Vs. Microsoft Virtual  &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="boost-soc-efficiency-with-python-security-automation-10532.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #10532. Boost SOC efficiency with Python security automation
+        </a>
+        
+        <a href="google-nest-home-security-system-2026-reviewed-tested-9392.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #9392. Google Nest Home Security System 2026: Reviewed & Tested
+        </a>
+        
+        <a href="home-and-small-business-security-system-market-in-europe-and-nort-5214.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5214. Home and Small Business Security System Market in Europe and North America 2023: Featuring ADT, Verisure, Brinks Home (Monitronics), Sector Alarm & More
+        </a>
+        
+        <a href="this-isnt-a-random-shoplifter-anymore-home-depot-ceo-warns-retail-11308.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #11308. 'This isn't a random shoplifter anymore': Home Depot CEO warns retail theft is a 'big problem' as the chain bolsters security, even on small items. What's behind the alarming ...
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="latest-update-vodafone-data-breach-may-have-exposed-bank-details--10732.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10732. Latest Update: Vodafone Data Breach May Have Exposed Bank Details: Check for Unknown Direct Debits</a></li><li style="margin-bottom:5px;"><a href="industry-news-should-you-buy-tesla-stock-before-earnings-10136.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10136. Industry News: Should You Buy Tesla Stock Before Earnings?</a></li><li style="margin-bottom:5px;"><a href="tech-report-should-you-buy-tesla-stock-before-earnings-10107.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10107. Tech Report: Should You Buy Tesla Stock Before Earnings?</a></li><li style="margin-bottom:5px;"><a href="android-auto-has-a-secret-menu-heres-what-it-can-do-9401.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #9401. Android Auto Has A &#x27;Secret&#x27; Menu – Here&#x27;s What It Can Do</a></li><li style="margin-bottom:5px;"><a href="fresno-mission-fresno-rop-partnership-creates-pathway-to-automoti-9018.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #9018. Fresno Mission, Fresno ROP partnership creates pathway to automotive careers</a></li><li style="margin-bottom:5px;"><a href="should-you-buy-tesla-stock-before-earnings-10146.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10146. Should You Buy Tesla Stock Before Earnings?</a></li><li style="margin-bottom:5px;"><a href="breaking-health-and-education-as-job-creators-8787.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8787. Breaking: Health and education as job creators</a></li><li style="margin-bottom:5px;"><a href="industry-news-youlife-group-incs-lanyu-xingtu-and-galbots-astrada-10576.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #10576. Industry News: Youlife Group Inc.&#x27;s Lanyu Xingtu and Galbot&#x27;s AstraData Enter into Strategic Cooperation to Advance Global Embodied AI Data Collection</a></li><li style="margin-bottom:5px;"><a href="industry-news-vs-code-with-wsl-makes-my-windows-pc-build-code-lik-9677.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #9677. Industry News: VS Code with WSL makes my Windows PC build code like a Linux machine</a></li><li style="margin-bottom:5px;"><a href="tech-report-soccer-star-kylian-mbapp-kisses-netflix-actress-ester-9399.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #9399. Tech Report: Soccer Star Kylian Mbappé Kisses Netflix Actress Ester Expósito in Romantic Maldives Selfie</a></li><li style="margin-bottom:5px;"><a href="ai-leads-tech-companies-to-seek-fewer-programmers-more-senior-man-8853.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #8853. AI Leads Tech Companies to Seek Fewer Programmers, More Senior Managers</a></li><li style="margin-bottom:5px;"><a href="forget-gpus-for-a-moment-amazon-has-another-way-to-profit-from-th-9710.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #9710. Forget GPUs for a Moment. Amazon Has Another Way to Profit From the AI Boom.</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
