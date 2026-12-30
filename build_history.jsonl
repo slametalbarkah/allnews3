@@ -2,3 +2,4 @@
 {"timestamp": "2026-12-29T10:12:31+07:00", "batch_start": 26401, "batch_end": 34956, "total_feeds": 34956, "new_articles": 2948, "duplicates": 692, "total_db_articles": 4783, "repo_size_mb": 278.56, "stopped_early_by_time_budget": false}
 {"timestamp": "2026-12-30T02:50:13+07:00", "batch_start": 1, "batch_end": 26250, "total_feeds": 34956, "new_articles": 9018, "duplicates": 2130, "total_db_articles": 4020, "repo_size_mb": 373.48, "stopped_early_by_time_budget": true}
 {"timestamp": "2026-12-30T07:56:30+07:00", "batch_start": 26251, "batch_end": 34956, "total_feeds": 34956, "new_articles": 2974, "duplicates": 738, "total_db_articles": 4742, "repo_size_mb": 282.45, "stopped_early_by_time_budget": false}
+{"timestamp": "2026-12-30T17:46:15+07:00", "batch_start": 1, "batch_end": 26950, "total_feeds": 34956, "new_articles": 8755, "duplicates": 2246, "total_db_articles": 4020, "repo_size_mb": 375.82, "stopped_early_by_time_budget": true}

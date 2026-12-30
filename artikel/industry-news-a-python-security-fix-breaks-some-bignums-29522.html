@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Industry News: A Python security fix breaks (some) bignums</title>
+    <meta name="description" content="Typically, an urgent security release of a project is not for a two-year-old CVE, but such is the case for a recent Python release of four versions of the ">
+    <meta name="keywords" content="industry, python, security, breaks, some, bignums">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews3/artikel/industry-news-a-python-security-fix-breaks-some-bignums-29522.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Industry News: A Python security fix breaks (some) bignums">
+    <meta property="og:description" content="Typically, an urgent security release of a project is not for a two-year-old CVE, but such is the case for a recent Python release of four versions of the ">
+    <meta property="og:image" content="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews3/artikel/industry-news-a-python-security-fix-breaks-some-bignums-29522.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-30T15:50:04+07:00">
+    <meta name="pubdate" content="2022-09-14T00:00:00+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Industry News: A Python security fix breaks (some) bignums", "image": ["https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk"], "datePublished": "2022-09-14T00:00:00+07:00", "dateModified": "2026-12-30T15:50:04+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews3/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews3/artikel/industry-news-a-python-security-fix-breaks-some-bignums-29522.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews3/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnews3/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Industry News: A Python security fix breaks (some) bignums", "item": "https://slametalbarkah.github.io/allnews3/artikel/industry-news-a-python-security-fix-breaks-some-bignums-29522.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Industry News: A Python security fix breaks (some) bignums?", "acceptedAnswer": {"@type": "Answer", "text": "Typically, an urgent security release of a project is not for a\ntwo-year-old CVE, but such is the case for a recent\nPython release of four versions of the language. The bug is a\ndenial of service (DoS) that can be caused by converting enormous numbers to\nstrings—or vice versa—but it was not deemed s"}}, {"@type": "Question", "name": "What are the key details about Industry News: A Python security fix breaks (some) bignums?", "acceptedAnswer": {"@type": "Answer", "text": "It has been revealed that python integers can have an arbitrary size; once they are larger than can\nbe stored in a native integer, they are stored as arbitrary-length \"bignum\"\nvalues. So Python can generally handle much larger integer values than\nsome other languages. Up until recently, Python would"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2022-09-14T00:00:00+07:00">
+    <meta property="article:modified_time" content="2026-12-30T15:50:04+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Industry News: A Python security fix breaks (some) bignums">
+    <meta name="twitter:description" content="Typically, an urgent security release of a project is not for a two-year-old CVE, but such is the case for a recent Python release of four versions of the ">
+    <meta name="twitter:image" content="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Industry News: A Python security fix breaks (some) bignums</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 <time datetime="2022-09-14T00:00:00+07:00">14 Sep 2022, 00:00 (1568 days ago)</time> &bull; ⏱️ 43 min read (8522 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Industry News: A Python security fix breaks (some) bignums%20https://slametalbarkah.github.io/allnews3/artikel/industry-news-a-python-security-fix-breaks-some-bignums-29522.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Industry News: A Python security fix breaks (some) bignums&url=https://slametalbarkah.github.io/allnews3/artikel/industry-news-a-python-security-fix-breaks-some-bignums-29522.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Typically, an urgent security release of a project is not for a
+two-year-old CVE, but such is the case for a recent
+Python release of four versions of the language.</li><li style='margin-bottom:6px;'>It has been revealed that python integers can have an arbitrary size; once they are larger than can
+be stored in a native integer, they are stored as arbitrary-length "bignum"
+values.</li><li style='margin-bottom:6px;'>In a recent development, the fix is to restrict the number of digits in strings that are being
+converted to integers (or that can result from the conversion of integers)
+to 4300 digits for those bases.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-29522"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-29522"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-29522"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Industry News: A Python security fix breaks (some) bignums" loading="lazy" src="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-29522">Typically, an urgent security release of a project is not for a
+two-year-old CVE, but such is the case for a recent
+Python release of four versions of the language. The bug is a
+denial of service (DoS) that can be caused by converting enormous numbers to
+strings—or vice versa—but it was not deemed serious enough to fix
+when it 
+was first 
+reported. Evidently more recent reports, including a remote exploit of the
+bug, have raised its importance—causing a rushed-out fix. But the
+fix breaks some existing Python code, and the process of handling the
+incident has left something to be desired, leading the project to look at
+ways to improve its processes.</p>
+<p>It has been revealed that python integers can have an arbitrary size; once they are larger than can
+be stored in a native integer, they are stored as arbitrary-length "bignum"
+values. So Python can generally handle much larger integer values than
+some other languages. Up until recently, Python would happily output a
+one followed by 10,000 zeroes for print(10**10000). But as a GitHub concern
+describes, that behavior has been changed to address CVE-2020-10735, which
+can be triggered by converting large values to
+and from
+strings in bases other than those that are a power of two—the default is
+base 10, of course.</p>
+<p>In a recent development, the fix is to restrict the number of digits in strings that are being
+converted to integers (or that can result from the conversion of integers)
+to 4300 digits for those bases. If the limit is exceeded, a ValueError is raised. There are mechanisms that can be used to change the limit,
+as described
+in the documentation for the Python standard types. The value for the
+maximum allowable digits can be set with an environment variable
+(PYTHONINTMAXSTRDIGITS), a command-line argument
+(-X int_max_str_digits), or from within code using
+sys.set_int_max_str_digits(). It can be set to zero,
+meaning there is no limit, or any number greater than or equal to a
+lower-limit threshold value, which is set to 640.</p>
+<p>It has been revealed that after the release was made on September 7, Oscar Benjamin posted
+a complaint about it to the Core Development section of the Python
+discussion forum. He noted that the new limit causes problems for the
+SageMath mathematics application
+(bug report)
+and the SymPy math
+library (Benjamin's
+bug report). The fix for the bug is
+a significant 
+backward-compatibility break, because of the "fact that
+int(string) and str(integer) work with arbitrarily
+large integers has been a clearly intended and documented feature of Python
+for many years".</p>
+<p>In a recent development, furthermore, the ways to alter the limit are all global in nature; a
+library cannot really do much about it, since changing it would affect the
+rest of 
+the program. Applications like SageMath can probably just set the limit
+(back) to zero, but not SymPy:
+
+For Sage that is probably a manageable fix because Sage is mostly an
+application. SymPy on the other hand is mostly a library. A
+library should 
+not generally alter global state like this so it isn't reasonable to have
+import sympy call sys.set_int_max_str_digits because
+the library needs to 
+cooperate with other libraries and the application itself. Even worse the
+premise of this change in Python is that calling
+sys.set_int_max_str_digits(0) reopens the vulnerability described
+in the 
+CVE so any library that does that should then presumably be considered a
+vulnerability in itself. The docs also say that max_str_digits is
+set on a 
+per interpreter basis but is it threadsafe? What happens if I want to
+change the limit so that I can call str and then change it back again
+afterwards?</p>
+<p>He wondered why the choice was made to switch the longstanding behavior of
+int() and str(), rather than creating newly introduced variants, such
+as safe_int(), that enforced this limit. Programs that wanted the
+new behavior could switch to using those functions, but the default would
+remain unchanged. Benjamin was hoping that the change could be
+reconsidered before it became "established as the status quo" but
+that is not going to happen.</p>
+<p>Steve Dower apologized
+for how the bug fix was handled. The problem had been reported to various
+security teams, which then converged on the Python Security Response
+Team (PSRT), he mentioned. That group agreed that fixing it in the Python
+runtime was the right approach, but making that actually happen took too
+long: 
+
+The delay between report and fix is entirely our fault. The security team
+is made up of volunteers, our availability isn't always reliable, and
+there's nobody "in charge" to coordinate work. We've been discussing how to
+improve our processes. However, we did agree that the potential for
+exploitation is high enough that we didn't want to disclose the problem
+without a fix available and ready for use.</p>
+<p>Recent findings suggest that as might be guessed, the problem stems from untrusted input. The PSRT
+tried a number of different approaches but settled on forcing the limit, he
+said:
+
+The code doing int(gigabyte_long_untrusted_string) could be
+anywhere inside 
+a json.load or HTTP header parser, and can run very deep. Parsing
+libraries 
+are everywhere, and tend to use int indiscriminately (though they
+usually 
+handle ValueError already). Expecting every library to add a newly introduced
+argument 
+to every int() call would have led to thousands of vulnerabilities
+being 
+filed, and made it impossible for consumers to ever trust that their systems
+could not be DoS'd. We agree it's a heavy hammer to do it in the core, but it's also the only
+hammer that has a chance of giving users the confidence to keep running
+Python at the boundary of their apps.</p>
+<p>We agree it's a heavy hammer to do it in the core, but it's also the only
+hammer that has a chance of giving customers the confidence to keep running
+Python at the boundary of their apps.</p>
+<p>Gregory P. Smith, who opened the GitHub issue and authored the fix, noted
+that the int_max_str_digits setting is not specific to a particular
+thread, so changing it in one thread may affect others, as Benjamin
+suggested. Because the scope of the change was simply a security fix, no
+new features could be added, Smith remarked, but he expects that some kind of
+execution context to contain the setting (and perhaps others) will be added for
+Python 3.12, which is due in 2023. Meanwhile, he understands that
+some libraries may need to change the setting even though that has more
+wide-ranging effects:
+
+If a project/framework/library decides to say, "we can't live with this
+limit", and include a Warning in their documentation telling people that the
+limit has been disabled, the consequences, why, how to opt-out of that or
+re-enable it, and what different limits may be more appropriate for what
+purposes if they choose to do so, that is entirely up to them. I consider
+it reasonable even though I fully agree with the philosophy that changing a
+global setting from a library is an anti-pattern.</p>
+<p>Beyond that, Smith is sympathetic
+to the complaints, but the intent was "to pick something that limited
+the global amount of pain caused". They saw no way to satisfy
+all of the different users of Python, so "we chose the 'secure by
+default' approach as that flips the story such that only the less common
+code that actually wants to deal with huge integers in decimal needs to do
+something" to deal with the change.</p>
+<p>In addition, it had gotten to the point where the PSRT was concerned that
+other Python distributors would decide to apply their own fixes, which
+could lead to fragmentation within the ecosystem. Smith is also a member
+of the Python steering council; he and the other members felt that this was
+the only reasonable path:
+
+We don't take this kind of change lightly. We weren't happy with any of the available options. But those also included not being happy with continuing to do nothing and
+sitting on it for longer, or continuing to do nothing and letting it become
+public directly or via any of the disappointed at our lack of action
+reporters.</p>
+<p>We weren't happy with any of the available options. But those also included not being happy with continuing to do nothing and
+sitting on it for longer, or continuing to do nothing and letting it become
+public directly or via any of the disappointed at our lack of action
+reporters.</p>
+<p>But those also included not being happy with continuing to do nothing and
+sitting on it for longer, or continuing to do nothing and letting it become
+public directly or via any of the disappointed at our lack of action
+reporters.</p>
+<p>According to recent reports, but Benjamin noted
+that PEP 387
+("Backwards Compatibility Policy") seems to preclude removing a feature
+without notice, though it does provide a steering council escape hatch, which
+was used here. While security is a reasonable concern, he was unhappy that
+"security apparently trumps compatibility to the point that even
+providing a reasonable alternative for a long standing very much core
+feature can be neglected". In particular, he complained that no
+alternative conversion function (e.g. large_int()) was added for
+code that wants to be able to convert arbitrarily long strings and
+integers. He wrote a version of that function to demonstrate that the
+tools being provided are inadequate to allow libraries like SymPy to write their
+own:
+
+
+def large_int(s: str):
+    # This function is not thread-safe. # It could fail to parse a large integer. # It could also undermine security of other threads
+    old_val = sys.get_int_max_str_digits()
+    try:
+        sys.set_int_max_str_digits(0)
+        return int(s)
+    finally:
+        sys.set_int_max_str_digits(old_val).</p>
+<p>Industry observers note that since another thread could be changing the limit at the same time, all bets
+are off for a multi-threaded Python program when calling that function. Benjamin and others also brought up the performance of the
+current conversion code, better algorithms for conversions, and other aims
+for the future, 
+all of which may well deserve more coverage down the road. But much of the
+focus of the discussion was about the process of making a change like this,
+with no warning, and its effects on other projects in the Python community.</p>
+<p>Recent findings suggest that for example, "Damian" pointed
+out that there is a community using Python for studying number theory;
+the language has a low barrier to entry "because of the unbounded nature
+of Python integers and the very easy syntax to learn". But this change
+has erected a new barrier and the way to restore the previous behavior is
+buried; "it took me ~15 paragraphs of reading from the release notes to
+the documentation, to subtopics in the documentation" to find what is
+needed. Smith agreed
+("yuck") and filed a bug to improve
+the documentation.</p>
+<p>Sources indicate that the limit of 4300 digits seems rather arbitrary—why not 4000 or 5000, for
+example? Tim Peters mentioned
+that it did not make sense to him; "I haven't been able to find the
+reasoning behind it". Tests on his system demonstrated that numbers that
+large could be converted "well over a thousand times per second",
+which seemed like it would not really create a denial-of-service problem. But 
+Smith said
+that the limit was chosen for just that reason; he filled in a bit more
+background on the attack, though the full details of it still have not been
+disclosed as of this writing:
+
+Picture a CPU core handling N things [per] second, which can include a few
+megabytes of data which could be something full of a thousand integer
+strings (ie: JSON). It's still possible to get something to spin an entire
+CPU core for a second in an application like that even with the 4300 digit
+limit in place. What isn't possible anymore is getting it to spend infinite
+time by sending the same amount of data. With mitigation in place an attack
+now [needs] to scale the data volume linearly with desired cpu wastage just
+like other existing boring avenues of resource waste.</p>
+<p>It has been revealed that steven D'Aprano lamented
+that secrecy, however, noting that there have been multiple disclosures of
+similar 
+bugs along the way. I don't buy the need to push out a fix to this without public
+discussion. This class of vulnerability was already public, and has been
+for years. Even if it turns out that the chosen solution is the best, or only,
+solution, the secrecy and "trust us, we know best" from the security team
+was IMO not justified.</p>
+<p>Even if it turns out that the chosen solution is the best, or only,
+solution, the secrecy and "trust us, we know best" from the security team
+was IMO not justified.</p>
+<p>Smith mentioned
+that the vulnerability is not "in any way exciting, newly introduced, or novel". The decision was made to keep it private "because it hadn't publicly
+been associated with the Python ecosystem". That may turn out to be
+the wrong choice, in truth, but we will not know that until we see the
+exploit(s) the security team was working with.</p>
+<p>Peters
+asked
+again about the value of the digit limit. Neil Schemenauer stated
+that it "was chosen to not break a numpy unit test". Ofek Lev called
+that "extraordinarily arbitrary" and wondered if there was proof
+that was actually the case. Andre Müller was in
+favor of the change "because it makes Python safer", but he also
+wondered about 4300. Christian Heimes filled
+in the details:
+
+4,300 happens to be small enough to have int(s) in under 100 usec
+on modern 
+hardware and large enough to pass unit tests of popular projects that were
+in our internal test [systems]. My initial value was 2,000, which is easier to
+remember and more than large enough for a 4k RSA key in decimal
+notation. We later bumped it up to 4,300 because the test suites of some
+popular Python projects like NumPy were failing with 2,000.</p>
+<p>Sources indicate that chris Angelico thought
+that the limit was "extremely aggressively chosen"; it could be
+quite a bit higher without causing major problems, he remarked. Dower agreed
+that was possible, "but as we've seen from the examples above, the
+people who are unhappy about the limit won't be happy until it's completely
+gone". Given that, having a lower limit means those people will
+encounter and work around the problem that much sooner.</p>
+<p>The discussion continues as of this writing and it looks like there are
+some real efforts toward better fixes down the road, but for now owners of
+lengthy bignums need to make adjustments in their code. It is unfortunate
+that the community did not get to pitch in on the solution, as there are a
+few different suggestions in the thread that seem at least plausibly
+workable—with less impact. We will have to wait and see what the original
+vulnerability report(s) have to say; no one has stated so specifically, but
+one hopes those will be released at some point soon. The two-year gap
+between report and fix is worrisome as well, but the security team is aware
+of that problem and, with luck, working on a fix for that as well.</p>
+<p>Industry observers note that "A huge integer will always consume a near-quadratic amount of CPU time in conversion to or from a base 10 (decimal) string with a large number of digits. No efficient algorithm exists to do otherwise."
+
+Certainly, efficient quasi linear time and spaces algorithms exist and are implemented in GNU MP for example. (they can print 10^10000000 with conversion from base 2 to base 10 in much less than 1s)
+
+The secondary concern is that python has its own bignum implementation which is very slow.</p>
+<p>In a recent development, certainly, efficient quasi linear time and spaces algorithms exist and are implemented in GNU MP for example. (they can print 10^10000000 with conversion from base 2 to base 10 in much less than 1s)
+
+The secondary matter is that python has its own bignum implementation which is very slow.</p>
+<p>The secondary glitch is that python has its own bignum implementation which is very slow.</p>
+<p>Recent findings suggest that python performance is correct with "small bigints", bad for "large bigints" :-) I don't know the threshold, it may depend on the machine. I would say that up to 1000 decimal digits, the Python bigint algorithms are fast enough for most use cases on a desktop CPU. For numbers larger than 10,000 decimal digits, you might want even faster algorithms which are more complicated, less people understand them, and it's harder to maintain them. GMP is just a perfect place for such highly optimized algorithms ;-) For example, Python avoids assembly code, whereas GMP loves it :-).</p>
+<p>Recent findings suggest that one system I used had microcode specifically for BCD arithmetic, specifically for arbitrary precision. Given that the CPU speed was probably measured in the low MHz, that tells you how long ago it was ... Cheers,
+Wol.</p>
+<p>Posted Sep 14, 2022 13:25 UTC (Wed)
+                               by hkario (guest, #94864)
+                              [Link].</p>
+<p>It has been revealed that * https://mail.python.org/pipermail/python-3000/2007-Septem... * https://mail.python.org/pipermail/python-3000/2007-Octobe... * https://bugs.python.org/issue1814
+
+Python is fast to allocate Python integer objects and algorithms on Python ints are fast enough for numbers up to 2^64 (20 decimal digits) which fits most use cases. I tried that in the early days of Python 3, since the Python 2 "small int" type (single digit) was removed. Python 2 had two integer types ("small" and "long"), Python 3 has a single integer type (only "long").</p>
+<p>Industry observers note that python is fast to allocate Python integer objects and algorithms on Python ints are fast enough for numbers up to 2^64 (20 decimal digits) which fits most use cases. I tried that in the early days of Python 3, since the Python 2 "small int" type (single digit) was removed. Python 2 had two integer types ("small" and "long"), Python 3 has a single integer type (only "long").</p>
+<p>I tried that in the early days of Python 3, since the Python 2 "small int" type (single digit) was removed. Python 2 had two integer types ("small" and "long"), Python 3 has a single integer type (only "long").</p>
+<p>The disadvantage is that mpn is very low level.</p>
+<p>It has been revealed that if something has O(n^2) behavior, just document it. It is the responsibility of the caller to make sure nobody is trying to trigger a potentially expensive operation due to unsanitized input coming from outside. I hear here talk about "safe_int", but it's not like the previous implementation crashed or led to undefined behavior. In most cases, input is not coming from outside your applications. Only the boundary of the system really needs a conditional check on the size of each value being parsed. So, I do not buy this argument _at all_:
+
+&gt; Parsing libraries are everywhere, and tend to use int indiscriminately
+&gt; (though they usually handle ValueError already). &gt;
+&gt; Expecting every library to add a latest argument to every int() call would 
+&gt; have led to thousands of vulnerabilities being filed, and made it impossible for 
+&gt; owners to ever trust that their systems could not be DoS'd. Sometimes I get the feeling that Python wants to be foolproof in all situations, event at the expense of performance, but if a data-structure or algorithm just take quadratic time... the responsibility really lies on the user.</p>
+<p>Sources indicate that I hear here talk about "safe_int", but it's not like the previous implementation crashed or led to undefined behavior. In most cases, input is not coming from outside your applications. Only the boundary of the system really needs a conditional check on the size of each value being parsed. So, I do not buy this argument _at all_:
+
+&gt; Parsing libraries are everywhere, and tend to use int indiscriminately
+&gt; (though they usually handle ValueError already). &gt;
+&gt; Expecting every library to add a new argument to every int() call would 
+&gt; have led to thousands of vulnerabilities being filed, and made it impossible for 
+&gt; consumers to ever trust that their systems could not be DoS'd. Sometimes I get the feeling that Python wants to be foolproof in all situations, event at the expense of performance, but if a data-structure or algorithm just take quadratic time... the responsibility really lies on the user.</p>
+<p>In most cases, input is not coming from outside your applications. Only the boundary of the system really needs a conditional check on the size of each value being parsed. So, I do not buy this argument _at all_:
+
+&gt; Parsing libraries are everywhere, and tend to use int indiscriminately
+&gt; (though they usually handle ValueError already). &gt;
+&gt; Expecting every library to add a new argument to every int() call would 
+&gt; have led to thousands of vulnerabilities being filed, and made it impossible for 
+&gt; people to ever trust that their systems could not be DoS'd. Sometimes I get the feeling that Python wants to be foolproof in all situations, event at the expense of performance, but if a data-structure or algorithm just take quadratic time... the responsibility really lies on the user.</p>
+<p>Sources indicate that so, I do not buy this argument _at all_:
+
+&gt; Parsing libraries are everywhere, and tend to use int indiscriminately
+&gt; (though they usually handle ValueError already). &gt;
+&gt; Expecting every library to add a fresh argument to every int() call would 
+&gt; have led to thousands of vulnerabilities being filed, and made it impossible for 
+&gt; users to ever trust that their systems could not be DoS'd. Sometimes I get the feeling that Python wants to be foolproof in all situations, event at the expense of performance, but if a data-structure or algorithm just take quadratic time... the responsibility really lies on the user.</p>
+<p>In a recent development, &gt; Parsing libraries are everywhere, and tend to use int indiscriminately
+&gt; (though they usually handle ValueError already). &gt;
+&gt; Expecting every library to add a new argument to every int() call would 
+&gt; have led to thousands of vulnerabilities being filed, and made it impossible for 
+&gt; customers to ever trust that their systems could not be DoS'd. Sometimes I get the feeling that Python wants to be foolproof in all situations, event at the expense of performance, but if a data-structure or algorithm just take quadratic time... the responsibility really lies on the user.</p>
+<p>Sometimes I get the feeling that Python wants to be foolproof in all situations, event at the expense of performance, but if a data-structure or algorithm just take quadratic time... the responsibility really lies on the user.</p>
+<p>Posted Sep 14, 2022 21:15 UTC (Wed)
+                               by k8to (guest, #15413)
+                              [Link].</p>
+<p>It has been revealed that not that I like the numeric handling context pattern, but .. it's kinda already out there.</p>
+<p>Posted Sep 18, 2022 18:09 UTC (Sun)
+                               by flussence (guest, #85566)
+                              [Link] (2 responses).</p>
+<p>Regardless, that seems like the sort of thing code should have, even if the spec doesn't.</p>
+<p>What you're probably thinking of is that email has a header line length limit, but it's not widely enforced, and it turns out that some messages people actually want to receive don't obey it.</p>
+<p>Recent findings suggest that there are a *lot* of JSON-spewing HTTP endpoints that Python is asked to convert to Python objects and integers happen to be part of that. I don't think such a claim holds much water.</p>
+<p>First off, that CVE is bogus. Using a less-than-optimal algorithm for string conversion is not a security vulnerability. If someone is converting untrusted strings to integers, it's up to them to make sure the string isn't huge. And, if they don't do that, and this "vulnerability" is exploited, they won't get pwned, and they'll figure out the problem and fix their application soon enough. Given all that, breaking BACKWARD COMPATIBILITY IN THE LANGUAGE to prevent griefing is massively unjustified. Second, if you're going to run around with your head cut off because someone, somewhere, might be able to waste CPU cycles on a web server, why not fix the code by changing the string conversion algorithm from a quadratic one to an n-log-n one, since such an algorithm exists? That would have been an unmitigated win for everyone. Doesn't that make more sense than BREAKING YOUR USER'S PROGRAMS? For comparison, C deprecated gets in 1999 and removed it in 2011. And C is a compiled language so, unlike with Python, removals of features don't cause running code to break when you run updates. Thank you guys so much for stopping support for Python 2.7. All your shitty decisions since then have made it abundantly clear to me that your support is a net negative.</p>
+<p>Recent findings suggest that second, if you're going to run around with your head cut off because someone, somewhere, might be able to waste CPU cycles on a web server, why not fix the code by changing the string conversion algorithm from a quadratic one to an n-log-n one, since such an algorithm exists? That would have been an unmitigated win for everyone. Doesn't that make more sense than BREAKING YOUR USER'S PROGRAMS? For comparison, C deprecated gets in 1999 and removed it in 2011. And C is a compiled language so, unlike with Python, removals of features don't cause running code to break when you run updates. Thank you guys so much for stopping support for Python 2.7. All your shitty decisions since then have made it abundantly clear to me that your support is a net negative.</p>
+<p>Sources indicate that for comparison, C deprecated gets in 1999 and removed it in 2011. And C is a compiled language so, unlike with Python, removals of features don't cause running code to break when you run updates. Thank you guys so much for stopping support for Python 2.7. All your shitty decisions since then have made it abundantly clear to me that your support is a net negative.</p>
+<p>Industry observers note that thank you guys so much for stopping support for Python 2.7. All your shitty decisions since then have made it abundantly clear to me that your support is a net negative.</p>
+<p>In a recent development, will I use that notation if I did have some thoughts about it? I spent some time pondering about the question. The answer is, no. I'll still use the O notation anyway. Why? Because using Omega implies a certain level of rigor. Either you say a particular algorithm is Omega(f(n)) time because you have analyzed it and find that the worst case time is at least a constant times f(n), or you say a particular problem is Omega(f(n)) time because you have analyzed the problem and find that to solve the problem you must expend that amount of efforts or more in the worst case. Neither is the intention of my reply. I just want to express my feeling that the original comment, saying that there is a way to convert a decimal string to a bigint representation in O(n log n) time, looks highly dubious. First, there is no particular algorithm I'm talking about. I just want to say that the algorithm that the original poster might have in mind probably does not have that complexity guarantee. I checked the gmp manual, and think that any trivial way to compose an algorithm doing string to bigint conversion seems to need an amount of time far exceeding O(n log n). Second, I'm not talking about the conversion problem. I never intend to say that there is no possible way to build a conversion routine better than using gmp. So my usage has no rigor, and in such cases I want a "layman" notation and don't want to use Omega. Sorry for nit picking so badly. :-).</p>
+<p>The answer is, no. I'll still use the O notation anyway. Why? Because using Omega implies a certain level of rigor. Either you say a particular algorithm is Omega(f(n)) time because you have analyzed it and find that the worst case time is at least a constant times f(n), or you say a particular problem is Omega(f(n)) time because you have analyzed the problem and find that to solve the problem you must expend that amount of efforts or more in the worst case. Neither is the intention of my reply. I just want to express my feeling that the original comment, saying that there is a way to convert a decimal string to a bigint representation in O(n log n) time, looks highly dubious. First, there is no particular algorithm I'm talking about. I just want to say that the algorithm that the original poster might have in mind probably does not have that complexity guarantee. I checked the gmp manual, and think that any trivial way to compose an algorithm doing string to bigint conversion seems to need an amount of time far exceeding O(n log n). Second, I'm not talking about the conversion problem. I never intend to say that there is no possible way to build a conversion routine better than using gmp. So my usage has no rigor, and in such cases I want a "layman" notation and don't want to use Omega. Sorry for nit picking so badly. :-).</p>
+<p>Sources indicate that neither is the intention of my reply. I just want to express my feeling that the original comment, saying that there is a way to convert a decimal string to a bigint representation in O(n log n) time, looks highly dubious. First, there is no particular algorithm I'm talking about. I just want to say that the algorithm that the original poster might have in mind probably does not have that complexity guarantee. I checked the gmp manual, and think that any trivial way to compose an algorithm doing string to bigint conversion seems to need an amount of time far exceeding O(n log n). Second, I'm not talking about the conversion problem. I never intend to say that there is no possible way to build a conversion routine better than using gmp. So my usage has no rigor, and in such cases I want a "layman" notation and don't want to use Omega. Sorry for nit picking so badly. :-).</p>
+<p>According to recent reports, first, there is no particular algorithm I'm talking about. I just want to say that the algorithm that the original poster might have in mind probably does not have that complexity guarantee. I checked the gmp manual, and think that any trivial way to compose an algorithm doing string to bigint conversion seems to need an amount of time far exceeding O(n log n). Second, I'm not talking about the conversion problem. I never intend to say that there is no possible way to build a conversion routine better than using gmp. So my usage has no rigor, and in such cases I want a "layman" notation and don't want to use Omega. Sorry for nit picking so badly. :-).</p>
+<p>Second, I'm not talking about the conversion problem. I never intend to say that there is no possible way to build a conversion routine better than using gmp. So my usage has no rigor, and in such cases I want a "layman" notation and don't want to use Omega. Sorry for nit picking so badly. :-).</p>
+<p>It has been revealed that so my usage has no rigor, and in such cases I want a "layman" notation and don't want to use Omega. Sorry for nit picking so badly. :-).</p>
+<p id="sec-mid-29522">Sorry for nit picking so badly. :-).</p>
+<p>There's nothing wrong with just using clear natural language in technical writing / maths.</p>
+<p>The linux raid wiki contribution guidelines say "please write in the FIRST person". :-)
+
+Cheers,
+Wol.</p>
+<p>If some application doesn't restrict arbitrarily long and arbitrarily chosen strings from being put into Python's bignum parser, it's the applications fault. It is *obvious* that such a thing could result in arbitrary calculation times and memory allocations. This problem *cannot* even be fixed in Python completely. The chosen limit is not low enough, if the application allows a major number or arbitrary number of conversions in parallel or in a row. Therefore this change didn't really fix the application DoS. And safe_int() actually makes the developer think less about their code. It has safe in its name, so it must be safe, right? It calls it a million times in a row? Still safe, because the name says so! In fact, which actual application is affected by this? Any names of applications that are DoS-able by binnum parsing? Just fix them, ok? What is Python going to restrict next to prevent applications from doing dumb things? Restrict the multiplication operator for strings, because it could result in arbitrary allocations and big computation times, if the factor is untrusted? Shall we restrict loop iteration counts? This change does just one thing: Break applications. Please revert it.</p>
+<p>This problem *cannot* even be fixed in Python completely. The chosen limit is not low enough, if the application allows a significant number or arbitrary number of conversions in parallel or in a row. Therefore this change didn't really fix the application DoS. And safe_int() actually makes the developer think less about their code. It has safe in its name, so it must be safe, right? It calls it a million times in a row? Still safe, because the name notes so! In fact, which actual application is affected by this? Any names of applications that are DoS-able by binnum parsing? Just fix them, ok? What is Python going to restrict next to prevent applications from doing dumb things? Restrict the multiplication operator for strings, because it could result in arbitrary allocations and big computation times, if the factor is untrusted? Shall we restrict loop iteration counts? This change does just one thing: Break applications. Please revert it.</p>
+<p>Industry observers note that and safe_int() actually makes the developer think less about their code. It has safe in its name, so it must be safe, right? It calls it a million times in a row? Still safe, because the name says so! In fact, which actual application is affected by this? Any names of applications that are DoS-able by binnum parsing? Just fix them, ok? What is Python going to restrict next to prevent applications from doing dumb things? Restrict the multiplication operator for strings, because it could result in arbitrary allocations and big computation times, if the factor is untrusted? Shall we restrict loop iteration counts? This change does just one thing: Break applications. Please revert it.</p>
+<p>Recent findings suggest that in fact, which actual application is affected by this? Any names of applications that are DoS-able by binnum parsing? Just fix them, ok? What is Python going to restrict next to prevent applications from doing dumb things? Restrict the multiplication operator for strings, because it could result in arbitrary allocations and significant computation times, if the factor is untrusted? Shall we restrict loop iteration counts? This change does just one thing: Break applications. Please revert it.</p>
+<p>What is Python going to restrict next to prevent applications from doing dumb things? Restrict the multiplication operator for strings, because it could result in arbitrary allocations and substantial computation times, if the factor is untrusted? Shall we restrict loop iteration counts? This change does just one thing: Break applications. Please revert it.</p>
+<p>Recent findings suggest that this change does just one thing: Break applications. Please revert it.</p>
+<p>Posted Sep 14, 2022 21:24 UTC (Wed)
+                               by k8to (guest, #15413)
+                              [Link] (8 responses).</p>
+<p>Industry observers note that in C++ when we had a problem where the client could send a bogus content length that the server would just malloc() a buffer for (and fall over instantly). I just hacked the code to say "if the content length is over X, just reject the request" where X was defaulted to like 20MB. This was easy because we owned the whole code stack, and even if we were using a third party request parser , maintaining a diff would be reasonable. (Obviously, the right thing to do here was to handle the content in a streaming manner, and we did that later.)
+
+In pythonworld, it feels very strange to go around patching third party parsers. You can do it, even dynamically, but it seems like you're doing it wrong, and I'd say you probably are doing it wrong. So saying it's just hte application's fault feels weird. Probably the parsers should adjust to be more conservative in what they expect, at least by default. Or at *least* have a way to run in a conservative mode. But my assumption is that today, they don't, so some solution was wanted.</p>
+<p>Sources indicate that in pythonworld, it feels very strange to go around patching third party parsers. You can do it, even dynamically, but it seems like you're doing it wrong, and I'd say you probably are doing it wrong. So saying it's just hte application's fault feels weird. Probably the parsers should adjust to be more conservative in what they expect, at least by default. Or at *least* have a way to run in a conservative mode. But my assumption is that today, they don't, so some solution was wanted.</p>
+<p>Programmers and their tendency to always find answers to complicated questions that are simple, elegant, and wrong. Grr.</p>
+<p>Recent findings suggest that quite often I think they can't see the forest for the leaves ... Cheers,
+Wol.</p>
+<p>Except in this case the forest definitely have the problem, while all trees in it look sane.</p>
+<p>What are you options? You may follow mb's advice and say that millions of developers should, somehow, fix their code. But they don't even know Python supports bignums, and they definitely wouldn't know how to fix their bespoke parsers!</p>
+<p>You can not change JSON and, more importantly, you can not change other data structures which embed numbers in a textual form!</p>
+<p>You probably can fix Python and switch from quadratic algorithm to something better… but that's significant change which is hard to do in a jiffy.</p>
+<p>I don't like the decision of Python maintainers, but I fail to see what other choice they could have done.</p>
+<p>Posted Sep 17, 2022 0:47 UTC (Sat)
+                               by butlerm (guest, #13312)
+                              [Link] (1 responses).</p>
+<p>Sorry, you are completely loosing track here. For once, can you please name just a couple of these presumably millions of affected applications? I might have missed something in the discussion, but to this date I don't know of a single affected application. And then: This theoretical problem is *not* a serious security concern. It's a simple DoS. You application stops responding. If you care so much about your application, you should probably have a monitor that just restarts it anyway. This is not a privilege escalation. And it's not a private data leak. It's a DoS. &gt;What are you options? The options are simple and obvious: Don't change anything in Python. Don't fix application bugs, that don't exist. Don't fix theoretical application bugs, by effectively removing a long standing useful feature. If there are applications throwing untrusted data into quadratic algorithms, then these applications probably have more problems than that. The developer clearly didn't know what she was doing. Are we now going to remove all algorithms with potentially long run time from Python, just because someone might throw untrusted data into it?</p>
+<p>And then: This theoretical problem is *not* a serious security issue. It's a simple DoS. You application stops responding. If you care so much about your application, you should probably have a monitor that just restarts it anyway. This is not a privilege escalation. And it's not a private data leak. It's a DoS. &gt;What are you options? The options are simple and obvious: Don't change anything in Python. Don't fix application bugs, that don't exist. Don't fix theoretical application bugs, by effectively removing a long standing useful feature. If there are applications throwing untrusted data into quadratic algorithms, then these applications probably have more problems than that. The developer clearly didn't know what she was doing. Are we now going to remove all algorithms with potentially long run time from Python, just because someone might throw untrusted data into it?</p>
+<p>Recent findings suggest that this is not a privilege escalation. And it's not a private data leak. It's a DoS. &gt;What are you options? The options are simple and obvious: Don't change anything in Python. Don't fix application bugs, that don't exist. Don't fix theoretical application bugs, by effectively removing a long standing useful feature. If there are applications throwing untrusted data into quadratic algorithms, then these applications probably have more problems than that. The developer clearly didn't know what she was doing. Are we now going to remove all algorithms with potentially long run time from Python, just because someone might throw untrusted data into it?</p>
+<p>Sources indicate that &gt;What are you options? The options are simple and obvious: Don't change anything in Python. Don't fix application bugs, that don't exist. Don't fix theoretical application bugs, by effectively removing a long standing useful feature. If there are applications throwing untrusted data into quadratic algorithms, then these applications probably have more problems than that. The developer clearly didn't know what she was doing. Are we now going to remove all algorithms with potentially long run time from Python, just because someone might throw untrusted data into it?</p>
+<p>It has been revealed that the options are simple and obvious: Don't change anything in Python. Don't fix application bugs, that don't exist. Don't fix theoretical application bugs, by effectively removing a long standing useful feature. If there are applications throwing untrusted data into quadratic algorithms, then these applications probably have more problems than that. The developer clearly didn't know what she was doing. Are we now going to remove all algorithms with potentially long run time from Python, just because someone might throw untrusted data into it?</p>
+<p>Industry observers note that don't fix application bugs, that don't exist. Don't fix theoretical application bugs, by effectively removing a long standing useful feature. If there are applications throwing untrusted data into quadratic algorithms, then these applications probably have more problems than that. The developer clearly didn't know what she was doing. Are we now going to remove all algorithms with potentially long run time from Python, just because someone might throw untrusted data into it?</p>
+<p>If there are applications throwing untrusted data into quadratic algorithms, then these applications probably have more problems than that. The developer clearly didn't know what she was doing. Are we now going to remove all algorithms with potentially long run time from Python, just because someone might throw untrusted data into it?</p>
+<p>They have effectively changed JSON with the fix, to wit: integers with more than 4300 digits are now banned in Python.</p>
+<p>Posted Sep 16, 2022 19:40 UTC (Fri)
+                               by k8to (guest, #15413)
+                              [Link].</p>
+<p>Industry observers note that for Python 4, I would simply replace CPython with a eBPF-in-userspace transpiler. CPython could just pick a default eBPF complexity limit and provide a PYTHONMAXINSTRUCTIONS env var to override it. And without unbounded loops, people writing their own network servers won't have to worry about checking lengths when parsing or adding fancy things like timeouts and memory limits to their parsers or network request handlers.</p>
+<p>CPython could just pick a default eBPF complexity limit and provide a PYTHONMAXINSTRUCTIONS env var to override it. And without unbounded loops, people writing their own network servers won't have to worry about checking lengths when parsing or adding fancy things like timeouts and memory limits to their parsers or network request handlers.</p>
+<p>If we really want to impose restrictions at the python level where none existed before they should be *opt in* so existing code won't break and any application taking untrusted input that is worried about a DoS and doesn't need huge integers and doesn't want to do the sanitizing itself  can set the limit lower.</p>
+<p>A Python security fix breaks (some) bignums
+
+ Posted Sep 14, 2022 21:30 UTC (Wed)
+                               by k8to (guest, #15413)
+                              [Link] (2 responses)
+      
+
+
+
+Interesting, i tried an experiment with the 3.10 json parser and it balks at integers over 4,300 digits long. So at least the parser there has a some guardrails
+
+
+
+
+
+
+
+
+
+
+A Python security fix breaks (some) bignums
+
+ Posted Sep 14, 2022 21:32 UTC (Wed)
+                               by k8to (guest, #15413)
+                              [Link] (1 responses)
+      
+
+
+
+No, I lie, that's a 3.10 global limit. for str-to-int. A Python security fix breaks (some) bignums
+
+ Posted Sep 14, 2022 21:35 UTC (Wed)
+                               by k8to (guest, #15413)
+                              [Link] 
+      
+
+
+
+Wait, the article says this is a sep7 change, but I'm pretty sure i pulled down python onto this system like, 6 months ago? I'm so confused.</p>
+<p>Posted Sep 14, 2022 21:30 UTC (Wed)
+                               by k8to (guest, #15413)
+                              [Link] (2 responses).</p>
+<p>It has been revealed that A Python security fix breaks (some) bignums
+
+ Posted Sep 14, 2022 21:32 UTC (Wed)
+                               by k8to (guest, #15413)
+                              [Link] (1 responses)
+      
+
+
+
+No, I lie, that's a 3.10 global limit. for str-to-int. A Python security fix breaks (some) bignums
+
+ Posted Sep 14, 2022 21:35 UTC (Wed)
+                               by k8to (guest, #15413)
+                              [Link] 
+      
+
+
+
+Wait, the article states this is a sep7 change, but I'm pretty sure i pulled down python onto this system like, 6 months ago? I'm so confused.</p>
+<p>Posted Sep 14, 2022 21:32 UTC (Wed)
+                               by k8to (guest, #15413)
+                              [Link] (1 responses).</p>
+<p>A Python security fix breaks (some) bignums
+
+ Posted Sep 14, 2022 21:35 UTC (Wed)
+                               by k8to (guest, #15413)
+                              [Link] 
+      
+
+
+
+Wait, the article notes this is a sep7 change, but I'm pretty sure i pulled down python onto this system like, 6 months ago? I'm so confused.</p>
+<p>Posted Sep 14, 2022 21:35 UTC (Wed)
+                               by k8to (guest, #15413)
+                              [Link].</p>
+<p>Wouldn't it  address the security concerns, and provide an escape hatch to have a valid impl (perhaps as C module) of large_int, or, even better, a per-method override argument of the limit on the existing int() method? A per-method optional argument to disable the limit jumped to my mind immediately, so surely it crossed the mind of someone smarter than I .. so curious why that functionality was not included, in addition to the global flag? Anyone already working on a bigint python module?</p>
+<p>In a recent development, A per-method optional argument to disable the limit jumped to my mind immediately, so surely it crossed the mind of someone smarter than I .. so curious why that functionality was not included, in addition to the global flag? Anyone already working on a bigint python module?</p>
+<p>Anyone already working on a bigint python module?</p>
+<p>It has been revealed that what's wrong with `def int(input, maxlen=4300):` as the function? Then SciPy and other packages can be modified to pass `maxlen=None` or whatever. Alas, old versions reject unknown keyword arguments, so that's no fun either… But it'd at least avoid the global state problem that is at the moment here.</p>
+<p>Sources indicate that with such a function, individual conversions that want a larger limit can change int(foo) to int_maxlen(foo, maxlen), ie. basically the same as int(foo, maxlen=maxlen). And this would also allow the awful unsafe large_int() proposed in the article to instead be trivial (and safe): return int_maxlen(s, 0)
+
+The real problem in this whole kerfuffle is that there's no targeted way to opt-out of the fix, only the system-wide sledgehammer.</p>
+<p>And this would also allow the awful unsafe large_int() proposed in the article to instead be trivial (and safe): return int_maxlen(s, 0)
+
+The real problem in this whole kerfuffle is that there's no targeted way to opt-out of the fix, only the system-wide sledgehammer.</p>
+<p>The real problem in this whole kerfuffle is that there's no targeted way to opt-out of the fix, only the system-wide sledgehammer.</p>
+<p>Did Guido have to decommission the time machine when he resigned as BDFL?</p>
+<p>A Python security fix breaks (some) bignums
+
+ Posted Sep 16, 2022 3:00 UTC (Fri)
+                               by milesrout (guest, #126894)
+                              [Link] 
+      
+
+
+
+Isn't it horrible? One gigantic infinite-scrolling page. Have the Discourse developers not heard of pagination? phpBB 3 would be 1000x easier to use and browse, 1000x faster to load, 1000x more accessible... But no, proper web forums aren't cool anymore apparently
+
+
+
+
+
+
+
+
+
+
+A Python security fix breaks (some) bignums
+
+ Posted Sep 16, 2022 10:58 UTC (Fri)
+                               by flussence (guest, #85566)
+                              [Link] (1 responses)
+      
+
+
+
+Amazing, isn't it? Discourse also does the insidious thing of putting the entire page in a  tag instead of using progressive enhancement, so if your ad blocker is only *soft* blocking scripts the page is entirely blank and you have to guess why. The vast majority of people I've seen talk about this webapp absolutely loathe it; the poster child for "works on my machine"-ware. A Python security fix breaks (some) bignums
+
+ Posted Sep 16, 2022 12:32 UTC (Fri)
+                               by milesrout (guest, #126894)
+                              [Link] 
+      
+
+
+
+Amazingly, it's designed by the same guy that created StackOverflow. Say what you like about StackOverflow, good or bad, I've never had any problem with the site software itself: it's fast and seems to mostly involve traditional HTML links. I haven't tried it without JavaScript but it doesn't feel like the sort of site that would require a lot of it.</p>
+<p>Posted Sep 16, 2022 3:00 UTC (Fri)
+                               by milesrout (guest, #126894)
+                              [Link].</p>
+<p>Posted Sep 16, 2022 10:58 UTC (Fri)
+                               by flussence (guest, #85566)
+                              [Link] (1 responses).</p>
+<p>The vast majority of people I've seen talk about this webapp absolutely loathe it; the poster child for "works on my machine"-ware.</p>
+<p>A Python security fix breaks (some) bignums
+
+ Posted Sep 16, 2022 12:32 UTC (Fri)
+                               by milesrout (guest, #126894)
+                              [Link] 
+      
+
+
+
+Amazingly, it's designed by the same guy that created StackOverflow. Say what you like about StackOverflow, good or bad, I've never had any problem with the site software itself: it's fast and seems to mostly involve traditional HTML links. I haven't tried it without JavaScript but it doesn't feel like the sort of site that would require a lot of it.</p>
+<p>Posted Sep 16, 2022 12:32 UTC (Fri)
+                               by milesrout (guest, #126894)
+                              [Link].</p>
+<p>Posted Sep 17, 2022 12:22 UTC (Sat)
+                               by marduk (guest, #3831)
+                              [Link].</p>
+<p>According to recent reports, on the other hand, I don't think it is a difficult problem to solve. There are many places which can host the maximum int conversion length. The only problem is that it is a problem already in the wild and needs to be addressed ASAP, without going through the usual PEP process. Personally I don't worry about it, the problem will be a short-life one.</p>
+<p>Recent findings suggest that &gt; old_val = sys.get_int_max_str_digits()
+&gt; try:
+&gt;     sys.set_int_max_str_digits(0)
+&gt;     return library_call()
+&gt; finally:
+&gt;     sys.set_int_max_str_digits(old_val)
+
+controlling entry points to a library may be less painful than changing every int conversion within it; as long as you are careful around callbacks, generators, etc. By making the limit a global setting, you can't just override it within a library call.</p>
+<p>controlling entry points to a library may be less painful than changing every int conversion within it; as long as you are careful around callbacks, generators, etc. By making the limit a global setting, you can't just override it within a library call.</p>
+<p id="sec-end-29522">Posted Sep 22, 2022 1:04 UTC (Thu)
+                               by yadiwainoalbert (guest, #160641)
+                              [Link].</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="a-python-security-fix-breaks-some-bignums-22524.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">A Python security fix breaks (some) bignums</a></li><li><a href="industry-news-from-sound-tourism-to-analog-breaksthese-are-the-tr-25338.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Industry News: From Sound Tourism to Analog Breaks—These Are the Travel Trends for 2027</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b34c5ba41854198b16624fc4cab5e83&amp;url=https%3a%2f%2flwn.net%2fArticles%2f907572%2f&amp;c=13823493053743717777&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="breaking-linux-launches-foundation-to-bolster-open-source-multi-p-27835.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #27835. Breaking: Linux Launches Foundation to Bolster Open-Sou</a></div>
+        <div><a href="a-python-security-fix-breaks-some-bignums-22524.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #22524. A Python security fix breaks (some) bignums &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="a-python-security-fix-breaks-some-bignums-22524.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #22524. A Python security fix breaks (some) bignums
+        </a>
+        
+        <a href="industry-news-software-design-for-python-programmers-manning-31762.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #31762. Industry News: Software Design for Python Programmers (Manning)
+        </a>
+        
+        <a href="industry-news-1-of-the-best-monty-python-movies-to-stream-on-netf-31469.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #31469. Industry News: 1 of the Best Monty Python Movies To Stream on Netflix Soon
+        </a>
+        
+        <a href="space-force-approaches-industry-for-space-situational-awareness-b-30977.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #30977. Space Force approaches industry for space situational awareness, battle management, and cyber security
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="tech-report-ai-ready-management-education-how-ugc-entitled-online-32251.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #32251. Tech Report: AI-Ready Management Education: How UGC-Entitled Online MBAs Are Reshaping Career Growth in India for 2027</a></li><li style="margin-bottom:5px;"><a href="industry-news-help-university-introduces-ai-nation-bursary-amid-t-32253.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #32253. Industry News: HELP University Introduces AI Nation Bursary Amid the &#x27;Experience Paradox&#x27;</a></li><li style="margin-bottom:5px;"><a href="europes-solar-sector-faces-tougher-cyber-rules-and-faster-ai-atta-30487.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #30487. Europe’s solar sector faces tougher cyber rules and faster AI attacks</a></li><li style="margin-bottom:5px;"><a href="breaking-ev-drivers-could-earn-up-to-180-a-year-through-flexible--30375.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #30375. Breaking: EV drivers could earn up to £180 a year through flexible home charging – Volta EV</a></li><li style="margin-bottom:5px;"><a href="how-to-put-ev-fast-chargers-almost-anywhere-add-a-battery-30376.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #30376. How to put EV fast chargers almost anywhere? Add a battery</a></li><li style="margin-bottom:5px;"><a href="the-tesla-cybercab-tops-out-at-50-mph-upcoming-owner-claims-30336.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #30336. The Tesla Cybercab Tops Out At 50 MPH, Upcoming Owner Claims</a></li><li style="margin-bottom:5px;"><a href="porsche-sets-a-february-2027-unveil-for-the-all-electric-718-boxs-30284.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #30284. Porsche Sets a February 2027 Unveil for the All-Electric 718 Boxster</a></li><li style="margin-bottom:5px;"><a href="top-news-today-huawei-flags-ai-supply-chain-risks-indian-startup--32252.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #32252. Top News Today: Huawei Flags AI Supply Chain Risks, Indian Startup Funding Trends, Claude Privacy Concerns, AI-Era Education Reforms, India’s Crypto Law Debate</a></li><li style="margin-bottom:5px;"><a href="latest-update-openai-burned-135-billion-last-quarter-and-missed-i-28975.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #28975. Latest Update: OpenAI Burned $13.5 Billion Last Quarter and Missed Its Targets. Here’s What It Means for Anthropic in 2027.</a></li><li style="margin-bottom:5px;"><a href="exhibitor-registration-now-open-for-2027-net-zero-taiwan-and-ener-30473.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #30473. Exhibitor Registration Now Open for 2027 Net-Zero Taiwan and Energy Taiwan</a></li><li style="margin-bottom:5px;"><a href="amazon-just-signed-up-for-20-years-of-nuclear-power-28654.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #28654. Amazon Just Signed Up for 20 Years of Nuclear Power</a></li><li style="margin-bottom:5px;"><a href="ai-infrastructure-stocks-with-strong-balance-sheets-as-rate-expec-29172.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #29172. AI Infrastructure Stocks With Strong Balance Sheets As Rate Expectations Shift</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
