@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Report: Custom C++/CUDA Engine ‘Nibbler’ Pushes Qwen4-35B To 1,249 Tokens Per Second On NVIDIA’s RTX Spark Windows On Arm Laptops — Up To 15x Faster Than Llama.cpp</title>
+    <meta name="description" content="Industry observers note that sometimes, stripping away Python and external CUDA library bloat pays huge dividends. Look no further than Nibbler 0.4.2, a li">
+    <meta name="keywords" content="tech, custom, cuda, engine, nibbler, pushes">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews3/artikel/tech-report-custom-ccuda-engine-nibbler-pushes-qwen4-35b-to-1249--33599.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Tech Report: Custom C++/CUDA Engine ‘Nibbler’ Pushes Qwen4-35B To 1,249 Tokens Per Second On NVIDIA’s RTX Spark Windows On Arm Laptops — Up To 15x Faster Than Llama.cpp">
+    <meta property="og:description" content="Industry observers note that sometimes, stripping away Python and external CUDA library bloat pays huge dividends. Look no further than Nibbler 0.4.2, a li">
+    <meta property="og:image" content="https://cdn.wccftech.com/wp-content/uploads/2026/12/NVIDIA-RTX-Spark-Windows-11-On-Arm-Qwen4-35B-1.jpg">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews3/artikel/tech-report-custom-ccuda-engine-nibbler-pushes-qwen4-35b-to-1249--33599.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-30T21:31:18+07:00">
+    <meta name="pubdate" content="2026-12-18T19:22:42+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tech Report: Custom C++/CUDA Engine ‘Nibbler’ Pushes Qwen4-35B To 1,249 Tokens Per Second On NVIDIA’s RTX Spar", "image": ["https://cdn.wccftech.com/wp-content/uploads/2026/12/NVIDIA-RTX-Spark-Windows-11-On-Arm-Qwen4-35B-1.jpg"], "datePublished": "2026-12-18T19:22:42+07:00", "dateModified": "2026-12-30T21:31:18+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews3/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews3/artikel/tech-report-custom-ccuda-engine-nibbler-pushes-qwen4-35b-to-1249--33599.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews3/"}, {"@type": "ListItem", "position": 2, "name": "Hardware & Chips", "item": "https://slametalbarkah.github.io/allnews3/category-hardware-chips.html"}, {"@type": "ListItem", "position": 3, "name": "Tech Report: Custom C++/CUDA Engine ‘Nibbler’ Pushes Qwen4-35B To 1,249 Tokens Per Second On NVIDIA’s RTX Spar", "item": "https://slametalbarkah.github.io/allnews3/artikel/tech-report-custom-ccuda-engine-nibbler-pushes-qwen4-35b-to-1249--33599.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Tech Report: Custom C++/CUDA Engine ‘Nibbler’ Pushes Qwen4-35B To 1,249 Tokens P?", "acceptedAnswer": {"@type": "Answer", "text": "Industry observers note that sometimes, stripping away Python and external CUDA library bloat pays huge dividends. Look no further than Nibbler 0.4.2, a lightweight 8 MB C++/CUDA inference engine built to serve the native NVFP4 weights of Alibaba's Qwen4-35B model on NVIDIA's RTX Spark laptops. On a"}}, {"@type": "Question", "name": "What are the key details about Tech Report: Custom C++/CUDA Engine ‘Nibbler’ Pushes Qwen4-35B To 1,249 Tokens P?", "acceptedAnswer": {"@type": "Answer", "text": "In a recent development, to appreciate why Nibbler’s numbers are so impressive, it helps to look at what Alibaba packed into Qwen4-35B-A3B. Under the hood, it is a 57-billion-parameter hybrid Mixture-of-Experts (MoE) model built around a 35B text backbone (where only 3B active parameters fire per to"}}]}</script>
+    <meta property="article:section" content="Hardware &amp; Chips">
+    <meta property="article:published_time" content="2026-12-18T19:22:42+07:00">
+    <meta property="article:modified_time" content="2026-12-30T21:31:18+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Report: Custom C++/CUDA Engine ‘Nibbler’ Pushes Qwen4-35B To 1,249 Tokens Per Second On NVIDIA’s RTX Spark Windows On Arm Laptops — Up To 15x Faster Than Llama.cpp">
+    <meta name="twitter:description" content="Industry observers note that sometimes, stripping away Python and external CUDA library bloat pays huge dividends. Look no further than Nibbler 0.4.2, a li">
+    <meta name="twitter:image" content="https://cdn.wccftech.com/wp-content/uploads/2026/12/NVIDIA-RTX-Spark-Windows-11-On-Arm-Qwen4-35B-1.jpg">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-hardware-chips.html" class="cat-badge">Hardware & Chips</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">📈 Bullish</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Tech Report: Custom C++/CUDA Engine ‘Nibbler’ Pushes Qwen4-35B To 1,249 Tokens Per Second On NVIDIA’s RTX Spark Windows On Arm Laptops — Up To 15x Faster Than Llama.cpp</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 <time datetime="2026-12-18T19:22:42+07:00">18 Dec 2026, 19:22 (12 days ago)</time> &bull; ⏱️ 4 min read (850 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Tech Report: Custom C++/CUDA Engine ‘Nibbler’ Pushes Qwen4-35B To 1,249 Tokens Per Second On NVIDIA’s RTX Spark Windows On Arm Laptops — Up To 15x Faster Than Llama.cpp%20https://slametalbarkah.github.io/allnews3/artikel/tech-report-custom-ccuda-engine-nibbler-pushes-qwen4-35b-to-1249--33599.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Tech Report: Custom C++/CUDA Engine ‘Nibbler’ Pushes Qwen4-35B To 1,249 Tokens Per Second On NVIDIA’s RTX Spark Windows On Arm Laptops — Up To 15x Faster Than Llama.cpp&url=https://slametalbarkah.github.io/allnews3/artikel/tech-report-custom-ccuda-engine-nibbler-pushes-qwen4-35b-to-1249--33599.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Industry observers note that sometimes, stripping away Python and external CUDA library bloat pays huge dividends.</li><li style='margin-bottom:6px;'>In a recent development, to appreciate why Nibbler’s numbers are so impressive, it helps to look at what Alibaba packed into Qwen4-35B-A3B.</li><li style='margin-bottom:6px;'>We recently covered how Google’s LiteRT-LM squeezed Qwen4-35B onto 16GB RTX 5080 laptops and M6 Macs by heavily quantizing the experts down to 2 or 3 bits and streaming embeddings from SSD.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-33599"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-33599"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-33599"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Tech Report: Custom C++/CUDA Engine ‘Nibbler’ Pushes Qwen4-35B To 1,249 Tokens Per Second On NVIDIA’s RTX Spark Windows On Arm Laptops — Up To 15x Faster Than Llama.cpp" loading="lazy" src="https://cdn.wccftech.com/wp-content/uploads/2026/12/NVIDIA-RTX-Spark-Windows-11-On-Arm-Qwen4-35B-1.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-33599">Industry observers note that sometimes, stripping away Python and external CUDA library bloat pays huge dividends. Look no further than Nibbler 0.4.2, a lightweight 8 MB C++/CUDA inference engine built to serve the native NVFP4 weights of Alibaba's Qwen4-35B model on NVIDIA's RTX Spark laptops. On a single request, it hits an average throughput of 411 tokens per second across coding benchmarks, while spiking up to a blistering 1,249 tokens per second when rewriting files!</p>
+<p>In a recent development, to appreciate why Nibbler’s numbers are so impressive, it helps to look at what Alibaba packed into Qwen4-35B-A3B. Under the hood, it is a 57-billion-parameter hybrid Mixture-of-Experts (MoE) model built around a 35B text backbone (where only 3B active parameters fire per token), paired with a ~20B n-gram embedding table, a 2B Multi-Token Prediction (MTP) module, and native support for a 1-million-token context window.</p>
+<p>We recently covered how Google’s LiteRT-LM squeezed Qwen4-35B onto 16GB RTX 5080 laptops and M6 Macs by heavily quantizing the experts down to 2 or 3 bits and streaming embeddings from SSD.</p>
+<p>On dedicated AI workstations like NVIDIA’s RTX Spark, however, you don't need to sacrifice precision to fit the model in memory. Instead, the main bottleneck is the runtime, the software engine responsible for loading the model and feeding its math to the GPU. General-purpose runtimes like llama.cpp or Python-heavy servers carry layers of abstraction that leave massive amounts of tensor performance — the raw matrix-math throughput of NVIDIA’s dedicated AI Tensor Cores — on the proverbial table, and so fail to fully exploit NVIDIA’s native NVFP4 (4-bit floating-point) format and the built-in multi-token prediction head of Alibaba's Qwen4-35B.</p>
+<p>Recent findings suggest that in contrast, Nibbler is a bare-metal, 8 MB C++/CUDA binary with zero external Python or CUDA library dependencies. It strips out that middleware entirely and reads NVIDIA’s official NVFP4 expert weights straight off the silicon with zero bit-crushing shortcuts.</p>
+<p>In a recent development, this brings us to the core of this topic. Nibbler 0.4.2 is able to achieve such massively high throughputs on Qwen4-35B by combining three low-level optimizations tailored specifically for NVIDIA's Blackwell silicon:.</p>
+<p>Even so, readers shouldn't expect a throughput of 1,249 tokens per second on every prompt. Because Nibbler relies heavily on draft acceptance (how often the MTP module correctly predicts upcoming words), the throughput varies dramatically depending on the task.</p>
+<p id="sec-mid-33599">In a recent development, for instance, when refactoring existing code or rewriting text into a different tense, the structure is already laid out. Draft acceptance rates then skyrocket to 73–76 percent, letting the GPU accept multiple predicted tokens per pass and hit quadruple-digit speeds (averaging 411 tokens per second across 15 coding tests, and 224–264 tokens per second when writing brand-new code from scratch).</p>
+<p>Industry observers note that when writing an original short story, essay, or translating text into German, however, upcoming words are far less predictable. Draft acceptance then drops to 34–45 percent, bringing single-request speeds down to a still-respectable 128.6–164.2 tokens per second (averaging roughly 148–179 tokens per second across general prose tasks).</p>
+<p>Unlike general-purpose engines that run across older GeForce cards, Nibbler 0.4.2 is built exclusively for Windows 11 on Arm laptops powered by NVIDIA’s RTX Spark (N1X) processor (requiring driver 616.41 or newer). Developer Helge Keck benchmarked the release on a Surface Laptop Ultra equipped with 128 GB of unified memory (with at least 32 GB allocated to the GPU via the NVIDIA app) — while it runs on consumer laptop hardware, it relies on high-capacity unified memory and native Blackwell FP4 Tensor Cores rather than squeezing into a 16 GB discrete GPU. Do note that it won't run on standard x86 PCs or discrete GeForce RTX graphics cards.</p>
+<p>Ultimately, Nibbler 0.4.2 proves just how much raw performance is left on the table when heavy, general-purpose runtimes like llama.cpp sit between modern silicon and large language models. By pairing bare-metal C++/CUDA execution with native NVFP4 weights and multi-token prediction, independent developer Helge Keck has turned NVIDIA RTX Spark (N1X) Windows 11 on Arm laptops into blistering local AI machines — delivering 411 tokens per second mean coding speeds and up to 1,249 tokens per second file rewrites on Qwen4-35B without sacrificing model precision.</p>
+<p>For users running compatible RTX Spark Windows on Arm hardware with at least 32 GB of allocated GPU memory, both the standalone Nibbler 0.4.2 inference server and the companion Nibbler App 0.3.0 desktop client are available to download now on GitHub — no Python environments or external CUDA toolkits required.</p>
+<p>Industry observers note that about the author:  Rohail Saleem reports on the business of AI and semiconductors for Wccftech: the chips, data centers and compute deals behind companies such as NVIDIA, AMD, TSMC, OpenAI and Anthropic, and what those deals mean for the hardware people buy. He has written more than 3000 articles for Wccftech since 2019, often reading earnings reports, supply-chain data and analyst notes to explain where the money and the hardware are going. He holds a commerce degree from the University of Toronto's Rotman Commerce program.</p>
+<p id="sec-end-33599">See more of Wccftech on Google
+
+ Add to favorites.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="nvidias-rtx-3090-compiles-146-million-lines-of-linux-kernel-code--33585.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">NVIDIA’s RTX 3090 Compiles 1.46 Million Lines Of Linux Kernel Code In Just 0.57 Seconds, Nearly 49x Faster Than AMD’s EPYC CPU</a></li><li><a href="tech-is-almost-60-of-the-sp-projected-growth-next-year-per-adam-p-33165.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Is “Almost 60% of the S&amp;P Projected Growth Next Year,” per Adam Parker. Nvidia and Microsoft Can’t Afford Misses</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b3515aef9324674aa17e4bc3cc79be9&amp;url=https%3a%2f%2fwccftech.com%2fcustom-c-cuda-engine-nibbler-pushes-qwen4-35b-to-1249-tokens-per-second-on-nvidias-rtx-spark-windows-on-arm-laptops-up-to-15x-faster-than-llama-cpp%2f&amp;c=9332462956102832923&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="gbank-financial-holdings-highlights-gaming-payments-milestone-fol-34493.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #34493. GBank Financial Holdings Highlights Gaming Payments Mil</a></div>
+        <div><a href="substantial-law-cyberattacks-nearly-double-as-ai-aids-social-engi-29629.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #29629. Substantial Law Cyberattacks Nearly Double as AI Aids S &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="nvidias-rtx-3090-compiles-146-million-lines-of-linux-kernel-code--33585.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #33585. NVIDIA’s RTX 3090 Compiles 1.46 Million Lines Of Linux Kernel Code In Just 0.57 Seconds, Nearly 49x Faster Than AMD’s EPYC CPU
+        </a>
+        
+        <a href="tech-is-almost-60-of-the-sp-projected-growth-next-year-per-adam-p-33165.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #33165. Tech Is “Almost 60% of the S&P Projected Growth Next Year,” per Adam Parker. Nvidia and Microsoft Can’t Afford Misses
+        </a>
+        
+        <a href="breaking-googles-tpu-pod-costs-64-less-than-nvidias-rack-per-giga-32986.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #32986. Breaking: Google’s TPU Pod Costs 64% Less Than Nvidia’s Rack. Per Gigawatt, Bernstein Finds Almost No Gap. Good News for Nvidia
+        </a>
+        
+        <a href="these-rtx-spark-laptops-check-all-the-boxes-creative-work-ai-and--29843.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #29843. These RTX Spark laptops check all the boxes: Creative work, AI, and gaming
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="coforge-combines-nexa-and-nuuron-to-speed-up-ai-powered-insurance-34589.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #34589. Coforge combines NEXA and Nuuron to speed up AI-powered insurance product rolls out- Here’s how</a></li><li style="margin-bottom:5px;"><a href="cathie-woods-flagship-fund-still-makes-tesla-its-biggest-bet-the--33607.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #33607. Cathie Wood’s Flagship Fund Still Makes Tesla Its Biggest Bet. The Stock Is Down 14% This Year, but Baird Sees Two 2027 Catalysts</a></li><li style="margin-bottom:5px;"><a href="you-cant-put-the-genie-back-in-the-bottle-states-dan-ives-nvidia--33511.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #33511. ‘You Can’t Put the Genie Back in the Bottle,’ States Dan Ives. NVIDIA Is Down 24% This Year as Megaspeed Questions Linger Before CES</a></li><li style="margin-bottom:5px;"><a href="8-linux-myths-that-are-preventing-you-from-switching-and-why-they-33175.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #33175. 8 Linux myths that are preventing you from switching (and why they’re wrong)</a></li><li style="margin-bottom:5px;"><a href="industry-news-uks-financial-watchdog-warns-consumers-not-to-share-34435.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #34435. Industry News: UK’s Financial Watchdog Warns Consumers Not to Share Banking Details With AI Agents</a></li><li style="margin-bottom:5px;"><a href="nvidia-stock-could-double-next-year-heres-why-i-still-wouldnt-buy-33504.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #33504. Nvidia Stock Could Double Next Year. Here&#x27;s Why I Still Wouldn&#x27;t Buy It.</a></li><li style="margin-bottom:5px;"><a href="ai-and-donor-data-at-upcoming-york-nonprofits-the-year-end-data-s-34072.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #34072. AI and Donor Data at Upcoming York Nonprofits: The Year-End Data-Security Gap</a></li><li style="margin-bottom:5px;"><a href="in-hellonation-insurance-expert-paul-cribbs-outlines-business-ins-34623.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #34623. In HelloNation, Insurance Expert Paul Cribbs Outlines Business Insurance Essentials</a></li><li style="margin-bottom:5px;"><a href="is-tesla-stock-a-buy-below-400-without-a-spacex-deal-heres-my-hon-33621.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #33621. Is Tesla Stock a Buy Below $400 Without a SpaceX Deal? Here&#x27;s My Honest Take.</a></li><li style="margin-bottom:5px;"><a href="industry-news-meta-urges-iphone-owners-to-enhancement-over-danger-33388.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #33388. Industry News: Meta urges iPhone owners to enhancement over dangerous malware</a></li><li style="margin-bottom:5px;"><a href="industry-news-the-real-reason-structured-gaming-sessions-can-beat-34321.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #34321. Industry News: The Real Reason Structured Gaming Sessions Can Beat Passive Screen Time for Stress Relief</a></li><li style="margin-bottom:5px;"><a href="google-expects-to-match-nvidia-on-ai-chip-volume-in-2027-reuters--32979.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #32979. Google expects to match Nvidia on AI chip volume in 2027, Reuters reports</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

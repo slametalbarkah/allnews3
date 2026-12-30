@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breaking: Data Deduplication with Linux</title>
+    <meta name="description" content="Lessfs offers a flexible solution to utilize data deduplication on affordable commodity hardware. In recent years, the storage industry has been busy provi">
+    <meta name="keywords" content="data, deduplication, linux">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews3/artikel/breaking-data-deduplication-with-linux-33979.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Breaking: Data Deduplication with Linux">
+    <meta property="og:description" content="Lessfs offers a flexible solution to utilize data deduplication on affordable commodity hardware. In recent years, the storage industry has been busy provi">
+    <meta property="og:image" content="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews3/artikel/breaking-data-deduplication-with-linux-33979.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-30T21:43:10+07:00">
+    <meta name="pubdate" content="2011-08-25T00:00:00+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Breaking: Data Deduplication with Linux", "image": ["https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk"], "datePublished": "2011-08-25T00:00:00+07:00", "dateModified": "2026-12-30T21:43:10+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews3/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews3/artikel/breaking-data-deduplication-with-linux-33979.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews3/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnews3/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Breaking: Data Deduplication with Linux", "item": "https://slametalbarkah.github.io/allnews3/artikel/breaking-data-deduplication-with-linux-33979.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Breaking: Data Deduplication with Linux?", "acceptedAnswer": {"@type": "Answer", "text": "Lessfs offers a flexible solution to utilize data deduplication on\naffordable commodity hardware."}}, {"@type": "Question", "name": "What are the key details about Breaking: Data Deduplication with Linux?", "acceptedAnswer": {"@type": "Answer", "text": "In recent years, the storage industry has been busy providing\nsome of the most advanced features to its customers, including\ndata deduplication. Data deduplication is a unique data\ncompression technique used to eliminate redundant data and decrease the total\ncapacities consumed on an enabled storage"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2011-08-25T00:00:00+07:00">
+    <meta property="article:modified_time" content="2026-12-30T21:43:10+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Breaking: Data Deduplication with Linux">
+    <meta name="twitter:description" content="Lessfs offers a flexible solution to utilize data deduplication on affordable commodity hardware. In recent years, the storage industry has been busy provi">
+    <meta name="twitter:image" content="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Breaking: Data Deduplication with Linux</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 <time datetime="2011-08-25T00:00:00+07:00">25 Aug 2011, 00:00 (5606 days ago)</time> &bull; ⏱️ 14 min read (2704 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Breaking: Data Deduplication with Linux%20https://slametalbarkah.github.io/allnews3/artikel/breaking-data-deduplication-with-linux-33979.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Breaking: Data Deduplication with Linux&url=https://slametalbarkah.github.io/allnews3/artikel/breaking-data-deduplication-with-linux-33979.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Lessfs offers a flexible solution to utilize data deduplication on
+affordable commodity hardware.</li><li style='margin-bottom:6px;'>In recent years, the storage industry has been busy providing
+some of the most advanced features to its customers, including
+data deduplication.</li><li style='margin-bottom:6px;'>Sources indicate that one ideal use-case scenario is when multiple
+copies of a large e-mail message are distributed and stored on a mail server.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-33979"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-33979"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-33979"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Breaking: Data Deduplication with Linux" loading="lazy" src="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-33979">Lessfs offers a flexible solution to utilize data deduplication on
+affordable commodity hardware.</p>
+<p>In recent years, the storage industry has been busy providing
+some of the most advanced features to its customers, including
+data deduplication. Data deduplication is a unique data
+compression technique used to eliminate redundant data and decrease the total
+capacities consumed on an enabled storage volume. A volume can refer to a
+disk device, a partition or a grouped set of disk devices all represented
+as single device. During the process of deduplication, redundant data is
+deleted, leaving a single copy of the data to be stored on the storage
+volume.</p>
+<p>Sources indicate that one ideal use-case scenario is when multiple
+copies of a large e-mail message are distributed and stored on a mail server. An
+e-mail message the size of just a couple megabytes does not seem too bad, but
+if it were
+sent and forwarded to more than 100 recipients—that's
+more than 200MB of copies of the same file(s).</p>
+<p>In a recent development, another great
+example is in the arena of host virtualization. In recent years,
+virtualization has been the hottest trend in server administration. If
+you are deploying multiple virtual guests across a network that may
+share the same common operating system image, data deduplication 
+significantly can reduce the total size of capacity consumed to a single
+copy and, in turn, reference the differences when and where needed.</p>
+<p>Again,
+the primary focus of this technology is to identify large sections of
+data that can include entire files or large sections of files, which are
+identical, and store only one copy of it. Other benefits include
+reduced costs for additional capacities of storage equipment, which, in
+turn, can be used to increase volume sizes or protect large numbers of
+existing volumes (such as RAID, archivals and so on). Using less storage equipment
+also leads to a reduced cost in energy, space and cooling.</p>
+<p>Two types of data deduplication exist: post-process
+and inline deduplication. Each has its advantages and disadvantages. To
+summarize, post-process deduplication occurs after the data has been
+written to the storage volume in a separate process. While you are
+not losing performance in computing the necessary deduplication,
+multiple copies of a single file will be written multiple times, until
+post-process deduplication has completed, and this may become problematic
+if the available capacity becomes low. During inline deduplication,
+less storage is required, because all deduplication is handled in real time
+as the data is written to the storage volume, although you will notice a
+degradation in performance as the process attempts to identify redundant
+copies of the data coming in.</p>
+<p>Sources indicate that storage technology manufacturers have been providing the technology as
+part of their proprietary and external storage solutions, but with Linux,
+it also is possible to use the same technology on commodity and very
+affordable hardware. The solutions provided by these storage technology
+manufacturers are in some cases available only on the physical device
+level (that is, the block level) and are able to work only with redundant streams
+of data blocks as opposed to individual files, because the logic is unable
+to recognize separate files over the most commonly used protocols, such
+as SCSI, Serial Attached SCSI (SAS), Fibre Channel, InfiniBand and even
+Serial ATA (SATA). This is referred to as a chunking method. The filesystem
+I cover here is Lessfs, a block-level-based deduplication
+and FUSE-enabled Linux filesystem.</p>
+<p>According to recent reports, FUSE or Filesystem in USEr Space is a kernel module commonly seen
+on UNIX-like operating systems, which provides the ability for users
+to create their own filesystems without touching kernel code. It is
+designed to run filesystem code in user space while the FUSE module
+acts as a bridge for communication to the kernel interfaces.</p>
+<p>According to recent reports, in order to use these filesystems, it is required to install FUSE on the
+system. Most mainstream Linux distributions, such as Ubuntu and Fedora,
+most likely will have the module and userland tools already preinstalled,
+most likely to support the ntfs-3g filesystem.</p>
+<p>Industry observers note that lessfs is a high-performance inline data deduplication filesystem
+written for Linux and is presently licensed under the GNU General Public
+License version 3. It also supports LZO, QuickLZ and BZip compression (among
+a couple others), and data encryption. At the time of this writing, the latest
+stable version is 1.3.3.1, which can be downloaded from the SourceForge
+project page: http://sourceforge.net/projects/lessfs/files/lessfs.</p>
+<p>In a recent development, before installing the lessfs package, make sure
+you install all known dependencies for it. Some, if not most, of
+these dependencies may be available in your distribution's package
+repositories. You will need to install a few manually though, including mhash, tokyocabinet and fuse (if not already
+installed).</p>
+<p>According to recent reports, your distribution may have the libraries for mhash2 either
+available or installed, but lessfs still requires mhash. This
+also can be downloaded from SourceForge:
+http://sourceforge.net/projects/mhash/files/mhash. At the
+time of this writing,
+the latest stable build is 0.9.9.9. Download, build and install the
+package:
+
+
+$ tar xvzf mhash-0.9.9.9.tar.gz
+$ cd mhash-0.9.9.9/
+$ ./configure
+$ make
+$ sudo make install.</p>
+<p>Lessfs also requires tokyocabinet,
+as it is the main database on which it relies. The latest stable build is
+1-4.47. To build tokyocabinet, you need to have zlib1g-dev and
+libbz2-dev already installed, which usually are provided by most, if not
+all, mainstream Linux distributions.</p>
+<p>Recent findings suggest that download, build and install the
+package using the same configure,
+make and sudo make install commands
+from earlier. On 32-bit systems, you need to append
+--enable-off64
+to the configure command. Failure to use
+--enable-off64 limits the
+databases to a 2GB file size.</p>
+<p>In a recent development, if it is not already installed or if you want to use the latest
+and greatest stable build of FUSE, download it from 
+SourceForge: http://sourceforge.net/projects/fuse. At
+the time of this writing, the latest stable build is 2.8.5. Download, build
+and install the package using the same configure,
+make and sudo make
+install commands from earlier.</p>
+<p>After resolving all the more obscure dependencies, you're ready
+to build and install the lessfs package. Download, build and install the
+package using the same configure,
+make and sudo make install commands
+from earlier.</p>
+<p>Now you're ready to go, but before you can do anything, some
+preparation is needed. In the lessfs source directory, there is
+a subdirectory called etc/, and in it is a configuration file. Copy the
+configuration file to the system's /etc directory path:
+
+
+$ sudo cp etc/lessfs.cfg /etc/.</p>
+<p>It has been revealed that this file defines the location of the databases among a few other
+details (which I discuss later in this article, but for now let's
+concentrate on getting the filesystem up and running). You will need
+to create the directory path for the file data (default is /data/dta) and
+also for the metadata (default is /data/mta) for all file I/O operations
+sent to/from the lessfs filesystem. Create the directory paths:
+
+
+$ sudo mkdir -p /data/{dta,mta}.</p>
+<p>Initialize the databases in the directory paths with the mklessfs command:
+
+
+$ sudo mklessfs -c /etc/lessfs.cfg.</p>
+<p>Industry observers note that the -c option is used to specify the path and name of the configuration
+file. A man page does not exist for the command, but you still
+can invoke the on-line menu with the -h command option.</p>
+<p>In a recent development, now that the databases have been
+initialized, you're ready to mount a lessfs-enabled filesystem. In
+the following example, let's mount it to the /mnt path:
+
+
+$ sudo lessfs /etc/lessfs.cfg /mnt.</p>
+<p>Industry observers note that when mounted, the filesystem assumes the total capacity of the
+filesystem to which it is being mounted. In my case, it is the filesystem
+on /dev/sda1:
+
+
+$ df -t fuse.lessfs
+Filesystem        1K-blocks      Used Available Use% Mounted on
+lessfs              5871080   3031812   2541028  55% /mnt
+
+$ df -t ext4
+Filesystem        1K-blocks      Used Available Use% Mounted on
+/dev/sda1           5871080   3031812   2541028  55% /.</p>
+<p>Presently, you should see nothing but a hidden .lessfs subdirectory
+when listing the contents of the newly mounted lessfs volume:
+
+
+$ ls -a /mnt/
+. .. .lessfs.</p>
+<p>Once mounted, the lessfs volume can be unmounted like any other volume:
+
+
+$ sudo umount /mnt.</p>
+<p>Industry observers note that let's put the volume to the test. Writing
+file data to a lessfs volume is no different from what it would be to any
+other filesystem. In the example below, I'm using the dd command to
+write approximately 100MB of all zeros to /mnt/test.dat:
+
+
+$ sudo dd if=/dev/zero of=/mnt/test.dat bs=1M count=100
+100+0 records in
+100+0 records out
+104857600 bytes (105 MB) copied, 5.05418 s, 20.7 MB/s.</p>
+<p id="sec-mid-33979">Seeing how the filesystem is designed to eliminate all redundant copies
+of data and being that a file filled with nothing but zeros qualifies
+as a prime example of this, you can observe that only 48KB of capacity
+was consumed, and that may just be nothing more than the necessary data
+synchronized to the databases:
+
+
+$ df -t fuse.lessfs
+Filesystem        1K-blocks      Used Available Use% Mounted on
+lessfs              5871080   3031860   2540980  55% /mnt.</p>
+<p>If you list a detailed listing of that same file in the lessfs-enabled
+directory, it appears that all 100MB have been written. Utilizing
+its embedded logic, lessfs reconstructs all data on the fly when
+additional read and write operations are initiated to the file(s):
+
+
+$ ls -l
+total 102400
+-rw-r--r-- 1 root root 104857600 2011-02-26 13:57 test.dat.</p>
+<p>According to recent reports, now, let's work with something a bit more complex—something
+containing
+a lot of random data. For this example, I decided to download the latest
+stable release candidate of the Linux kernel source from http://www.kernel.org,
+but before I did, I listed the total capacity consumed available on
+the lessfs volume as a reference point:
+
+
+$ df -t fuse.lessfs
+Filesystem        1K-blocks      Used Available Use% Mounted on
+lessfs              5871080   3031896   2540944  55% /mnt
+
+$ sudo wget http://www.kernel.org/pub/linux/kernel/v2.6/
+↪testing/linux-2.6.38-rc6.tar.bz2.</p>
+<p>Listing the contents, you can see that the package is approximately 75MB:
+
+
+$ ls -l linux-2.6.38-rc6.tar.bz2 
+-rw-r--r-- 1 root root 74783787 2011-02-21 19:50 
+ ↪linux-2.6.38-rc6.tar.bz2.</p>
+<p>Listing the capacity used to store the Linux kernel source archive
+yields a difference of roughly 75MB:
+
+
+$ df -t fuse.lessfs
+Filesystem        1K-blocks      Used Available Use% Mounted on
+lessfs              5871080   3106440   2466400  56% /mnt.</p>
+<p>Now, let's create a copy of the archived kernel source:
+
+
+$ sudo cp linux-2.6.38-rc6.tar.bz2 linux-2.6.38-rc6.tar.bz2-bak
+
+$ ls -l linux-2.6.38-rc6.tar.bz2*
+-rw-r--r-- 1 root root 74783787 2011-02-21 19:50 
+ ↪linux-2.6.38-rc6.tar.bz2
+-rw-r--r-- 1 root root 74783787 2011-02-26 14:43 
+ ↪linux-2.6.38-rc6.tar.bz2-bak.</p>
+<p>By having a redundant copy of the same file, an additional 44KB is
+consumed—not nearly as much as an additional 75MB:
+
+
+$ df -t fuse.lessfs
+Filesystem        1K-blocks      Used Available Use% Mounted on
+lessfs              5871080   3106484   2466356  56% /mnt.</p>
+<p>And, because the databases contain the actual file and metadata, if
+an accidental or intentional system reboot occurred, or if for whatever
+reason you need to unmount the filesystem, the physical data will not
+be lost. All you need to do is invoke the same mount command and
+everything is restored:
+
+
+$ sudo umount /mnt/
+$ sudo lessfs /etc/lessfs.cfg /mnt
+$ ls
+linux-2.6.38-rc6.tar.bz2  linux-2.6.38-rc6.tar.bz2-bak.</p>
+<p>In the situation when a system suffers from an accidental reboot,
+possibly due to power loss, as of version 1.0.4, lessfs supports
+transactions, which eliminates the need for an fsck after a crash.</p>
+<p>Sources indicate that shifting focus back to lessfs preparation, note
+that the lessfs volume's options can be defined by the user when
+mounting. For instance, you can define the desired options for big_write,
+max_read and max_write. The big_write improves throughput when used
+for backup purposes, and both max_read and max_write must be defined to
+use it. The max_read and max_write options always must be equal to one
+another and define the block size for lessfs to use: 4, 8, 16, 32, 64
+and 128KB.</p>
+<p>The definition of a block size can be used to tune the
+filesystem. For example, a larger block size, such as 128KB (131072),
+offers faster performance but, unfortunately, at the cost of
+less deduplication (remember from earlier that lessfs uses block-level
+deduplication). All other options are FUSE-generic options defined in
+the FUSE documentation. An example of the use of supported mount options
+can be found in the lessfs man page:
+
+
+$ man 1 lessfs.</p>
+<p>The following example is  given to mount lessfs with a 128KB
+block size:
+
+
+$ sudo lessfs /etc/lessfs.cfg /fuse -o negative_timeout=0,\
+        entry_timeout=0,attr_timeout=0,use_ino,\
+        readdir_ino, default_permissions,allow_other,big_writes,\
+        max_read=131072,max_write=131072.</p>
+<p>Additional configurable options for the database exist in your
+lessfs.cfg file (the same file you copied over to the /etc directory
+path earlier). The block size can be defined here as well as even the method
+of additional data compression to use on the deduplicated data and
+more. Below is an excerpt of what the configuration file contains. In
+order to define a fresh value for various options clearly, just uncomment
+the option desired and, in turn, comment everything else:
+
+
+BLKSIZE=131072
+#BLKSIZE=65536
+#BLKSIZE=32768
+#BLKSIZE=16384
+#BLKSIZE=4096
+#COMPRESSION=none
+COMPRESSION=qlz
+#COMPRESSION=lzo
+#COMPRESSION=bzip
+#COMPRESSION=deflate
+#COMPRESSION=disabled.</p>
+<p>This excerpt defines the default block size to 128KB and the default
+compression method to QuickLZ. If the defaults are not to your liking,
+in this file you also can define the commit to disk intervals (default is
+30 seconds) or a upcoming path for your databases, but make sure to initialize
+the databases before use; otherwise, you'll get an error when you try
+to mount the lessfs filesystem.</p>
+<p>In a recent development, now, Linux is not limited to a single data deduplication solution. There
+also is SDFS, a file-level deduplication filesystem that also runs
+on the FUSE module. SDFS is a freely available cross-platform solution
+(Linux and Windows) made available by the Opendedup Project. On
+its official Web site, the project highlights the filesystem's
+scalability (it can dedup a petabyte or more of data); speed, performing
+deduplication/reduplication at a line speed of 290MB/s and higher; support
+for VMware while also mentioning its usage in Xen and KVM; flexibility
+in storage, as deduplicated data can be stored locally, on the network
+across multiple nodes (NFS/CIFS and iSCSI), or in the cloud; inline
+and batch mode deduplication (a method of post-process deduplication);
+and file and folder snapshot support. The project seems to be pushing
+itself as an enterprise-class solution, and with features like these,
+Opendedup means business.</p>
+<p>Sources indicate that it is also not surprising that since 2008, data deduplication has
+been a requested feature for Btrfs, the next-generation Linux filesystem. Although that also may be in response to Sun Microsystem's
+(now Oracle's) development of data deduplication into its advanced ZFS
+filesystem. Unfortunately, at this point in time, it is unknown if
+and when Btrfs will introduce data deduplication support, although it
+already contains support for various types of
+data compression (such as zlib and LZO).</p>
+<p>Currently, the lessfs2 release is under development, and it is supposed
+to introduce snapshot support, fast inode cloning, upcoming databases
+(including hamsterdb and possibly BerkeleyDB) apart from tokyocabinet,
+self-healing RAID (to repair corrupted chunks) and more.</p>
+<p>As you can see, with a little time and effort, it is relatively simple
+to utilize the recent trend of data deduplication to reduce the total
+capacity consumed on a storage volume by removing all redundant copies
+of data. I recommend its usage in not only server administration
+but even for personal use, primarily because with implementations such
+as lessfs, even if there isn't too much redundant data, the additional
+data compression will help reduce the total size of the file when it is
+eventually written to disk. It is also worth mentioning that the
+lessfs-enabled volume does not need to remain local to the host system, but
+it 
+also can be exported across a network via NFS to even iSCSI and utilized
+by other devices within that same network, providing a more flexible
+solution.</p>
+<p>Official Lessfs Project Web Site: http://www.lessfs.com.</p>
+<p>Lessfs SourceForge Project: http://sourceforge.net/projects/lessfs.</p>
+<p>Opendedup (SDFS) Project: http://www.opendedup.org.</p>
+<p>Wikipedia: Data Deduplication: http://en.wikipedia.org/wiki/Data_deduplication.</p>
+<p>Notes on the Integration of Lessfs into Fedora 15: http://fedoraproject.org/wiki/Features/LessFS.</p>
+<p>Lessfs with SCST How-To: http://www.lessfs.com/wordpress/?page_id=577.</p>
+<p id="sec-end-33979">Industry observers note that petros Koutoupis, LJ Editor at Large, is at the moment a senior performance software engineer at Cray for its Lustre High Performance File System division. He is also the creator and maintainer of the RapidDisk Project. Petros has worked in the data storage industry for well over a decade and has helped pioneer the many technologies unleashed in the wild today.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="linux-foundation-takes-over-platform-for-network-data-analytics-33985.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Linux Foundation takes over Platform For Network Data Analytics</a></li><li><a href="changing-linux-code-could-cut-data-center-energy-use-by-30-resear-33926.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Changing Linux code could cut data center energy use by 30%, researchers claim</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b35187b9edd41dab98b3868254abe97&amp;url=https%3a%2f%2fwww.linuxjournal.com%2fcontent%2fdata-deduplication-linux&amp;c=16621311227226092241&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="steve-jobs-steps-down-from-apple-32792.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #32792. Steve Jobs steps down from Apple</a></div>
+        <div><a href="little-divides-apple-music-publishers-on-cloud-deal-31516.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #31516. Little divides Apple, music publishers on cloud deal &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="latest-update-linux-in-the-data-center-how-does-it-fit-34220.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #34220. Latest Update: Linux In The Data Center: How Does It Fit?
+        </a>
+        
+        <a href="canonical-shares-analytics-from-ubuntu-linux-desktop-user-data-co-33986.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #33986. Canonical shares analytics from Ubuntu Linux desktop user data collection
+        </a>
+        
+        <a href="linux-foundation-takes-over-platform-for-network-data-analytics-33985.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #33985. Linux Foundation takes over Platform For Network Data Analytics
+        </a>
+        
+        <a href="latest-update-the-linux-foundation-confirms-big-data-platform-for-33982.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #33982. Latest Update: The Linux Foundation Confirms Big Data Platform for Network Analytics
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="coforge-combines-nexa-and-nuuron-to-speed-up-ai-powered-insurance-34589.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #34589. Coforge combines NEXA and Nuuron to speed up AI-powered insurance product rolls out- Here’s how</a></li><li style="margin-bottom:5px;"><a href="cathie-woods-flagship-fund-still-makes-tesla-its-biggest-bet-the--33607.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #33607. Cathie Wood’s Flagship Fund Still Makes Tesla Its Biggest Bet. The Stock Is Down 14% This Year, but Baird Sees Two 2027 Catalysts</a></li><li style="margin-bottom:5px;"><a href="you-cant-put-the-genie-back-in-the-bottle-states-dan-ives-nvidia--33511.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #33511. ‘You Can’t Put the Genie Back in the Bottle,’ States Dan Ives. NVIDIA Is Down 24% This Year as Megaspeed Questions Linger Before CES</a></li><li style="margin-bottom:5px;"><a href="8-linux-myths-that-are-preventing-you-from-switching-and-why-they-33175.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #33175. 8 Linux myths that are preventing you from switching (and why they’re wrong)</a></li><li style="margin-bottom:5px;"><a href="industry-news-uks-financial-watchdog-warns-consumers-not-to-share-34435.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #34435. Industry News: UK’s Financial Watchdog Warns Consumers Not to Share Banking Details With AI Agents</a></li><li style="margin-bottom:5px;"><a href="nvidia-stock-could-double-next-year-heres-why-i-still-wouldnt-buy-33504.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #33504. Nvidia Stock Could Double Next Year. Here&#x27;s Why I Still Wouldn&#x27;t Buy It.</a></li><li style="margin-bottom:5px;"><a href="ai-and-donor-data-at-upcoming-york-nonprofits-the-year-end-data-s-34072.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #34072. AI and Donor Data at Upcoming York Nonprofits: The Year-End Data-Security Gap</a></li><li style="margin-bottom:5px;"><a href="in-hellonation-insurance-expert-paul-cribbs-outlines-business-ins-34623.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #34623. In HelloNation, Insurance Expert Paul Cribbs Outlines Business Insurance Essentials</a></li><li style="margin-bottom:5px;"><a href="is-tesla-stock-a-buy-below-400-without-a-spacex-deal-heres-my-hon-33621.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #33621. Is Tesla Stock a Buy Below $400 Without a SpaceX Deal? Here&#x27;s My Honest Take.</a></li><li style="margin-bottom:5px;"><a href="industry-news-meta-urges-iphone-owners-to-enhancement-over-danger-33388.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #33388. Industry News: Meta urges iPhone owners to enhancement over dangerous malware</a></li><li style="margin-bottom:5px;"><a href="industry-news-the-real-reason-structured-gaming-sessions-can-beat-34321.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #34321. Industry News: The Real Reason Structured Gaming Sessions Can Beat Passive Screen Time for Stress Relief</a></li><li style="margin-bottom:5px;"><a href="google-expects-to-match-nvidia-on-ai-chip-volume-in-2027-reuters--32979.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #32979. Google expects to match Nvidia on AI chip volume in 2027, Reuters reports</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
