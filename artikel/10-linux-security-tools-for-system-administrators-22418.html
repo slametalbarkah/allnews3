@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Linux security tools for system administrators</title>
+    <meta name="description" content="In a recent development, in recent times, the security aspect of information technology has received considerable attention, and large organizations have d">
+    <meta name="keywords" content="linux, security, tools, system, administrators">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews3/artikel/10-linux-security-tools-for-system-administrators-22418.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="10 Linux security tools for system administrators">
+    <meta property="og:description" content="In a recent development, in recent times, the security aspect of information technology has received considerable attention, and large organizations have d">
+    <meta property="og:image" content="https://www.computerweekly.com/rms/onlineImages/Editorial Logos/cw_379x201.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews3/artikel/10-linux-security-tools-for-system-administrators-22418.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-30T07:17:29+07:00">
+    <meta name="pubdate" content="2012-01-17T12:43:00+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "10 Linux security tools for system administrators", "image": ["https://www.computerweekly.com/rms/onlineImages/Editorial Logos/cw_379x201.png"], "datePublished": "2012-01-17T12:43:00+07:00", "dateModified": "2026-12-30T07:17:29+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews3/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews3/artikel/10-linux-security-tools-for-system-administrators-22418.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews3/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnews3/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "10 Linux security tools for system administrators", "item": "https://slametalbarkah.github.io/allnews3/artikel/10-linux-security-tools-for-system-administrators-22418.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding 10 Linux security tools for system administrators?", "acceptedAnswer": {"@type": "Answer", "text": "In a recent development, in recent times, the security aspect of information technology has received considerable attention, and large organizations have dedicated security teams to keep tabs on vulnerabilities in their systems and take preventive or corrective action as appropriate. The same level "}}, {"@type": "Question", "name": "What are the key details about 10 Linux security tools for system administrators?", "acceptedAnswer": {"@type": "Answer", "text": "Security need not always be a hugely expensive affair. In this article, we shall cover Linux-based security tools and distributions, which can be used for penetration testing, forensics, reverse engineering, and so on."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2012-01-17T12:43:00+07:00">
+    <meta property="article:modified_time" content="2026-12-30T07:17:29+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="10 Linux security tools for system administrators">
+    <meta name="twitter:description" content="In a recent development, in recent times, the security aspect of information technology has received considerable attention, and large organizations have d">
+    <meta name="twitter:image" content="https://www.computerweekly.com/rms/onlineImages/Editorial Logos/cw_379x201.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>10 Linux security tools for system administrators</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 <time datetime="2012-01-17T12:43:00+07:00">17 Jan 2012, 12:43 (5460 days ago)</time> &bull; ⏱️ 6 min read (1115 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=10 Linux security tools for system administrators%20https://slametalbarkah.github.io/allnews3/artikel/10-linux-security-tools-for-system-administrators-22418.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=10 Linux security tools for system administrators&url=https://slametalbarkah.github.io/allnews3/artikel/10-linux-security-tools-for-system-administrators-22418.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>In a recent development, in recent times, the security aspect of information technology has received considerable attention, and large organizations have dedicated security teams to keep tabs on vulnerabilities in their systems and take preventive or corrective action as appropriate.</li><li style='margin-bottom:6px;'>Security need not always be a hugely expensive affair.</li><li style='margin-bottom:6px;'>Network analyzers and scanners are an key category of tools in the arsenal of a system administrator to monitor the network activity of the enterprise.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-22418"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-22418"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-22418"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="10 Linux security tools for system administrators" loading="lazy" src="https://www.computerweekly.com/rms/onlineImages/Editorial Logos/cw_379x201.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-22418">In a recent development, in recent times, the security aspect of information technology has received considerable attention, and large organizations have dedicated security teams to keep tabs on vulnerabilities in their systems and take preventive or corrective action as appropriate. The same level of commitment to maintaining security may not be seen in most SMBs, but the fact remains that any gaps in security could have disastrous consequences for all businesses, regardless of their size.</p>
+<p>Security need not always be a hugely expensive affair. In this article, we shall cover Linux-based security tools and distributions, which can be used for penetration testing, forensics, reverse engineering, and so on.</p>
+<p>Network analyzers and scanners are an key category of tools in the arsenal of a system administrator to monitor the network activity of the enterprise. The most used Linux security tools in this category are as follows:.</p>
+<p>Wireshark (formerly known as Ethereal) is a very powerful packet analyzer for system administrators. Its features include live capturing of packets; browsing the contents of the packet; and, understanding various protocols and their parts. We have already covered Wireshark in detail in an earlier tutorial.</p>
+<p>Recent findings suggest that another Linux-based tool for security is NMAP, a must-have security scanner. It analyzes raw IP packets and then provides details about the live hosts in the network along with their banner information, ports, services and versions running. Any unintentionally open port on the target system can be detected by the tool, and necessary action can be taken. There are two versions of NMAP available, a command line interface and a graphical user interface known as Zenmap. While both have essentially identical functionality, the GUI version has inbuilt scan profiles to readily scan the target.</p>
+<p>According to recent reports, figure 1 reveals NMAP scanning of the target, with the ports on the system, the services running, and also the states of the ports. You can also see the banner information of the target, through the OS fingerprinting feature. Complete information on the NMAP command set can be found at: http://www.computerhope.com/unix/nmap.htm.</p>
+<p>Industry observers note that the Linux platform is seeing development of antivirus and other security enhancers to make things easy for a layman. Among Linux-based tools for security, ClamAV is an antivirus software program written exclusively for a Linux distro. It is designed to detect Trojans, viruses, malware and other threats on the system. For seeking out the rootkits in your distros, the readily available programs are chRootkit and Rootkit Hunter.</p>
+<p>This category of Linux-based security tools covers tools that are widely used for intrusion detection. It is vital for administrators to have IDS tools in the kit, because an enterprise network is always susceptible to the attacks of malicious hackers intending to steal data.</p>
+<p>Among Linux-based tools for security, Snort is a very powerful free, open-source tool that helps in the detection of intruders and also highlights malicious attacks against the system. In effect, Snort is merely a packet filter. But the true value of this tool lies in its signature-based detection of attacks by analyzing packets that Wireshark or tcpdump are incapable of analyzing.</p>
+<p>Industry observers note that figure 2 shows the /etc/snort directory in the Backtrack Linux distro. Here we can see the snort.conf and rules. Snort.conf is the file in which one specifies “internal network” (safe IPs) and “external network” (potentially dangerous IPs).</p>
+<p>The skill of using snort lies in configuring its rules, such that legitimate traffic is permitted and illegitimate traffic is flagged.</p>
+<p>In a recent development, figure 3 highlights a screenshot of snort alerts for a port scan on the target from the attacker system. Similarly, snort can be used for malicious payload alerts, or any other noise in the network, based on the analysis of the attack signatures.</p>
+<p id="sec-mid-22418">NIKTO is another open source Web server scanner that tests Web servers for potentially dangerous CGI files. It also performs version-specific analysis, such as identifying outdated frameworks. NIKTO can also be used to test IDS systems. One must note that every test or check report doesn’t necessarily point to a security problem, hence the person analyzing NIKTO reports needs to be careful in this regard. Figure 4 highlights a screenshot of a NIKTO report on a Web server.</p>
+<p>Figure 4. NIKTO report screenshot.</p>
+<p>Metasploit is one of the most popular Linux-based tools for security. It started out as a networking game, but grew into an exploit development framework. Metasploit contains a large set of modules for various applications in network administration. The features of Metasploit, various attack vectors, and analysis of network traffic have been covered extensively under our Metasploit tutorial series.</p>
+<p>It has been revealed that SPIKE is a network fuzzing tool that helps in understanding various protocols. Fuzzing is necessary when testing an application for abnormal behavior such as buffer overflows and stack overflows. This is a very notable stress testing tool, on the network as well as on the application.</p>
+<p>The working of SPIKE is based on spike scripts, which have the .spk extension. The spike ‘src’ folder has many scripts that can be used for fuzzing an application/network. Figure 5 shows the src folder of SPIKE.</p>
+<p>The Ollydbg debugger is a handy utility to help understand an application by reversing it and analyzing the calls to memory and various other dlls. Even though this framework is more prominent for Windows platforms, Linux people can check it out in the Backtrack Linux distro. As mentioned above, integrating debuggers with a fuzzer such as SPIKE can be very handy during security testing.</p>
+<p>It has been revealed that 9. Nessus vulnerability scanner:.</p>
+<p>Nessus is a Windows- as well as Linux-based automated network vulnerability and audit tool. The system monitors network traffic to expose vulnerabilities such as SQL injection, cross-site scripting, missing patches in the system, vulnerable servers, and so on. The framework works by running a Nessus server that constantly updates itself for the latest plug-ins. While this Linux-based security tool needs to be purchased for commercial use, home users can download it for free.</p>
+<p>It has been revealed that 10. Linux-based security distros:.</p>
+<p>There are various security distributions of Linux available on the Internet. These security distros have pre-installed tools and frameworks for monitoring traffic, carrying out penetration testing, and other security related analysis. Here are a few notable ones:.</p>
+<p>About the author: Karthik R is a member of the NULL community. Karthik completed his training for EC-council CEH in December 2010, and is at present pursuing his final year of B.Tech in Information Technology, from National Institute of Technology, Surathkal. Karthik can be contacted on [email protected]. He blogs at http://www.epsilonlambda.wordpress.co.</p>
+<p id="sec-end-22418">Dump and restore: Helpful backup utilities for Linux users.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="pond-os-just-solved-arch-linuxs-biggest-security-problem-with-an--22415.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Pond OS just solved Arch Linux’s biggest security problem – with an AUR alternative</a></li><li><a href="breaking-space-grade-linux-wants-to-be-the-default-operating-syst-22444.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Breaking: Space Grade Linux wants to be the default operating system for rockets and satellites</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b344d9501284cf6a8d93b85ca043ff2&amp;url=https%3a%2f%2fwww.computerweekly.com%2ftip%2f10-Linux-security-tools-for-system-administrators&amp;c=17097624737451096712&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="tech-report-the-law-of-recipes-are-recipes-patentable-20620.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #20620. Tech Report: The Law of Recipes: Are Recipes Patentable</a></div>
+        <div><a href="mayan-inspired-end-of-the-world-recipes-16998.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #16998. Mayan-inspired end of the world recipes &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="building-a-home-automation-and-security-system-with-python-22480.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #22480. Building a Home Automation and Security System with Python
+        </a>
+        
+        <a href="google-funds-linux-kernel-developers-to-work-exclusively-on-secur-22469.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #22469. Google funds Linux kernel developers to work exclusively on security
+        </a>
+        
+        <a href="ubuntu-linux-a-user-friendly-desktop-operating-system-22460.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #22460. Ubuntu Linux: A User-Friendly, Desktop Operating System
+        </a>
+        
+        <a href="breaking-space-grade-linux-wants-to-be-the-default-operating-syst-22444.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #22444. Breaking: Space Grade Linux wants to be the default operating system for rockets and satellites
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="industry-news-tesla-q4-deliveries-forecast-to-rise-15-yoy-despite-23383.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #23383. Industry News: Tesla Q4 Deliveries Forecast To Rise 15% YoY Despite Slight Sequential Dip</a></li><li style="margin-bottom:5px;"><a href="your-banking-otp-may-no-longer-be-enough-how-fake-android-apps-ar-22936.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #22936. Your banking OTP may no longer be enough: How fake Android apps are putting your savings at risk</a></li><li style="margin-bottom:5px;"><a href="4-apps-still-stop-me-from-leaving-windows-11-for-linux-22427.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #22427. 4 apps still stop me from leaving Windows 11 for Linux</a></li><li style="margin-bottom:5px;"><a href="latest-update-amd-vs-nvidia-heres-the-deciding-factor-on-which-is-22014.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #22014. Latest Update: AMD vs. Nvidia: Here&#x27;s the Deciding Factor on Which Is the Better Buy for 2027</a></li><li style="margin-bottom:5px;"><a href="interactive-ai-is-driving-job-seekers-back-to-in-person-job-fairs-20858.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #20858. Interactive: AI is driving job seekers back to in-person job fairs</a></li><li style="margin-bottom:5px;"><a href="tech-report-anthropic-openai-google-and-meta-post-200000-jobs-to--21494.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #21494. Tech Report: Anthropic, OpenAI, Google and Meta post $200,000+ jobs to win over residents near their data centers</a></li><li style="margin-bottom:5px;"><a href="even-byds-10k-ev-gets-free-tesla-fsd-style-navigation-22134.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #22134. Even BYD’s $10K EV gets free Tesla-FSD-style navigation</a></li><li style="margin-bottom:5px;"><a href="amd-vs-nvidia-heres-the-deciding-factor-on-which-is-the-better-bu-22009.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #22009. AMD vs. Nvidia: Here&#x27;s the Deciding Factor on Which Is the Better Buy for 2027</a></li><li style="margin-bottom:5px;"><a href="what-apples-icloud-link-checks-could-mean-for-your-security-21181.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #21181. What Apple&#x27;s iCloud link checks could mean for your security</a></li><li style="margin-bottom:5px;"><a href="metas-ai-chief-called-humans-stupid-and-predicted-a-post-ai-socie-21876.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #21876. Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work</a></li><li style="margin-bottom:5px;"><a href="industry-news-a-linux-developer-claims-to-beat-macos-on-battery-l-21322.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #21322. Industry News: A Linux developer claims to beat macOS on battery life, on Apple&#x27;s own laptop</a></li><li style="margin-bottom:5px;"><a href="latest-update-26-year-old-gnu-c-library-bug-can-give-local-custom-22405.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #22405. Latest Update: 26-year-old GNU C Library bug can give local customers root on most major Linux distributions</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
