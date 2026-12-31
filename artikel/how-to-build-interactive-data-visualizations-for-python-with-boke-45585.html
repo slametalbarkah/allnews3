@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Build Interactive Data Visualizations for Python with Bokeh</title>
+    <meta name="description" content="InfoQ Homepage Articles How to Build Interactive Data Visualizations for Python with Bokeh. Feb 23, 2021 7 min read. Data understanding is a crucial data a">
+    <meta name="keywords" content="build, interactive, data, visualizations, python, bokeh">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews3/artikel/how-to-build-interactive-data-visualizations-for-python-with-boke-45585.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="How to Build Interactive Data Visualizations for Python with Bokeh">
+    <meta property="og:description" content="InfoQ Homepage Articles How to Build Interactive Data Visualizations for Python with Bokeh. Feb 23, 2021 7 min read. Data understanding is a crucial data a">
+    <meta property="og:image" content="https://res.infoq.com/articles/data-visualizations-python-bokeh/en/headerimage/header-6-1613733724855.jpg">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews3/artikel/how-to-build-interactive-data-visualizations-for-python-with-boke-45585.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2026-12-31T13:48:59+07:00">
+    <meta name="pubdate" content="2021-02-23T14:00:00+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "How to Build Interactive Data Visualizations for Python with Bokeh", "image": ["https://res.infoq.com/articles/data-visualizations-python-bokeh/en/headerimage/header-6-1613733724855.jpg"], "datePublished": "2021-02-23T14:00:00+07:00", "dateModified": "2026-12-31T13:48:59+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews3/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews3/artikel/how-to-build-interactive-data-visualizations-for-python-with-boke-45585.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews3/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnews3/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "How to Build Interactive Data Visualizations for Python with Bokeh", "item": "https://slametalbarkah.github.io/allnews3/artikel/how-to-build-interactive-data-visualizations-for-python-with-boke-45585.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding How to Build Interactive Data Visualizations for Python with Bokeh?", "acceptedAnswer": {"@type": "Answer", "text": "InfoQ Homepage\nArticles\nHow to Build Interactive Data Visualizations for Python with Bokeh."}}, {"@type": "Question", "name": "What are the key details about How to Build Interactive Data Visualizations for Python with Bokeh?", "acceptedAnswer": {"@type": "Answer", "text": "Feb 23, 2021\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t7\n\t\t\t\t\t\t\t\t\tmin read."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2021-02-23T14:00:00+07:00">
+    <meta property="article:modified_time" content="2026-12-31T13:48:59+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="How to Build Interactive Data Visualizations for Python with Bokeh">
+    <meta name="twitter:description" content="InfoQ Homepage Articles How to Build Interactive Data Visualizations for Python with Bokeh. Feb 23, 2021 7 min read. Data understanding is a crucial data a">
+    <meta name="twitter:image" content="https://res.infoq.com/articles/data-visualizations-python-bokeh/en/headerimage/header-6-1613733724855.jpg">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>How to Build Interactive Data Visualizations for Python with Bokeh</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 <time datetime="2021-02-23T14:00:00+07:00">23 Feb 2021, 14:00 (2137 days ago)</time> &bull; ⏱️ 8 min read (1560 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=How to Build Interactive Data Visualizations for Python with Bokeh%20https://slametalbarkah.github.io/allnews3/artikel/how-to-build-interactive-data-visualizations-for-python-with-boke-45585.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=How to Build Interactive Data Visualizations for Python with Bokeh&url=https://slametalbarkah.github.io/allnews3/artikel/how-to-build-interactive-data-visualizations-for-python-with-boke-45585.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>InfoQ Homepage
+Articles
+How to Build Interactive Data Visualizations for Python with Bokeh.</li><li style='margin-bottom:6px;'>Feb 23, 2021
+								
+								
+								
+									
+									7
+									min read.</li><li style='margin-bottom:6px;'>Data understanding is a crucial data analysis stage according to the CRISP-DM standard (Cross-industry standard process for data mining), and data visualisation is the most useful approach here.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-45585"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-45585"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-45585"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="How to Build Interactive Data Visualizations for Python with Bokeh" loading="lazy" src="https://res.infoq.com/articles/data-visualizations-python-bokeh/en/headerimage/header-6-1613733724855.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-45585">InfoQ Homepage
+Articles
+How to Build Interactive Data Visualizations for Python with Bokeh.</p>
+<p>Feb 23, 2021
+								
+								
+								
+									
+									7
+									min read.</p>
+<p>Data understanding is a crucial data analysis stage according to the CRISP-DM standard (Cross-industry standard process for data mining), and data visualisation is the most useful approach here. Bokeh library is designed for both interactivity and novel graphics, with or without a dedicated server or reliance on Javascript. This article will show how Bokeh is a powerful tool for exploring and understanding your data or creating beautiful custom charts for a project or report.</p>
+<p>The article will take you through;.</p>
+<p>There is very detailed documentation at docs.bokeh.org, among other advantages. Quickstart user guide is definitely a must-try, for instance. In his project, Visualizing Anomalies in the Dataset, David Miller, a U.S.-based Python engineer at Education Ecosystem, notes that “Data visualization is key to understanding the information contained in the data. Interactive data visualizations provide valuable means for exploring data. Bokeh provides a Python API to create visual data applications in D3.js, without necessarily writing any JavaScript code.”.</p>
+<p>Explore AI Engineering, Software Architecture, and High-Performing Teams in five-week live online cohorts. Work through real challenges with experienced practitioners. View upcoming cohorts.</p>
+<p>Installation Bokeh for Python environment requires the following commands:.</p>
+<p>There is a bokeh.sampledata module with prepared .csv and .db files with widely used datasets, for instance, Apple NASDAQ index, Airline on-time data for all flights departing etc.</p>
+<p>Recent findings suggest that in a nutshell, we will go through the process of Bokeh application creation that is a recipe for generating Bokeh documents. Typically, this is Python code run by a Bokeh server when upcoming sessions are created.</p>
+<p>How do you prepare data using libraries such as Numpy and Pandas to transform it into a form that is best suited for your intended visualization?</p>
+<p>In a recent development, bokeh allows the use of standard Pandas and NumPy objects for plotting. There are several Python data structures that could be used for further Bokeh visualization:.</p>
+<p>Recent findings suggest that let us consider Bitcoin historical data as an example of time series data preparation for visualization (Fig. 1). This dataset contains CSV files for select bitcoin exchanges for the time period of Jan 2012 to December 2020, with minute to minute updates of OHLC (Open, High, Low, Close).</p>
+<p>In a recent development, fig. 1. Bitcoin history DataFrame.</p>
+<p>NumPy arrays are used as data storage (Fig. 2).</p>
+<p>Sources indicate that fig. 2. Bitcoin history to NumPy array.</p>
+<p>The resulting Bokeh plot is as follows.</p>
+<p>The full code for Bitcoin data visualization in Jupyter notebook is provided (bokeh-bitcoin-data.ipynb) with resulting BTC.html (BTC.html).</p>
+<p>When data is passed like this, Bokeh works behind the scenes to make a ColumnDataSource for further plotting.</p>
+<p>Industry observers note that at the most basic level, a ColumnDataSource is simply a mapping between column names and lists of data. The ColumnDataSource takes a data parameter which is a dict, Pandas DataFrame. If one positional argument is passed to the ColumnDataSource initializer, it will be taken as data. Once the ColumnDataSource has been created, it can be passed into the source parameter of plotting methods which allows you to pass a column’s name as a stand-in for the data values (Fig. 4).</p>
+<p>Industry observers note that fig. 4. Using of the ColumnDataSource.</p>
+<p>Data preparing stage described in details in official documentation  (Providing Data — Bokeh 2.2.3 Documentation).</p>
+<p>At this step, you’ll determine how you want to generate and ultimately view your visualization. The plot is the key concept in Bokeh library. Plots are containers for glyphs, guides, annotations, and other tools. There are two approaches to generate and save plots: simple .html files, local or remote server application.</p>
+<p>Industry observers note that application server is the most versatile and convenient way to distribute an application. In this case, various widgets could be used for input values changing. There are Callback methods that allow for updating the data for the plot on the server. These changes are automatically synced back to the browser, and the plot updates. The interactive application allows users to manipulate data and to obtain actual plots (Fig. 4), for instance Bokeh Crossfilter Example application that illustrates autompg dataset.</p>
+<p>Industry observers note that fig. 4. Bokeh server application.</p>
+<p>According to recent reports, so, Jupyter notebook is one way to create visualizations through exploratory data analysis. Alternative approach is to develop a small app that could be run locally, or that could be sent to colleagues to run locally. The Bokeh server is very useful and easy to use in this scenario.</p>
+<p id="sec-mid-45585">Bokeh command bokeh serve --show myapp.py will cause a browser to open up a new tab automatically to the address of the running application. More details on server creation can be found in the official documentation Running a Bokeh Server — Bokeh 2.2.3 Documentation.</p>
+<p>At this step, you’ll specify data visualization filters and plot tools: pan/drag, click/tap, scroll/pinch.</p>
+<p>There are various interactive tools for changing plot parameters such as zoom level, range extents etc. These tools could be grouped into four categories:.</p>
+<p>All these tools combine to the toolbar that also has parameters like toolbar_location at the figure() function.</p>
+<p>It has been revealed that the code of Tap Tools using is shown in Fig. 5. The Callback method returns coordinates of the point was tapped.</p>
+<p>In a recent development, fig. 5. The code of Tap Tool using.</p>
+<p>Recent findings suggest that the results of Tap Tools implementations are shown in Fig. 6. The coordinates are displayed in the browser console, which can be released with the F12 key.</p>
+<p>More details on plot tools can be found in the official documentation Configuring Plot Tools — Bokeh 2.2.3 Documentation.</p>
+<p>Explain how to use Bokeh’s multitude of renderers to give shape to your data. We shall explore visual properties: lines, fill, text, glyphs. Bokeh provides a wide range of renderers such as circle(),  square(), triangle(), asterisk(), line(), vbar() etc. as basic visual building blocks or glyphs. Example of usage of these graphic primitives is shown in Fig. 7.</p>
+<p>Examples of scatter plot with circles for the Iris dataset and related code snippet are shown in the Bokeh gallery (iris.py — Bokeh 2.2.3 Documentation).</p>
+<p>There are many styling visual attributes such as line, fill, text properties and so on. The list of properties is given by link Styling Visual Attributes — Bokeh 2.2.3 Documentation.</p>
+<p>Show how to easily organize your visualizations into a tabbed layout in just a few lines of code. There are various layout options for organizing plots and widgets. Layouts allow you to manage multiple components to create interactive dashboards or data applications.</p>
+<p>Industry observers note that the grid of plots and widgets could be built with layout functions, for instance column(), row(), gridplot() etc. There are different sizing modes, e.g. ‘stretch_width’, ‘stretch_heigh’, ‘stretch_both’, ‘scale_width’ etc. These modes allow plots and widgets to resize based on the browser window.</p>
+<p>It has been revealed that for instance,  layered plots for Bitcoin history dataset are shown in the Fig. 7.</p>
+<p>Fig. 7. Coding of different layer organisation.</p>
+<p>Sources indicate that the results for grid plotting are shown in Fig. 8.</p>
+<p>Fig. 8. Grid layer of the plots.</p>
+<p>Finally, explore your visualization, examine your customizations, and play with any interactions that you added.</p>
+<p>There are two methods for output generating:.</p>
+<p>Sources indicate that there are some methods for image exporting in addition e.g. export_svgs(), export_png(). The examples of Jupyter notebooks and .html usage are given in the previous sections. So the library provides tools for saving graphs in an external file and embedding in interactive notebooks.</p>
+<p>Industry observers note that bokeh, unlike some of its common counterparts in the Python data visualization space, e.g. Matplotlib and Seaborn, renders its graphics using JavaScript and HTML, to make it the ideal candidate for building interactive and dynamic visualizations across different mediums.</p>
+<p>According to recent reports, in this article, we have examined the data preparation stage. Bokeh library can work with standard Python objects such as flat list, dictionary, NumPy array, Pandas DataFrame, and Series. This makes it very easy to prepare data for visualization.</p>
+<p>Sources indicate that we reviewed the basic visualization Bokeh methods and gave an example of code for Bitcoin history dataset. An interactive visualization tool was built as a result. It can be used as a Jupyter notebook for rapid prototyping. Saving the results to an external .html file will allow you to embed it in web applications. The Bokeh server and client applications set the library apart from standard Python rendering tools such as Matplotlib or Seaborn.</p>
+<p>Hence, Bokeh is a good tool for interactive data visualization. It contains more tools than other libraries but simpler than frameworks such as Dash.</p>
+<p>Michael Garbade is CEO &amp; Founder of Education Ecosystem. Forward-thinking, global, serial entrepreneur with expertise in software development, backend architecture, data science, artificial intelligence, fintech, blockchain, and venture capital. Garbade combines experience with tech, data, finance and business development with an impressive educational background and a talent for identifying new business models. As co-founder and CEO of Education Ecosystem, Garbade's mission is to build the world’s largest decentralized learning ecosystem for professional developers and college students.You can read his blog here.</p>
+<p id="sec-end-45585">According to recent reports, A round-up of last week’s content on InfoQ sent out every Tuesday. Join a community of over 250,000 senior developers. View an example.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="industry-news-why-we-dont-need-more-data-centers-to-build-better--45619.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Industry News: Why we don’t need more data centers to build better AI</a></li><li><a href="tech-report-why-we-dont-need-more-data-centers-to-build-better-ai-40078.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Tech Report: Why we don’t need more data centers to build better AI</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b35fad8ef6d4813a89972e7e8120b98&amp;url=https%3a%2f%2fwww.infoq.com%2farticles%2fdata-visualizations-python-bokeh%2f&amp;c=17380332230867644068&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="google-funds-linux-kernel-developers-to-work-exclusively-on-secur-45472.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #45472. Google funds Linux kernel developers to work exclusivel</a></div>
+        <div><a href="industry-news-google-rolls-out-a-slew-of-upgrades-to-improve-virt-43786.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #43786. Industry News: Google rolls out a slew of upgrades to i &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="a-beginners-guide-to-data-visualization-with-python-and-seaborn-45747.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #45747. A beginner’s guide to data visualization with Python and Seaborn
+        </a>
+        
+        <a href="how-to-build-a-successful-cloud-data-architecture-45648.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #45648. How to build a successful cloud data architecture
+        </a>
+        
+        <a href="industry-news-why-we-dont-need-more-data-centers-to-build-better--45619.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #45619. Industry News: Why we don’t need more data centers to build better AI
+        </a>
+        
+        <a href="breaking-how-python-in-excel-brings-data-analysis-into-the-grid-45590.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #45590. Breaking: How Python in Excel Brings Data Analysis Into the Grid
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="nvidia-stock-is-down-about-25-this-year-but-vanguards-tech-etf-is-44999.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #44999. Nvidia Stock Is Down About 25% This Year, but Vanguard&#x27;s Tech ETF Is Up About 15%. Here&#x27;s My Pick.</a></li><li style="margin-bottom:5px;"><a href="industry-news-iren-co-ceo-touts-microsoft-nvidia-wins-as-bitcoin--44662.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #44662. Industry News: IREN Co-CEO Touts Microsoft, Nvidia Wins As Bitcoin Mining Era Winds Down — So Why Are Investors Still Worried?</a></li><li style="margin-bottom:5px;"><a href="tesla-cybertruck-uae-prices-towing-and-charging-costs-45173.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #45173. Tesla Cybertruck UAE prices, towing and charging costs</a></li><li style="margin-bottom:5px;"><a href="why-is-yes-bank-share-price-falling-today-stock-takes-u-turn-cras-45975.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #45975. Why is Yes Bank share price falling today? Stock takes U-turn, crashes 6% after 16% rally in 2 weeks - Check key reasons</a></li><li style="margin-bottom:5px;"><a href="tech-report-jensen-huang-heads-to-ces-under-pressure-as-google-cl-44974.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #44974. Tech Report: Jensen Huang Heads to CES Under Pressure as Google Closes In and Nvidia&#x27;s Substantial Customers Weigh Rival AI Chips</a></li><li style="margin-bottom:5px;"><a href="the-next-chapter-for-commercial-property-owners-ready-to-reinvest-43667.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #43667. The Next Chapter for Commercial Property Owners Ready to Reinvest Their Equity</a></li><li style="margin-bottom:5px;"><a href="free-app-now-runs-windows-11-programs-on-macs-and-linux-pcs-as-we-44322.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #44322. Free app now runs Windows 11 programs on Macs and Linux PCs as well as Android phones</a></li><li style="margin-bottom:5px;"><a href="top-semiconductor-design-trends-to-watch-in-2027-43125.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #43125. Top semiconductor design trends to watch in 2027</a></li><li style="margin-bottom:5px;"><a href="world-changes-forever-in-2027-with-space-and-ai-going-next-level-41904.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #41904. World Changes Forever in 2027 With Space and AI Going Next Level</a></li><li style="margin-bottom:5px;"><a href="cyber-fraud-522-crore-drained-from-67-bank-of-india-accounts-via--41130.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #41130. Cyber fraud: ₹5.22 crore drained from 67 Bank of India accounts via unauthorised debits</a></li><li style="margin-bottom:5px;"><a href="tech-report-college-football-playoff-live-updates-schedule-scores-40027.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #40027. Tech Report: College Football Playoff: Live updates, schedule, scores for the quarterfinals</a></li><li style="margin-bottom:5px;"><a href="having-a-lead-is-pointless-if-models-can-be-stolen-anthropic-ceo--40809.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #40809. ‘Having a lead is pointless if models can be stolen’: Anthropic CEO calls for AI security overhaul</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
