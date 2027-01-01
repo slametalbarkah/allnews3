@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transitioning to Python 3</title>
+    <meta name="description" content="The Python language, which is not fresh but continues to gain momentum and people as if it were, has changed remarkably little since it first was released.">
+    <meta name="keywords" content="transitioning, python">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews3/artikel/transitioning-to-python-3-57117.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Transitioning to Python 3">
+    <meta property="og:description" content="The Python language, which is not fresh but continues to gain momentum and people as if it were, has changed remarkably little since it first was released.">
+    <meta property="og:image" content="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews3/artikel/transitioning-to-python-3-57117.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2027-01-01T07:10:58+07:00">
+    <meta name="pubdate" content="2016-12-05T23:00:00+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Transitioning to Python 3", "image": ["https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk"], "datePublished": "2016-12-05T23:00:00+07:00", "dateModified": "2027-01-01T07:10:58+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews3/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews3/artikel/transitioning-to-python-3-57117.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews3/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnews3/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Transitioning to Python 3", "item": "https://slametalbarkah.github.io/allnews3/artikel/transitioning-to-python-3-57117.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Transitioning to Python 3?", "acceptedAnswer": {"@type": "Answer", "text": "The Python language, which is not fresh but continues to gain momentum\nand people as if it were, has changed remarkably little since it\nfirst was released. I don't mean to say that Python hasn't changed; it\nhas grown, gaining functionality and speed, and it's now a hot\nlanguage in a variety of domai"}}, {"@type": "Question", "name": "What are the key details about Transitioning to Python 3?", "acceptedAnswer": {"@type": "Answer", "text": "At the same time, changes to the language—and particularly changes\nmade in Python 3.x—mean that Python 2 programs won't run unmodified\nin Python 3. This is a known concern, and it was part of the process that\nPython's BDFL (Benevolent Dictator for Life) Guido van Rossum\nunveiled back when the \"Pytho"}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2016-12-05T23:00:00+07:00">
+    <meta property="article:modified_time" content="2027-01-01T07:10:58+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Transitioning to Python 3">
+    <meta name="twitter:description" content="The Python language, which is not fresh but continues to gain momentum and people as if it were, has changed remarkably little since it first was released.">
+    <meta name="twitter:image" content="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Transitioning to Python 3</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 <time datetime="2016-12-05T23:00:00+07:00">05 Dec 2016, 23:00 (3678 days ago)</time> &bull; ⏱️ 10 min read (2098 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Transitioning to Python 3%20https://slametalbarkah.github.io/allnews3/artikel/transitioning-to-python-3-57117.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Transitioning to Python 3&url=https://slametalbarkah.github.io/allnews3/artikel/transitioning-to-python-3-57117.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>The Python language, which is not fresh but continues to gain momentum
+and people as if it were, has changed remarkably little since it
+first was released.</li><li style='margin-bottom:6px;'>At the same time, changes to the language—and particularly changes
+made in Python 3.x—mean that Python 2 programs won't run unmodified
+in Python 3.</li><li style='margin-bottom:6px;'>The good news is that Python 3, which at the time of this writing exists in
+version 3.5, is indeed better than Python 2.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-57117"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-57117"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-57117"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Transitioning to Python 3" loading="lazy" src="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-57117">The Python language, which is not fresh but continues to gain momentum
+and people as if it were, has changed remarkably little since it
+first was released. I don't mean to say that Python hasn't changed; it
+has grown, gaining functionality and speed, and it's now a hot
+language in a variety of domains, from data science to test automation
+to education. But, those who last used Python 15 or 20 years ago
+would feel that the latest versions of the language are a natural
+extension and evolution of what they already know.</p>
+<p>At the same time, changes to the language—and particularly changes
+made in Python 3.x—mean that Python 2 programs won't run unmodified
+in Python 3. This is a known concern, and it was part of the process that
+Python's BDFL (Benevolent Dictator for Life) Guido van Rossum
+unveiled back when the "Python 3000" project was launched years ago. Guido expected it would take time for organizations to move from
+Python 2 to Python 3, but he also felt that the improvements to the
+language were necessary.</p>
+<p>The good news is that Python 3, which at the time of this writing exists in
+version 3.5, is indeed better than Python 2. The bad news is that
+there still are a lot of companies (including many of my training
+and consulting clients) that still use Python 2.</p>
+<p>In a recent development, why don't they just upgrade? For the most part, it's because the time and
+effort needed to do so aren't seen as a worthwhile investment of
+developer resources. Most differences between Python 2 and 3 are easily
+expressed and understood by people, but the upgrades aren't completely
+automatic. Moving a large code base from Python 2 to 3 might take
+days, but it also might take weeks or months.</p>
+<p>Recent findings suggest that that stated, companies will soon be forced to upgrade, because as of the
+year 2020, there will be no more support for Python 2. That's a risk
+many companies aren't going to want to take.</p>
+<p>Industry observers note that if you have to upgrade, but can't upgrade, that puts you in a
+terrible spot. However, there is another option: upgrade
+incrementally, modifying just 1–2 files each week so that they work
+with both Python 2 and 3. After a number of months of such
+incremental changes, you'll be able to switch completely to Python 3
+with relatively little investment.</p>
+<p>How can you make your code compatible with both? In this article, I
+provide a number of suggestions on how to do this, using both an
+understanding of Python 3's changes and the tools that have been
+developed to make this transition easier. Don't wait until 2019 to
+start making these changes; if you're a Python developer, you
+already (in mid-2016) should be thinking about how to change your code
+to be Python 3-compatible.</p>
+<p>Industry observers note that the first thing to ask is this: what exactly changed in Python 3? And, how easily
+can you move from Python 2 to Python 3? Or, how can you modify your
+Python 2 programs so they'll continue to work in Python 2, but
+then also work unmodified in Python 3? This last question is probably
+the most vital one for my clients, and possibly for your business as well,
+during this transition period.</p>
+<p>On the face of things, not very much actually changed in Python 3. It's a cleaner, more efficient and modern language that works like more
+modern Python developers want and expect. Things that Python
+developers were doing for years, but that weren't defaults in the
+language, are now indeed defaults. Sure, there are things I'm
+still getting used to after years of bad habits, such as failing to
+use parentheses around the arguments passed to print, but on the
+whole, the language has stayed the same.</p>
+<p>However, this doesn't mean that nothing has changed or that you can
+get away with not changing your code.</p>
+<p>For example, you almost certainly never wanted to use Python 2's
+input built-in function to get user input. Rather, you wanted to
+use the raw_input built-in function. So in Python 3, there is no
+equivalent to Python 2's input; the Python 3
+input function is
+the same as Python 2's raw_input.</p>
+<p>A more profound change is the switch in the behavior of strings. No
+longer do strings contain bytes; now they contain Unicode characters,
+encoded using UTF-8. If 100% of your work uses ASCII, you're in
+luck; nothing in your programs will really need to change. But if you
+use non-ASCII characters, and if you do so in the same program as you
+work with the contents of binary files, you'll have to make some
+adjustments. Python 2's str class is now a
+bytes class, and
+Python 2's unicode class is now the str class.</p>
+<p>A number of other changes have been made that make Python more
+efficient. For example, Python 2 has the range function (which
+returns a list of integers) and the xrange function (which returns
+an iterator). Python 3's range function is the same as Python 2's
+xrange, because it's so much more efficient, and there really are few
+reasons to prefer the old range. But if your program expects
+to get a list back from range, you might be in trouble when you move
+to Python 3.</p>
+<p>Industry observers note that another problem, which has become far less acute in the last year or
+two, is that of third-party libraries. If you're using packages from
+PyPI, you need to make sure not only that your own code works
+with Python 3, but also that all of those packages do. For a long
+time, I would argue that these packages were the bottleneck stopping
+many people from upgrading. But nowadays, most popular packages
+support Python 3, as you can see at the Python 3
+Readiness site, which
+tracks such information.</p>
+<p>So, how can you take a Python 2 program and modify it so that it'll
+work under both Python 2 and 3? You could go through the code line
+by line and try to find changes, but there are tools that can make
+the process much easier.</p>
+<p>Industry observers note that the first is an old friend of Python developers, the pylint program,
+which normally checks your code for Python style and usage. Modern
+versions of pylint have a py3k option
+you can apply that
+checks your code to see how compatible it is with Python 3. For
+example, let's assume you have written the (terrible) program shown in
+Listing 1. How can you find out which parts of it aren't going to
+work? You can run this:.</p>
+<p>And, you'll get the following output:.</p>
+<p id="sec-mid-57117">The output contains both errors ("E") and warnings ("W"). The example program is using
+print as a statement, rather than a function. It's using
+range
+when not iterating. And, it's using raw_input. What can you do
+about it, and how can you improve things? pylint won't tell
+you; that's
+not its job. But if nothing else, you now have a list of things to fix
+and improve, so that it'll at least run under Python 3.</p>
+<p>In a recent development, if you have written a Python package with a requirements file, you can
+download and install caniusepython3 from PyPI. Running
+caniusepython3 against your requirements file will indicate what will
+work and what won't. If you don't want to download and install
+caniusepython3, you actually can go to
+the Can I Use Python 3 site and upload your requirements file there.</p>
+<p>Recent findings suggest that python has come with a program called 2to3 for some time that
+looks over your Python 2 code and tries to find ways to make it work
+with Python 3. So, you can run:.</p>
+<p>It has been revealed that and get unified diff-style output, indicating what changes you'll need
+to make in order for your program to work under Python 3. The problem
+is that this is a one-way conversion. It tells you how to change your
+program so it'll work with Python 3, but it doesn't help you make your program
+compatible with both 2 and 3 simultaneously.</p>
+<p>In a recent development, fortunately, there's a package on PyPI called futurize that not
+only runs 2to3, but also provides the import statements necessary for your
+code to run under both versions. You can just run:.</p>
+<p>and the output is (as with 2to3) in diff format, so you
+can use it
+either to create a file that's compatible with both or to read through
+things.</p>
+<p>What if you have Python 3 code and want to make it backward-compatible with Python 2? The same people who make futurize also
+make the amusingly named pasteurize, which inserts the appropriate
+import statements into code.</p>
+<p>How do you know if your code really works well under both Python 2 and
+3 after you have applied futurize's changes? You can't, and there is
+no doubt that these automatic tools will get some things wrong. For
+this reason (among others), it's crucial that you have a good test
+suite, with good coverage of your Python 2 code. Then you can run
+your tests against the Python 3 version and ensure that it works
+correctly there as well. Without these tests, you shouldn't think
+that your upgrade has worked; even 100% test coverage is never a
+guarantee, but it at least can tell you that the risk of failure has
+been minimized.</p>
+<p>What if you're doing all sorts of serious and deep things with Python
+2 that 2to3 can't notice, or that you can't paper
+over? A great
+package on PyPI is six, which papers over the differences between
+Python 2 and 3. For example, let's say you want to create a new
+object of the type used for text, such that things will be compatible
+across versions. In Python 2, that's going to be unicode, but in
+Python 3, that's going to be str. You don't want to have an
+"if"
+statement in your code each time you do this. Thus, using six, you can
+say:.</p>
+<p>Now you can be sure that "s" is an object of the appropriate type.</p>
+<p>Sources indicate that six defines an amazing array of things that have changed, which you
+might need to keep track of in your code. Want to check something in
+the builtins namespace (aka
+__builtins__ in Python 2)? Want to
+re-raise exceptions? Want to use StringIO (or BytesIO)? Want to deal
+with metaclasses? Using six, you can write a single line of code,
+which behind the scenes will problem the appropriate "if" statements for
+the version of Python you're using.</p>
+<p>Even if you don't use six in your code, I recommend that you read
+through its documentation just to see where things have changed in
+Python 3. It'll open your eyes (as it did to mine) regarding the
+behind-the-scenes changes that often aren't discussed in the Python
+2/3 world, and it might give you more insights into how to write your
+code so that it can work in both.</p>
+<p>It has been revealed that if you're starting to write some fresh Python code today, you should use
+Python 3. And if you have Python 2 code that you can upgrade to
+Python 3, you should do that as well. But if you're like most
+companies with an existing Python 2 code base, your best option
+might well be to upgrade incrementally, which means having code that
+works under 2 and 3 simultaneously. Once you've converted all of your
+code, and it passes tests under both 2 and 3, you can flip the switch,
+joining the world of Python 3 and all of its goodness.</p>
+<p>Much has been written about the changes in Python 2 and 3. A great
+collection of such information is at the Python-Future website. That site offers the futurize and
+pasteurize packages as well as a
+great deal of documentation describing the changes between versions,
+techniques for upgrading and things to watch out for.</p>
+<p>According to recent reports, the six package is documented
+here. Even
+if you don't use six for 2/3 compatibility, I strongly suggest
+that you look through its capabilities.</p>
+<p>Finally, if you're a web developer using Django, you
+definitely should read the Django-specific documentation regarding moving to
+Python 3
+here.</p>
+<p id="sec-end-57117">Recent findings suggest that this is especially key because of Django's handling of strings,
+bytes and Unicode strings, the names of which changed a bit over the
+years. Django actually includes a copy of the six library, modified
+slightly to suit its needs for internal use.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="transitioning-to-a-public-health-career-55598.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Transitioning to a Public Health Career</a></li><li><a href="transitioning-it-careers-how-and-where-to-stand-out-right-now-55611.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Transitioning IT Careers: How (and Where) to Stand Out Right Now</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b36ef10df6941c3904a7d05bafcb6eb&amp;url=https%3a%2f%2fwww.linuxjournal.com%2fcontent%2ftransitioning-python-3&amp;c=2033824333300735617&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="music-industry-urges-trump-to-strengthen-intellectual-property-la-54648.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #54648. Music Industry Urges Trump to Strengthen Intellectual P</a></div>
+        <div><a href="ueccs-has-taken-delivery-of-tbn-auto-energy-53251.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #53251. UECC&#x27;s Has Taken Delivery of TBN AUTO ENERGY &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="dead-media-beat-sunsetting-python-2-58195.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #58195. Dead Media Beat: Sunsetting Python 2
+        </a>
+        
+        <a href="breaking-a-beginners-guide-to-data-visualization-with-python-and--57373.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #57373. Breaking: A beginner’s guide to data visualization with Python and Seaborn
+        </a>
+        
+        <a href="why-python-is-catching-on-with-business-analysts-57219.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #57219. Why Python is catching on with business analysts
+        </a>
+        
+        <a href="how-python-in-excel-brings-data-analysis-into-the-grid-57218.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #57218. How Python in Excel Brings Data Analysis Into the Grid
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="spacex-reportedly-set-to-spend-250-billion-on-nvidia-chips-in-202-56694.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #56694. SpaceX reportedly set to spend $250 billion on Nvidia chips in 2027</a></li><li style="margin-bottom:5px;"><a href="spacex-is-reportedly-nvidias-biggest-customer-is-that-good-news-o-56626.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #56626. SpaceX Is Reportedly Nvidia&#x27;s Biggest Customer. Is That Good News or Bad News for SpaceX Stock?</a></li><li style="margin-bottom:5px;"><a href="tesla-reveals-optimus-gen-3-with-autonomous-soccer-and-object-han-56739.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #56739. Tesla Reveals Optimus Gen 3 With Autonomous Soccer and Object Handling</a></li><li style="margin-bottom:5px;"><a href="latest-update-ai-primer-for-2027-top-brand-learnings-from-2026-ho-58049.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #58049. Latest Update: AI Primer For 2027: Top Brand Learnings From 2026 Holiday Shopping</a></li><li style="margin-bottom:5px;"><a href="researchers-say-codex-desktop-sent-local-code-even-with-analytics-57001.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #57001. Researchers Say Codex Desktop Sent Local Code Even With Analytics Disabled</a></li><li style="margin-bottom:5px;"><a href="breaking-use-microsoft-office-on-your-mac-update-autoupdate-befor-55891.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #55891. Breaking: Use Microsoft Office on Your Mac? Update AutoUpdate Before 1 February</a></li><li style="margin-bottom:5px;"><a href="prediction-nvidia-stock-will-trade-at-this-price-by-the-end-of-20-56645.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #56645. Prediction: Nvidia Stock Will Trade at This Price by the End of 2027</a></li><li style="margin-bottom:5px;"><a href="from-aam-zindagi-to-ai-zindagi-making-ai-work-for-business-55449.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #55449. From ‘Aam Zindagi’ To ‘AI Zindagi’: Making AI Work For Business</a></li><li style="margin-bottom:5px;"><a href="apple-stock-closes-2026-up-24-continues-longest-positive-streak-s-55758.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #55758. Apple stock closes 2026 up 24%, continues longest positive streak since 2014</a></li><li style="margin-bottom:5px;"><a href="stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-prob-56627.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #56627. Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout</a></li><li style="margin-bottom:5px;"><a href="industry-news-engineering-skills-in-general-are-largely-useless-n-56140.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #56140. Industry News: “Engineering skills in general are largely useless now”: A Microsoft developer advocate claims AI can build any tool he needs, so he doesn’t need yours</a></li><li style="margin-bottom:5px;"><a href="tech-report-mac-users-face-office-revision-disruption-after-apple-55892.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #55892. Tech Report: Mac Users Face Office Revision Disruption After Apple&#x27;s Certificate Change</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
