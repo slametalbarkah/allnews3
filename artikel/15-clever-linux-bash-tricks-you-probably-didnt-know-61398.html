@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>15 Clever Linux Bash Tricks You Probably Didn’t Know</title>
+    <meta name="description" content="According to recent reports, most of us use familiar commands such as cat, grep, sort, sed, and awk every day. But these commands offer many options that w">
+    <meta name="keywords" content="clever, linux, bash, tricks, probably, didn">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews3/artikel/15-clever-linux-bash-tricks-you-probably-didnt-know-61398.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="15 Clever Linux Bash Tricks You Probably Didn’t Know">
+    <meta property="og:description" content="According to recent reports, most of us use familiar commands such as cat, grep, sort, sed, and awk every day. But these commands offer many options that w">
+    <meta property="og:image" content="https://ostechnix.com/wp-content/uploads/2026/12/Linux-Bash-Tricks-Featured-Image.png">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews3/artikel/15-clever-linux-bash-tricks-you-probably-didnt-know-61398.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2027-01-01T14:40:20+07:00">
+    <meta name="pubdate" content="2026-12-29T22:03:52+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "15 Clever Linux Bash Tricks You Probably Didn’t Know", "image": ["https://ostechnix.com/wp-content/uploads/2026/12/Linux-Bash-Tricks-Featured-Image.png"], "datePublished": "2026-12-29T22:03:52+07:00", "dateModified": "2027-01-01T14:40:20+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews3/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews3/artikel/15-clever-linux-bash-tricks-you-probably-didnt-know-61398.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews3/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnews3/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "15 Clever Linux Bash Tricks You Probably Didn’t Know", "item": "https://slametalbarkah.github.io/allnews3/artikel/15-clever-linux-bash-tricks-you-probably-didnt-know-61398.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding 15 Clever Linux Bash Tricks You Probably Didn’t Know?", "acceptedAnswer": {"@type": "Answer", "text": "According to recent reports, most of us use familiar commands such as cat, grep, sort, sed, and awk every day. But these commands offer many options that we rarely use."}}, {"@type": "Question", "name": "What are the key details about 15 Clever Linux Bash Tricks You Probably Didn’t Know?", "acceptedAnswer": {"@type": "Answer", "text": "Sometimes, a problem has a simple solution. However, there is often another way to solve it using a feature hidden inside an ordinary command."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-12-29T22:03:52+07:00">
+    <meta property="article:modified_time" content="2027-01-01T14:40:20+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="15 Clever Linux Bash Tricks You Probably Didn’t Know">
+    <meta name="twitter:description" content="According to recent reports, most of us use familiar commands such as cat, grep, sort, sed, and awk every day. But these commands offer many options that w">
+    <meta name="twitter:image" content="https://ostechnix.com/wp-content/uploads/2026/12/Linux-Bash-Tricks-Featured-Image.png">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>15 Clever Linux Bash Tricks You Probably Didn’t Know</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 <time datetime="2026-12-29T22:03:52+07:00">29 Dec 2026, 22:03 (2 days ago)</time> &bull; ⏱️ 6 min read (1100 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=15 Clever Linux Bash Tricks You Probably Didn’t Know%20https://slametalbarkah.github.io/allnews3/artikel/15-clever-linux-bash-tricks-you-probably-didnt-know-61398.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=15 Clever Linux Bash Tricks You Probably Didn’t Know&url=https://slametalbarkah.github.io/allnews3/artikel/15-clever-linux-bash-tricks-you-probably-didnt-know-61398.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>According to recent reports, most of us use familiar commands such as cat, grep, sort, sed, and awk every day.</li><li style='margin-bottom:6px;'>Sometimes, a problem has a simple solution.</li><li style='margin-bottom:6px;'>Industry observers note that in this article, let's explore 15 useful and unusual Bash tricks.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-61398"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-61398"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-61398"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="15 Clever Linux Bash Tricks You Probably Didn’t Know" loading="lazy" src="https://ostechnix.com/wp-content/uploads/2026/12/Linux-Bash-Tricks-Featured-Image.png" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-61398">According to recent reports, most of us use familiar commands such as cat, grep, sort, sed, and awk every day. But these commands offer many options that we rarely use.</p>
+<p>Sometimes, a problem has a simple solution. However, there is often another way to solve it using a feature hidden inside an ordinary command.</p>
+<p>Industry observers note that in this article, let's explore 15 useful and unusual Bash tricks. Each example includes a classic solution and an alternative approach.</p>
+<p>You might discover a few latest commands along the way!</p>
+<p>Problem: Display all integers between 1 and 20 in random order.</p>
+<p>The interesting part is the -R option of GNU sort. It randomizes the sorting order of input lines.</p>
+<p>You can also use it to pick a random word from a dictionary:.</p>
+<p>Note that sort -R groups identical keys together. If you need a random permutation where every input line can appear independently, shuf is the better choice.</p>
+<p>Problem: Find tabs, line endings, and other invisible characters in a file.</p>
+<p>For demo purpose, I have a text file called file.txt with following contents in it:.</p>
+<p>Now let us find the hidden invisible characters.</p>
+<p>The l command in sed displays non-printable characters in an escaped format.</p>
+<p>It also marks the end of each line with a $ symbol.</p>
+<p>This is particularly useful when debugging text files with unexpected whitespace.</p>
+<p>Problem: Print exactly 40 dashes.</p>
+<p>Here, Bash brace expansion generates 40 arguments.</p>
+<p>The interesting part is %.s, which prints an empty string for each argument. The literal dash remains, so the result contains 40 dashes.</p>
+<p>You can replace - with any character you like.</p>
+<p>Recommended Read: Bash Echo Command Explained With Examples In Linux.</p>
+<p>Problem: Display the 10 lines that appear most often in a text file.</p>
+<p>Use the same file.txt for the following commands.</p>
+<p>The interesting part is the associative array in awk.</p>
+<p>The expression count[$0]++ counts how many times each complete line appears.</p>
+<p>According to recent reports, unlike the first solution, this approach uses awk to count occurrences directly. However, it stores the distinct lines in memory, so it is not always faster or more memory-efficient than the classic solution.</p>
+<p>Problem: Display the last line first and the first line last.</p>
+<p>According to recent reports, tac is simply cat spelled backwards. It does exactly what its name suggests: it displays a file in reverse line order.</p>
+<p>Problem: Replace consecutive spaces with a single space.</p>
+<p>The -s option means squeeze repeated characters.</p>
+<p>It replaces consecutive occurrences of the specified character with a single occurrence.</p>
+<p>For example, you can also squeeze repeated tabs using the following command:.</p>
+<p>Suggested Read: Tr Command In Linux Explained With Examples.</p>
+<p>Problem: Keep only the first occurrence of each line.</p>
+<p>This is one of my favourite awk tricks.</p>
+<p>Unlike sort -u, this solution preserves the original order of the lines.</p>
+<p>Problem: Display only even-numbered lines.</p>
+<p>In GNU sed, this means starting at line 2 and selecting every second line.</p>
+<p>You can also display every third line starting from line 1:.</p>
+<p>This is a GNU sed extension, so it may not work with every implementation of sed.</p>
+<p>Problem: Convert a multiline file into a comma-separated list.</p>
+<p>The paste command usually joins corresponding lines from multiple files.</p>
+<p>However, its -s option changes its behavior: it joins lines from the same file.</p>
+<p id="sec-mid-61398">The -d option specifies the delimiter.</p>
+<p>A simple command with a surprisingly useful option!</p>
+<p>Problem: Display the longest line in a text file.</p>
+<p>The second approach calculates the length of every line, sorts the results numerically in reverse order, and displays the longest one.</p>
+<p>It also displays the line length before the actual text.</p>
+<p>The first solution returns the first longest line and handles an empty file without printing an empty result.</p>
+<p>Problem: Make a text file easier to read by arranging its contents into columns.</p>
+<p>You can also format colon-separated data:.</p>
+<p>The result is much easier to read than the original output.</p>
+<p>Note that column is commonly provided by the util-linux package, rather than GNU Coreutils.</p>
+<p>Problem: List files modified during the last 24 hours.</p>
+<p>The -mmin option lets you specify the age in minutes instead of days.</p>
+<p>This is useful when you need more precise time-based searches.</p>
+<p>Both expressions select files modified less than 24 hours ago in typical GNU find usage. However, -mtime works with completed 24-hour periods, while -mmin uses completed minute periods.</p>
+<p>Related Read: Find And Sort Files Based On Access, Modification Date And Time In Linux.</p>
+<p>Problem: Convert all lowercase letters into uppercase letters.</p>
+<p>The interesting part is the built-in toupper() function in awk.</p>
+<p>You can also do the reverse with tolower():.</p>
+<p>Problem: Find lines that appear in both files.</p>
+<p>Create a new file named file1.txt with the following contents:.</p>
+<p>Create another file named file2.txt with the following content:.</p>
+<p>Now let us compare the file1.txt and file2.txt and find the common lines.</p>
+<p>There are two interesting things here.</p>
+<p>Sources indicate that first, comm compares two sorted files. Its -12 option hides lines that appear only in the first or second file, leaving the common lines.</p>
+<p>Recent findings suggest that second, &lt;(...) is called process substitution in Bash. It lets a command's output behave like a file.</p>
+<p>This technique is useful in many shell scripts.</p>
+<p>Problem: Examine the contents of a file, including characters that are difficult to see.</p>
+<p>The od command displays file contents in different formats.</p>
+<p>This is useful when investigating encoding problems, unexpected control characters, or corrupted files.</p>
+<p>Here are five more commands that deserve a place in your toolbox.</p>
+<p>Don't forget to explore their manual pages:.</p>
+<p>Bash is much more than a collection of commands. It is a toolbox where small features can combine to solve surprisingly complex problems.</p>
+<p>The best way to improve your command-line skills is to experiment.</p>
+<p>When you discover a new command, take a moment to explore its manual page. Try different options, combine it with other commands, and see what happens.</p>
+<p>You might find that a command you have used for years has a feature you never knew existed.</p>
+<p>What is your favourite unusual Bash trick?</p>
+<p>Share it in the comments. I would love to discover more clever ways to solve everyday problems using simple commands!</p>
+<p>Useful Resources and Further Reading:.</p>
+<p>It has been revealed that senthilkumar Palani (aka SK) is the Founder and Editor in chief of OSTechNix. He is a Linux/Unix enthusiast and FOSS supporter. He lives in Tamilnadu, India.</p>
+<p>Save my name, email, and website in this browser for the next time I comment.</p>
+<p id="sec-end-61398">This site uses Akismet to reduce spam. Learn how your comment data is processed.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="simple-google-maps-tips-and-tricks-that-everyone-should-know-60909.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Simple Google Maps tips and tricks that everyone should know</a></li><li><a href="breaking-chromecast-with-google-tv-tips-10-essential-tricks-you-n-60914.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Breaking: Chromecast with Google TV tips: 10 essential tricks you need to know [Video]</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b375862661a49ef85e5f47878c0ff10&amp;url=https%3a%2f%2fostechnix.com%2flinux-bash-tricks-tips%2f&amp;c=14370229798074466070&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="prediction-this-will-be-the-best-performing-magnificent-seven-sto-58559.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #58559. Prediction: This Will Be the Best-Performing &quot;Magnifice</a></div>
+        <div><a href="tech-report-instructures-year-end-global-research-report-reveals--66741.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #66741. Tech Report: Instructure&#x27;s Year-End Global Research Rep &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="industry-news-the-transitive-property-of-cloud-security-the-weake-66669.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #66669. Industry News: The transitive property of cloud security - the weakest link can be the one you didn’t know existed
+        </a>
+        
+        <a href="breaking-forget-dlss-microsofts-auto-sr-could-be-the-game-changin-64757.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #64757. Breaking: Forget DLSS, Microsoft's Auto SR could be the game-changing Windows feature you didn't know you needed
+        </a>
+        
+        <a href="linux-tricks-that-can-save-you-time-and-trouble-61399.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #61399. Linux tricks that can save you time and trouble
+        </a>
+        
+        <a href="breaking-chromecast-with-google-tv-tips-10-essential-tricks-you-n-60914.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #60914. Breaking: Chromecast with Google TV tips: 10 essential tricks you need to know [Video]
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="latest-housing-laws-for-2027-what-homeowners-landlords-and-renter-66612.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #66612. Latest Housing Laws for 2027: What Homeowners, Landlords, and Renters Need To Know</a></li><li style="margin-bottom:5px;"><a href="how-to-turn-your-2026-photos-into-a-movie-on-your-iphone-65943.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #65943. How to Turn Your 2026 Photos into a Movie on Your iPhone</a></li><li style="margin-bottom:5px;"><a href="fresh-year-new-stories-planet-classroom-kicks-off-2027-with-10-mu-65151.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #65151. Fresh Year, New Stories: Planet Classroom Kicks Off 2027 with 10 Must-Watch Films on AI, Climate Change, Creativity and Human Courage</a></li><li style="margin-bottom:5px;"><a href="pakistan-fast-tracks-cybersecurity-policy-review-over-ai-threats-64124.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #64124. Pakistan Fast Tracks Cybersecurity Policy Review Over AI Threats</a></li><li style="margin-bottom:5px;"><a href="best-executive-cybersecurity-leadership-programs-in-2027-63994.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #63994. Best Executive Cybersecurity Leadership Programs in 2027</a></li><li style="margin-bottom:5px;"><a href="ai-note-taking-startup-plaud-hit-by-cybersecurity-incident-in-sin-63995.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #63995. AI Note-Taking Startup Plaud Hit by Cybersecurity Incident in Singapore</a></li><li style="margin-bottom:5px;"><a href="latest-update-ella-langley-recalls-scary-early-days-as-she-chased-66078.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #66078. Latest Update: Ella Langley recalls &#x27;scary&#x27; early days as she chased music career</a></li><li style="margin-bottom:5px;"><a href="latest-update-pkcert-urges-organisations-to-prepare-for-post-quan-63975.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #63975. Latest Update: PKCERT Urges Organisations to Prepare for Post-Quantum Cryptography</a></li><li style="margin-bottom:5px;"><a href="just-typed-hi-two-seconds-later-chatgpt-secretly-sent-private-cod-64091.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #64091. Just Typed &#x27;Hi&#x27;! Two Seconds Later, ChatGPT Secretly Sent Private Code, Passwords to OpenAI Despite Privacy Settings</a></li><li style="margin-bottom:5px;"><a href="tech-report-bitcoin-fell-44-in-2026-heres-what-a-crypto-winter-me-62559.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #62559. Tech Report: Bitcoin Fell 44% in 2026. Here&#x27;s What a Crypto Winter Means for Coinbase in 2027.</a></li><li style="margin-bottom:5px;"><a href="ai-note-taking-firm-plaud-hit-by-cybersecurity-incident-user-data-63154.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #63154. AI note-taking firm Plaud hit by cybersecurity incident; user data including recordings and transcripts accessed</a></li><li style="margin-bottom:5px;"><a href="latest-update-teslas-optimus-gen-3-plays-soccer-on-its-own-but-on-64665.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #64665. Latest Update: Tesla’s Optimus Gen 3 plays soccer on its own, but only Tesla can vouch for that</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
