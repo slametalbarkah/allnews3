@@ -1,20 +1,20 @@
 {
-  "generated_at": "2027-01-01T18:08:25+07:00",
-  "total_articles": 10000,
+  "generated_at": "2027-01-02T03:40:15+07:00",
+  "total_articles": 5981,
   "by_category": {
-    "General": 5146,
-    "Gadgets": 462,
-    "AI & Tech": 2368,
-    "EV & Auto": 711,
-    "Business & Policy": 909,
-    "Hardware & Chips": 404
+    "EV & Auto": 516,
+    "Hardware & Chips": 296,
+    "AI & Tech": 1796,
+    "Business & Policy": 395,
+    "General": 2741,
+    "Gadgets": 237
   },
   "top_sources": {
-    "Bing": 9974,
-    "TechCrunch": 14,
-    "The Verge": 9,
-    "Nextgov": 1,
+    "Bing": 5976,
+    "Gadgetreview": 1,
+    "Wccftech": 1,
     "Yahoo": 1,
-    "Whats-on-netflix": 1
+    "Nextgov": 1,
+    "Torquenews": 1
   }
 }
