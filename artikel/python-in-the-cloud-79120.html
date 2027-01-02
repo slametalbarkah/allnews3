@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python in the Cloud</title>
+    <meta name="description" content="A basic introduction to using the Python boto library to interact with AWS services and resources. This article explores using the boto library to work wit">
+    <meta name="keywords" content="python, cloud">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews3/artikel/python-in-the-cloud-79120.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Python in the Cloud">
+    <meta property="og:description" content="A basic introduction to using the Python boto library to interact with AWS services and resources. This article explores using the boto library to work wit">
+    <meta property="og:image" content="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews3/artikel/python-in-the-cloud-79120.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2027-01-02T20:30:02+07:00">
+    <meta name="pubdate" content="2012-03-12T00:00:00+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Python in the Cloud", "image": ["https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk"], "datePublished": "2012-03-12T00:00:00+07:00", "dateModified": "2027-01-02T20:30:02+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews3/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews3/artikel/python-in-the-cloud-79120.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews3/"}, {"@type": "ListItem", "position": 2, "name": "AI & Tech", "item": "https://slametalbarkah.github.io/allnews3/category-ai-tech.html"}, {"@type": "ListItem", "position": 3, "name": "Python in the Cloud", "item": "https://slametalbarkah.github.io/allnews3/artikel/python-in-the-cloud-79120.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Python in the Cloud?", "acceptedAnswer": {"@type": "Answer", "text": "A basic introduction to using the Python boto library to interact with AWS services and resources."}}, {"@type": "Question", "name": "What are the key details about Python in the Cloud?", "acceptedAnswer": {"@type": "Answer", "text": "This article explores using the boto library to work with resources in the Amazon Web\nServices (AWS) cloud. For\nthose wondering, the boto name refers to a species of freshwater dolphin found in\nthe Amazon river. boto is maintained by Mitch Garnaat\nwho works on the Eucalyptus team at Canonical. The l"}}]}</script>
+    <meta property="article:section" content="AI &amp; Tech">
+    <meta property="article:published_time" content="2012-03-12T00:00:00+07:00">
+    <meta property="article:modified_time" content="2027-01-02T20:30:02+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Python in the Cloud">
+    <meta name="twitter:description" content="A basic introduction to using the Python boto library to interact with AWS services and resources. This article explores using the boto library to work wit">
+    <meta name="twitter:image" content="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ai-tech.html" class="cat-badge">AI & Tech</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Python in the Cloud</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 <time datetime="2012-03-12T00:00:00+07:00">12 Mar 2012, 00:00 (5409 days ago)</time> &bull; ⏱️ 13 min read (2620 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Python in the Cloud%20https://slametalbarkah.github.io/allnews3/artikel/python-in-the-cloud-79120.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Python in the Cloud&url=https://slametalbarkah.github.io/allnews3/artikel/python-in-the-cloud-79120.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>A basic introduction to using the Python boto library to interact with AWS services and resources.</li><li style='margin-bottom:6px;'>This article explores using the boto library to work with resources in the Amazon Web
+Services (AWS) cloud.</li><li style='margin-bottom:6px;'>In a recent development, but, before I start on the use and care of boto, let me take a little diversion.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-79120"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-79120"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-79120"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Python in the Cloud" loading="lazy" src="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-79120">A basic introduction to using the Python boto library to interact with AWS services and resources.</p>
+<p>This article explores using the boto library to work with resources in the Amazon Web
+Services (AWS) cloud. For
+those wondering, the boto name refers to a species of freshwater dolphin found in
+the Amazon river. boto is maintained by Mitch Garnaat
+who works on the Eucalyptus team at Canonical. The library covers many, though
+not all, services offered by AWS (see the boto Web site for a current
+listing).</p>
+<p>In a recent development, but, before I start on the use and care of boto, let me take a little diversion. It probably goes
+without saying, but you need to set up an AWS account if you want to play
+along. If you already have an Amazon account, you just need to register
+with Amazon at the AWS site (see Resources) to set up your AWS account. Otherwise, you need to set up an Amazon account first. As part of the setup
+for your AWS account, you will be issued some credentials (you will be using those
+later). Note, if you are a upcoming user to AWS, check out the free tier offer (see
+Resources). This allows you to kick the tires at no charge for the most
+part. For this article, I try to stick to the offer restrictions as much as
+possible.</p>
+<p>In a recent development, with the AWS setup out of the way, let's move on to installing boto. At the
+time of this writing, the current version is 2.0b4, which is what I use in this
+article. boto is available from the Python Package Index (PyPi), and you
+can install it with easy_install boto. Remember, if
+you want it to be a system-wide
+library, do the previous as a superuser. You also can go to either PyPi or the
+boto site and download a tarball, and then do a Python setup.py install. The PyPi site
+has the latest version only; the boto site has a variety of versions available.</p>
+<p>In a recent development, now that the housekeeping's done, it's time to play. As mentioned above, boto allows
+you to access many of the AWS services—in fact, many more than I have space to
+cover here. This article covers the Amazon Machine Image
+(AMI), Elastic Block Store (EBS), Elastic Compute Cloud (EC2), Simple Storage
+Service (S3) and Simple Notification Service (SNS). Where an AMI is a virtual
+machine, an EBS is a virtual hard drive, EC2 is the cloud you run an AMI/EBS combo
+in, S3 is key/object storage and SNS is a messaging system from the cloud. In
+all these cases, account information is needed for boto to access AWS. You'll
+need the AWS AccessKey and the AWS Secret Access Key. They were
+created when you signed up, but if you did not record them, don't fret. They are
+available in your AWS account page as Security Credentials.</p>
+<p>According to recent reports, to make things
+easier and more secure, there are options to include the information in the
+connection string. The first option is to create the AWS_ACCESS_KEY_ID
+and AWS_SECRET_ACCESS_KEY ENV variables and set them equal to the respective keys. The other
+option is to create a .boto file in your home directory, and using ini
+style, set
+the keys (Listing 1).</p>
+<p>Before going further, I should point out that
+AWS has a Web-based management tool for most of its services. It is called
+the AWS
+Management Console, and you can reach it by going to the AWS site and
+clicking on the Account tab at the top of the page (I make reference to
+and use this tool for some of what is to follow). The management console 
+also is handy for confirming that the boto code actually is doing what it is supposed
+to be doing. Just remember to click the Refresh button at the top of the Console when in
+doubt.</p>
+<p>In a recent development, what follows is a basic look at the interaction between boto and AWS. The
+code is kept simple both to conserve space and illustrate basic
+principles. To get started, I need to create an AMI of my own to work with. The
+easiest way to do that is to grab an existing public image and make it private. I use the Ubuntu images maintained by Canonical for my own use. The best place
+to find what is available is the Alestic site (see Resources). It has a handy
+table labeled "Ubuntu and Debian AMIs for Amazon EC2" with tabs for the AWS
+regions. Click on the region you want, and then select the appropriate image. For
+this article, I selected the Ubuntu 10.04 LTS 64-bit EBS AMI in the US-East-1
+region with an AMI ID of ami-2ec83147 (the ID may be different as newly introduced images
+are built, see the EBS/S3 AMI Sidebar). Clicking on the arrow next to the image takes me
+to the AWS Management Console (after login) to start an instance from the
+image.</p>
+<p>To make use of the free tier, I selected the micro instance. At this point,
+there is an instance of a public image running on my account. To make a private
+image, I could use the management console by right-clicking on the instance and
+selecting Create Image, but where is the fun in that? Let's use boto to do it
+instead (Listing 2). It's simple. Import the boto convenience function
+connect_ec2, and note the lack of access credentials in the connection code. In this
+case, they are in a .boto file in my home directory. Then, I use 
+create_image() to create and register a private AMI using the running instance
+(i-c1315eaf), released from the management console, with the name lj_test. The
+create_image function returns the AMI ID—in this case, ami-7eb54d17.</p>
+<p>It has been revealed that here's some enlightenment on the differences between an EBS-backed and an
+S3-backed AMI. S3 AMIs were the rule when AWS first started. They stored
+the image root device as a series of data chunks in the AWS S3 storage
+service. S3-backed AMIs also are referred to as instance store AMIs. Later,
+EBS-backed AMIs were made available. These store the root device as an
+EBS volume. This has some practical considerations, such as the following:.</p>
+<p>Maximum root device size
+of the S3 is 10GiB and of the EBS is 1TiB.</p>
+<p>The boot time is faster with EBS, because the root device does not have to
+be assembled first.</p>
+<p>Industry observers note that stop: EBS AMI instances have the ability to be stopped, which is roughly
+equivalent to
+a paused state, in addition to being terminated. S3-backed instances only can be terminated.</p>
+<p>For a more-detailed comparison, see the URL listed in the Resources for
+this article.</p>
+<p>Security, as always, is an important matter when discussing a server that
+is on the Internet. The standard procedures apply to EC2 instances as to
+regular servers. For those, see Mick Bauer's Paranoid Penguin column in
+previous complications of LJ,
+as well as any number of security references.</p>
+<p>However, there is a special case
+related to AMIs that deserves mention. As demonstrated in this article,
+it is possible to take a publicly available AMI image and make it your own
+private image. This presents some special problems; see the 
+Security URL in the Resources section. Before you create a production
+instance, it would be prudent to read that information and take it
+to heart. For the other side of the coin, consult the Alestic blog 
+(see Resources) for how to create a secure AMI to share with others that
+does not leak out your private information.</p>
+<p>It has been revealed that the next step is to put the image to use by launching an instance or instances
+of it. For this, see the line in Listing 2 with
+con.run_instances(). The
+AMI previously created is used as the template for the instances.</p>
+<p>The
+min_count
+and max_count parameters need some explaining. AWS has a default limit of 20
+instances that can be running per region (this can be increased by filling out a
+request form) per account. This is where the min/max count comes into play. If I
+already had 18 instances running in a region and I set the
+min_count at 2 and
+the max_count at 5, two upcoming instances will be introduced.</p>
+<p>The key name is an SSH
+keypair generated by Amazon that is used for SSH access to the instance(s).</p>
+<p>It has been revealed that the
+instance_type is set to the EC2 micro instance, and it is slotted to run in the
+us-east-1d availability zone by the placement parameter. Let's take a brief side trip on
+AWS availability zones. Availability zones are relative to your account. In
+other words, my us-east-1d may not represent the same physical availability zone
+as your us-east-1d.</p>
+<p>The final parameter disable_api_termination=True is
+a lock-out mechanism. It prevents the termination of an instance using API termination
+calls. An instance with this protection in force has to have that parameter
+first changed to False and then have a termination command given in order for it
+to go away. See the modify_instance_attribute() line for how to undo the
+termination protection on a running instance.</p>
+<p id="sec-mid-79120">Assuming a successful launch,
+run_instances() will return a boto reservation class that represents the
+reservation created by AWS. This class then can be used to find the
+instances that are running, assuming it was captured and iterated over right
+then. A more generic approach is to use the
+get_all_instances() function to
+return a list of reservation classes that match the criteria given. In
+Listing 2, I use the filter parameter to limit my search of instances to those
+created from the AMI created above and that are actually running.</p>
+<p>Recent findings suggest that so, where do
+you find what filters are available? The boto documentation does not list the
+filters, but instead points you at the source, which is the AWS developer
+documentation for each resource (see Resources). Drilling down in that
+documentation gets you to an API Reference where the options to the various
+actions are spelled out. For this particular case, the information is in the EC2
+API (see Resources) under Actions/DescribeImages. There is not a complete
+one-to-one correspondence between the boto function names and the AWS API names, but it
+is close enough to figure out.</p>
+<p>In a recent development, having run the function, I now have a list of
+reservations. Using this list, I iterate through the reservation classes in the
+list, which yields an instance list that contains instance classes. This,
+in turn, is iterated over, and various instance attributes are pulled out (Figure 1).</p>
+<p>Recent findings suggest that figure 1. EC2 Instance Information.</p>
+<p>It has been revealed that having created an AMI and released instances using that image, now what? How
+about backing up the information contained in the instance? AWS has a feature
+whereby it is possible to create a snapshot of an EBS volume. What is nice about
+this is that the snapshots are incremental in nature. Take a snapshot on
+day one,
+and it represents the state of the volume at that time. Take a snapshot the next
+day, and it represents only the differences between the two days. Furthermore,
+snapshots, even though they represent an EBS volume, are stored as S3 data. The
+plus to this is that although monthly charges for EBS are based on the size of the
+volume, space used or not, S3 charges are based on actual space used. So, if you
+have an EBS volume of 40GB, you are charged 40GB/month. Assuming only half of
+that is used, the snapshot will accrue charges of roughly 20GB/month. The final
+feature of a snapshot is that it is possible to create an EBS volume from it
+that, in turn, can be used to create a new AMI. This makes it relatively easy to return to
+some point in the past.</p>
+<p>Sources indicate that to make the snapshot procedure easier, I will create a
+tag on the instance that has the EBS volume I want to snapshot, as well as the
+volume itself. AWS supports user-defined tags on
+many of its resources. The
+create_tags() function is a generic one that applies a tag to the requested
+resource(s). The first parameter is a list of resource IDs; the second is a
+dictionary where the tag name is the key and the tag value is the dictionary
+value. Knowing the Name tag for the instance, I use
+get_all_volumes() with a
+filter to retrieve a volume class. I then use the volume class to create the
+snapshot, giving the snapshot a Description equal to the volume Name tag plus the
+string Snap. Though the
+create_snapshot() will return a snapshot ID fairly
+rapidly, the snapshot may not finish processing for some time. This is where the
+SNS service comes in handy.</p>
+<p>In a recent development, SNS is exactly that, a simple way of sending out notifications. The notifications
+can go out as e-mail, e-mail in JSON format, HTTP/HTTPS or to the AWS Simple Queue
+Service (SQS). I don't cover SQS in depth here; just know it is a more
+robust and featured way of sending messages from AWS.</p>
+<p>Industry observers note that the first step is to set
+up a notification topic. The easiest way is to use the SNS tab in the AWS
+management console. A topic is just an identifier for a particular notification. Once a topic is created, subscriptions can be tied to the topic. The
+subscriptions do not take effect until they are confirmed. In the case of
+subscriptions going to e-mail (what I use here), a confirmation e-mail is sent
+out with a confirmation link. Once the subscription is confirmed, it is
+available for use.</p>
+<p>Industry observers note that as I alluded to earlier, I demonstrate monitoring the
+snapshot creation process with a notification upon completion
+(Listing 2). The function check_snapshot() takes a snapshot class returned by
+create_snapshot and checks in on its progress at regular intervals. Note
+the snap.upgrade(). The AWS API is Web-based and does not maintain a persistent
+connection. Unless the snapshot returns a status of
+"completed" immediately, the
+while loop will run forever without the update() method to refresh the
+status.</p>
+<p>Recent findings suggest that once the snapshot is completed, a message is constructed using the snap
+attributes. The message then is published to the SNS topic, which triggers the
+subscription to be run, and an e-mail should show up shortly. The ARN shown stands
+for Amazon Resource Name. It is created when the SNS topic is set up and
+represents the system address for the topic. Note that the simple part
+of SNS is that there is no delivery confirmation. The AWS API will throw an
+error if it can't do its part (send the message), but receiving errors are not
+covered. That's why one of the sending options for SNS is SQS. SQS will
+hold a message and resend a message for either a certain time period or until it
+receives confirmation of receipt and a delete request, whichever comes first.</p>
+<p>So, there you have it—a basic introduction to using the Python boto library to
+interact with AWS services and resources. Needless to say, this barely
+scratches the surface. For more information and to keep current, I
+recommend the blog at the Alestic site for general AWS information and
+Mitch Garnaat's blog for boto and AWS information.</p>
+<p>boto Web Site: http://code.google.com/p/boto.</p>
+<p>In a recent development, what is a boto? http://www.acsonline.org/factpack/Boto.htm.</p>
+<p>boto Documentation: http://boto.cloudhackers.com.</p>
+<p>boto Blog: http://www.elastician.com.</p>
+<p>AWS Web Site: http://aws.amazon.com.</p>
+<p>Using Public AMIs: http://aws.amazon.com/articles/0155828273219400.</p>
+<p>Creating Secure AMIs: http://alestic.com/2011/06/ec2-ami-security.</p>
+<p>Sources indicate that EBS vs. S3: http://docs.amazonwebservices.com/AWSEC2/latest/UserGuide/Concepts_BootFromEBS.html.</p>
+<p>AWS Free Tier: http://aws.amazon.com/free.</p>
+<p>AWS Developer Documentation: http://aws.amazon.com/documentation.</p>
+<p id="sec-end-79120">EC2 API: http://docs.amazonwebservices.com/AWSEC2/latest/APIReference.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="weaponized-python-and-linux-malware-target-executives-and-cloud-s-79069.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Weaponized Python and Linux Malware Target Executives and Cloud Systems</a></li><li><a href="excel-gets-containerized-cloud-based-python-analytics-and-visuali-79188.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Excel gets containerized, cloud-based Python analytics and visualization powers</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b38fbd8d3c74d5da3a3b719400743f2&amp;url=https%3a%2f%2fwww.linuxjournal.com%2fcontent%2fpython-cloud&amp;c=3030703032941047378&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="recipe-for-reform-take-one-class-stir-repeat-77895.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #77895. Recipe for Reform: Take One Class. Stir. Repeat.</a></div>
+        <div><a href="industry-news-google-music-not-living-up-to-expectations-exclusiv-78331.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #78331. Industry News: Google Music not living up to expectatio &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="excel-gets-containerized-cloud-based-python-analytics-and-visuali-79188.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #79188. Excel gets containerized, cloud-based Python analytics and visualization powers
+        </a>
+        
+        <a href="lightning-fast-python-for-100x-faster-performance-from-saturn-clo-79119.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #79119. Lightning-fast Python for 100x faster performance from Saturn Cloud, now available on Snowflake
+        </a>
+        
+        <a href="python-in-google-cloud-79118.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #79118. Python in Google Cloud
+        </a>
+        
+        <a href="weaponized-python-and-linux-malware-target-executives-and-cloud-s-79069.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #79069. Weaponized Python and Linux Malware Target Executives and Cloud Systems
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="metas-168-billion-settlement-spurs-scramble-to-ensure-money-helps-80182.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #80182. Meta&#x27;s $16.8 billion settlement spurs scramble to ensure money helps teens</a></li><li style="margin-bottom:5px;"><a href="tech-report-chatgpt-desktop-reportedly-uploaded-private-source-co-78929.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #78929. Tech Report: ChatGPT Desktop Reportedly Uploaded Private Source Code Despite Analytics Being Disabled</a></li><li style="margin-bottom:5px;"><a href="breaking-ai-racks-are-outgrowing-data-centre-wiring-so-800-volt-p-79193.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #79193. Breaking: AI racks are outgrowing data centre wiring, so 800-volt power is coming</a></li><li style="margin-bottom:5px;"><a href="openai-google-and-anthropic-face-scrutiny-under-latest-yorks-ai-l-78890.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #78890. OpenAI, Google and Anthropic face scrutiny under Latest York’s AI law: Here’s why</a></li><li style="margin-bottom:5px;"><a href="breaking-toronto-dominion-bank-just-dropped-6-in-a-month-is-its-d-79587.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #79587. Breaking: Toronto-Dominion Bank Just Dropped 6% in a Month. Is Its Dividend a Buy Now?</a></li><li style="margin-bottom:5px;"><a href="why-an-old-intel-mac-mini-is-a-great-linux-homelab-server-78974.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #78974. Why an old Intel Mac mini is a great Linux homelab server</a></li><li style="margin-bottom:5px;"><a href="nvidia-stock-investors-just-got-great-news-from-wall-street-hint--78671.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #78671. Nvidia Stock Investors Just Got Great News From Wall Street (Hint: Analysts Expect the Stock to Soar)</a></li><li style="margin-bottom:5px;"><a href="breaking-cryptocom-says-scylladb-breach-may-have-exposed-exchange-79201.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #79201. Breaking: Crypto.com says ScyllaDB breach may have exposed Exchange transaction data</a></li><li style="margin-bottom:5px;"><a href="gary-black-compares-tesla-bulls-to-titanic-captain-indicates-robo-78739.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #78739. Gary Black Compares Tesla Bulls To Titanic Captain, Indicates Robotaxi Success Isn&#x27;t Enough To Save TSLA Stock — &#x27;Never Saw The Giant Iceberg&#x27;</a></li><li style="margin-bottom:5px;"><a href="microsofts-cheap-ai-bug-hunter-trails-gpt-6-cyber-at-11-of-the-co-78838.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #78838. Microsoft’s cheap AI bug hunter trails GPT-6 Cyber at 11% of the cost</a></li><li style="margin-bottom:5px;"><a href="latest-update-microsofts-cheap-ai-bug-hunter-trails-gpt-6-cyber-a-78390.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #78390. Latest Update: Microsoft’s cheap AI bug hunter trails GPT-6 Cyber at 11% of the cost</a></li><li style="margin-bottom:5px;"><a href="microsoft-ai-ceo-mustafa-suleyman-says-microsofts-chip-matches-nv-78389.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #78389. Microsoft AI CEO Mustafa Suleyman says Microsoft’s chip matches Nvidia’s GB300 at about 70% of the cost</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

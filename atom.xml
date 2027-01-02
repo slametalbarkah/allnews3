@@ -3,8 +3,50 @@
   <title>Global News Desk - Atom Feed</title>
   <link href="https://slametalbarkah.github.io/allnews3/atom.xml" rel="self"/>
   <link href="https://slametalbarkah.github.io/allnews3/"/>
-  <updated>2027-01-02T10:38:40Z</updated>
+  <updated>2027-01-02T14:04:05Z</updated>
   <id>https://slametalbarkah.github.io/allnews3/</id>
+  <entry>
+    <title>Meta's $16.8 billion settlement spurs scramble to ensure money helps teens</title>
+    <link href="https://slametalbarkah.github.io/allnews3/artikel/metas-168-billion-settlement-spurs-scramble-to-ensure-money-helps-80182.html"/>
+    <id>https://slametalbarkah.github.io/allnews3/artikel/metas-168-billion-settlement-spurs-scramble-to-ensure-money-helps-80182.html</id>
+    <updated>2027-01-02T14:01:41Z</updated>
+    <summary>Meta has introduced upcoming safety measures for teenage Instagram and Facebook users in the US. Katherine Townsend poses with her daughter Saniah Mickle, who died by suicide at age 16 in 2023, in 2022 in Cedar Rapids, Iowa. In the months before her 16-year-old daughter Saniah di...</summary>
+  </entry>
+  <entry>
+    <title>Tech Report: ChatGPT Desktop Reportedly Uploaded Private Source Code Despite Analytics Being Disabled</title>
+    <link href="https://slametalbarkah.github.io/allnews3/artikel/tech-report-chatgpt-desktop-reportedly-uploaded-private-source-co-78929.html"/>
+    <id>https://slametalbarkah.github.io/allnews3/artikel/tech-report-chatgpt-desktop-reportedly-uploaded-private-source-co-78929.html</id>
+    <updated>2027-01-02T13:23:37Z</updated>
+    <summary>It has been revealed that chatGPT Desktop transmitted owners' local source code to OpenAI's servers even when model training and analytics settings were switched off. Security researchers at Mooth found that the application sent uncommitted Git changes and untracked files in plai...</summary>
+  </entry>
+  <entry>
+    <title>Breaking: AI racks are outgrowing data centre wiring, so 800-volt power is coming</title>
+    <link href="https://slametalbarkah.github.io/allnews3/artikel/breaking-ai-racks-are-outgrowing-data-centre-wiring-so-800-volt-p-79193.html"/>
+    <id>https://slametalbarkah.github.io/allnews3/artikel/breaking-ai-racks-are-outgrowing-data-centre-wiring-so-800-volt-p-79193.html</id>
+    <updated>2027-01-02T13:33:09Z</updated>
+    <summary>Sources indicate that some data centre operators are planning AI racks that will use 1 megawatt of power each, The Register reports. A traditional server rack needs 10 kilowatts or less. Today’s data centre wiring was not built for that, so the industry is getting ready to move t...</summary>
+  </entry>
+  <entry>
+    <title>OpenAI, Google and Anthropic face scrutiny under Latest York’s AI law: Here’s why</title>
+    <link href="https://slametalbarkah.github.io/allnews3/artikel/openai-google-and-anthropic-face-scrutiny-under-latest-yorks-ai-l-78890.html"/>
+    <id>https://slametalbarkah.github.io/allnews3/artikel/openai-google-and-anthropic-face-scrutiny-under-latest-yorks-ai-l-78890.html</id>
+    <updated>2027-01-02T13:21:36Z</updated>
+    <summary>The Responsible Artificial Intelligence Safety and Education Act of Upcoming York became fully operative on January 1, 2027. AI developers are now mandated to disclose critical safety incidents while any individual who identifies an AI safety issue may submit a report through a s...</summary>
+  </entry>
+  <entry>
+    <title>Breaking: Toronto-Dominion Bank Just Dropped 6% in a Month. Is Its Dividend a Buy Now?</title>
+    <link href="https://slametalbarkah.github.io/allnews3/artikel/breaking-toronto-dominion-bank-just-dropped-6-in-a-month-is-its-d-79587.html"/>
+    <id>https://slametalbarkah.github.io/allnews3/artikel/breaking-toronto-dominion-bank-just-dropped-6-in-a-month-is-its-d-79587.html</id>
+    <updated>2027-01-02T13:43:46Z</updated>
+    <summary>It has been revealed that toronto-Dominion Bank stock fell 6% in the past month, mostly after its Dec. 3 report missed estimates and set a slower 8%-10% EPS growth target for fiscal 2027. TD's dividend is well covered and growing, but the drop hasn't made the stock cheap. TD paid...</summary>
+  </entry>
+  <entry>
+    <title>Why an old Intel Mac mini is a great Linux homelab server</title>
+    <link href="https://slametalbarkah.github.io/allnews3/artikel/why-an-old-intel-mac-mini-is-a-great-linux-homelab-server-78974.html"/>
+    <id>https://slametalbarkah.github.io/allnews3/artikel/why-an-old-intel-mac-mini-is-a-great-linux-homelab-server-78974.html</id>
+    <updated>2027-01-02T13:24:39Z</updated>
+    <summary>In a recent development, apple is well into the process of sunsetting support for its Intel-based computers. The last version of macOS to support Intel CPUs is macOS 26. In turn, macOS 26 works only on a few Intel Macs: the 2019 16-inch MacBook Pro, the 2020 13-inch MacBook Pro w...</summary>
+  </entry>
   <entry>
     <title>Nvidia Stock Investors Just Got Great News From Wall Street (Hint: Analysts Expect the Stock to Soar)</title>
     <link href="https://slametalbarkah.github.io/allnews3/artikel/nvidia-stock-investors-just-got-great-news-from-wall-street-hint--78671.html"/>
@@ -13,11 +55,25 @@
     <summary>In a recent development, nvidia (NASDAQ:NVDA) shareholders just had a difficult year. The stock fell 28% in 2026 despite remarkable financial results driven by tremendous demand for artificial intelligence infrastructure. It has been revealed that this year could be different. Wa...</summary>
   </entry>
   <entry>
+    <title>Breaking: Crypto.com says ScyllaDB breach may have exposed Exchange transaction data</title>
+    <link href="https://slametalbarkah.github.io/allnews3/artikel/breaking-cryptocom-says-scylladb-breach-may-have-exposed-exchange-79201.html"/>
+    <id>https://slametalbarkah.github.io/allnews3/artikel/breaking-cryptocom-says-scylladb-breach-may-have-exposed-exchange-79201.html</id>
+    <updated>2027-01-02T13:33:14Z</updated>
+    <summary>Crypto.com told Exchange customers on Thursday that a breach at ScyllaDB, one of its service providers, may have exposed their transaction data, 13 days after the database vendor first disclosed the attack. In a post on X on December 31, the exchange stated customer funds "are sa...</summary>
+  </entry>
+  <entry>
     <title>Gary Black Compares Tesla Bulls To Titanic Captain, Indicates Robotaxi Success Isn't Enough To Save TSLA Stock — 'Never Saw The Giant Iceberg'</title>
     <link href="https://slametalbarkah.github.io/allnews3/artikel/gary-black-compares-tesla-bulls-to-titanic-captain-indicates-robo-78739.html"/>
     <id>https://slametalbarkah.github.io/allnews3/artikel/gary-black-compares-tesla-bulls-to-titanic-captain-indicates-robo-78739.html</id>
     <updated>2027-01-02T10:31:36Z</updated>
     <summary>The Future Fund LLC Managing Partner Gary Black pushed back against bullish arguments that Tesla Inc.’s (TSLA) progress in robotaxis vindicates its long-term investment thesis, saying technological breakthroughs alone have failed to translate into meaningful stock gains. In a pos...</summary>
+  </entry>
+  <entry>
+    <title>Microsoft’s cheap AI bug hunter trails GPT-6 Cyber at 11% of the cost</title>
+    <link href="https://slametalbarkah.github.io/allnews3/artikel/microsofts-cheap-ai-bug-hunter-trails-gpt-6-cyber-at-11-of-the-co-78838.html"/>
+    <id>https://slametalbarkah.github.io/allnews3/artikel/microsofts-cheap-ai-bug-hunter-trails-gpt-6-cyber-at-11-of-the-co-78838.html</id>
+    <updated>2027-01-02T13:20:49Z</updated>
+    <summary>Microsoft Chairman and CEO Satya Nadella speaks at Microsoft Ignite 2026 in San Francisco, 17 November 2026. Microsoft has put its own low-cost security model, MAI Cyber 2 Flash, to work finding flaws in customers’ code. In the company’s own test, the model found 85.14% of known ...</summary>
   </entry>
   <entry>
     <title>Latest Update: Microsoft’s cheap AI bug hunter trails GPT-6 Cyber at 11% of the cost</title>
@@ -43,6 +99,13 @@
     <summary>According to recent reports, amazon boss Jeff Bezos publicly shared his agreement with Meta CEO Mark Zuckerberg's take on Superintelligence and how it should be built and distributed for everyone. On January 1, Bezos reposted a video clip of Zuckerberg talking about his "overall ...</summary>
   </entry>
   <entry>
+    <title>As CAT 2026 Candidates Await Results, Adamas University Opens MBA 2027 Admissions with Business Analytics and Supply Chain Specialisations and Merit based Scholarships</title>
+    <link href="https://slametalbarkah.github.io/allnews3/artikel/as-cat-2026-candidates-await-results-adamas-university-opens-mba--79424.html"/>
+    <id>https://slametalbarkah.github.io/allnews3/artikel/as-cat-2026-candidates-await-results-adamas-university-opens-mba--79424.html</id>
+    <updated>2027-01-02T13:39:26Z</updated>
+    <summary>Sources indicate that KOLKATA: Adamas University’s School of Business has opened admissions to its two-year MBA programmes for 2027–28, including specialisations in Business Analytics and in Logistics and Supply Chain Management. For graduates comparing the best universities for ...</summary>
+  </entry>
+  <entry>
     <title>Industry News: Watch Tesla FSD v15.2.1 handle LA downpours in nearly zero visibility</title>
     <link href="https://slametalbarkah.github.io/allnews3/artikel/industry-news-watch-tesla-fsd-v1521-handle-la-downpours-in-nearly-75896.html"/>
     <id>https://slametalbarkah.github.io/allnews3/artikel/industry-news-watch-tesla-fsd-v1521-handle-la-downpours-in-nearly-75896.html</id>
@@ -57,25 +120,11 @@
     <summary>The upcoming year is bringing one of the most varied groups of new cars in recent memory, from a family SUV that aims for 42 miles per gallon to a Toyota supercar with a V8 engine. There is also an electric pickup that starts below $30,000, a BMW sedan that can travel up to 468 m...</summary>
   </entry>
   <entry>
-    <title>What is the difference between affiliation and autonomy in higher education institutions?</title>
-    <link href="https://slametalbarkah.github.io/allnews3/artikel/what-is-the-difference-between-affiliation-and-autonomy-in-higher-74350.html"/>
-    <id>https://slametalbarkah.github.io/allnews3/artikel/what-is-the-difference-between-affiliation-and-autonomy-in-higher-74350.html</id>
-    <updated>2027-01-02T07:54:11Z</updated>
-    <summary>Published - January 02, 2027 01:01 pm IST. While autonomy can certainly facilitate better education, the decisive factor is the institution’s academic culture. | Photo Credit: Getty Images/iStockPhoto. It has been revealed that higher education in India has undergone significant ...</summary>
-  </entry>
-  <entry>
     <title>Did OpenAI's AI just settle a 30-year-old bet against Stephen Hawking?</title>
-    <link href="https://slametalbarkah.github.io/allnews3/artikel/did-openais-ai-just-settle-a-30-year-old-bet-against-stephen-hawk-76570.html"/>
-    <id>https://slametalbarkah.github.io/allnews3/artikel/did-openais-ai-just-settle-a-30-year-old-bet-against-stephen-hawk-76570.html</id>
-    <updated>2027-01-02T09:03:10Z</updated>
+    <link href="https://slametalbarkah.github.io/allnews3/artikel/did-openais-ai-just-settle-a-30-year-old-bet-against-stephen-hawk-78864.html"/>
+    <id>https://slametalbarkah.github.io/allnews3/artikel/did-openais-ai-just-settle-a-30-year-old-bet-against-stephen-hawk-78864.html</id>
+    <updated>2027-01-02T13:21:09Z</updated>
     <summary>OpenAI is once again set to shake the foundations of mathematics and Physics. The US tech company released 55 new maths papers on New Year’s Eve all written by its unreleased models. But one paper and discovery could win a 30-year-old bet against Stephen Hawking. And this reporte...</summary>
-  </entry>
-  <entry>
-    <title>Breaking: Broadcom's AI Business Is Growing at a 245% Pace. Is the Stock Still a Buy for 2027?</title>
-    <link href="https://slametalbarkah.github.io/allnews3/artikel/breaking-broadcoms-ai-business-is-growing-at-a-245-pace-is-the-st-73081.html"/>
-    <id>https://slametalbarkah.github.io/allnews3/artikel/breaking-broadcoms-ai-business-is-growing-at-a-245-pace-is-the-st-73081.html</id>
-    <updated>2027-01-02T07:17:43Z</updated>
-    <summary>By Keithen Drury – Jan 2, 2027 at 2:15AM EST. 10 stocks we like better than Broadcom ›. In the AI computing world, many investors are focused on two companies: Nvidia (NVDA -1.33%) and AMD (AMD -1.41%). However, there's a third that investors should be aware of: Broadcom (AVGO -1...</summary>
   </entry>
   <entry>
     <title>Free Google Antigravity App Lets You Run Laptop Tasks from Your Phone</title>
@@ -85,53 +134,11 @@
     <summary>Google introduced Google Antigravity as an agentic software-development platform in 2025, followed by native Android and iOS apps on December 21, 2026. The mobile apps connect to existing Antigravity sessions or start agents in Google-managed cloud environments. To use the mobile...</summary>
   </entry>
   <entry>
-    <title>Cyprus crypto firms face new guidance on employee qualifications</title>
-    <link href="https://slametalbarkah.github.io/allnews3/artikel/cyprus-crypto-firms-face-new-guidance-on-employee-qualifications-73443.html"/>
-    <id>https://slametalbarkah.github.io/allnews3/artikel/cyprus-crypto-firms-face-new-guidance-on-employee-qualifications-73443.html</id>
-    <updated>2027-01-02T07:25:49Z</updated>
-    <summary>The Cyprus Securities and Exchange Commission (CySEC) has adopted new European guidelines requiring greater consistency in how cryptocurrency service providers assess the knowledge and competence of employees who advise customers or provide information about crypto-assets. In a c...</summary>
-  </entry>
-  <entry>
-    <title>US restricts China’s access to AI chips after Nvidia scandal</title>
-    <link href="https://slametalbarkah.github.io/allnews3/artikel/us-restricts-chinas-access-to-ai-chips-after-nvidia-scandal-73193.html"/>
-    <id>https://slametalbarkah.github.io/allnews3/artikel/us-restricts-chinas-access-to-ai-chips-after-nvidia-scandal-73193.html</id>
-    <updated>2027-01-02T07:20:53Z</updated>
-    <summary>US President Donald Trump allowed sweeping legislation tightening curbs on Chinese access to advanced US chip technology to become law on Saturday without his signature, risking renewed trade tensions between the world’s two biggest economies. Trump neither signed nor vetoed the ...</summary>
-  </entry>
-  <entry>
     <title>I’ve seen all 52 Denzel movies, and his Apple crime thriller with Spike Lee is still a must-watch</title>
     <link href="https://slametalbarkah.github.io/allnews3/artikel/ive-seen-all-52-denzel-movies-and-his-apple-crime-thriller-with-s-77058.html"/>
     <id>https://slametalbarkah.github.io/allnews3/artikel/ive-seen-all-52-denzel-movies-and-his-apple-crime-thriller-with-s-77058.html</id>
     <updated>2027-01-02T09:22:41Z</updated>
     <summary>When you buy through links on our articles, Future and its syndication partners may earn a commission. At the beginning of 2026, I set out on a year-long odyssey: to watch all 52 films featuring Denzel Washington. Dubbed the Denzel Watchathon, I started with "Carbon Copy" back on...</summary>
-  </entry>
-  <entry>
-    <title>Industry News: Dan Ives Says Microsoft Is The ‘Most Underrated’ Significant Tech Stock, Sees Shares Soaring Over 53% To $700</title>
-    <link href="https://slametalbarkah.github.io/allnews3/artikel/industry-news-dan-ives-says-microsoft-is-the-most-underrated-sign-73180.html"/>
-    <id>https://slametalbarkah.github.io/allnews3/artikel/industry-news-dan-ives-says-microsoft-is-the-most-underrated-sign-73180.html</id>
-    <updated>2027-01-02T07:19:51Z</updated>
-    <summary>Ives believes investors are overlooking how much room Microsoft has to expand its AI business through existing enterprise customers. He added that the opportunity for Microsoft extends beyond the billions of dollars technology companies are pouring into AI infrastructure. However...</summary>
-  </entry>
-  <entry>
-    <title>Dan Ives Notes Microsoft Is The ‘Most Underrated’ Substantial Tech Stock, Sees Shares Soaring Over 53% To $700</title>
-    <link href="https://slametalbarkah.github.io/allnews3/artikel/dan-ives-notes-microsoft-is-the-most-underrated-substantial-tech--72119.html"/>
-    <id>https://slametalbarkah.github.io/allnews3/artikel/dan-ives-notes-microsoft-is-the-most-underrated-substantial-tech--72119.html</id>
-    <updated>2027-01-02T06:50:52Z</updated>
-    <summary>Microsoft Corp. (MSFT) could be heading into 2027 with a major artificial intelligence opportunity that Wall Street has yet to fully appreciate, according to Yorkville Ives partner Dan Ives, who sees significant upside in the tech giant's shares. During an interview with CNBC, Iv...</summary>
-  </entry>
-  <entry>
-    <title>Breaking: Games layoffs hit 13,924 in 2026 as ASGC tracker forecasts 20,000 for 2027</title>
-    <link href="https://slametalbarkah.github.io/allnews3/artikel/breaking-games-layoffs-hit-13924-in-2026-as-asgc-tracker-forecast-71895.html"/>
-    <id>https://slametalbarkah.github.io/allnews3/artikel/breaking-games-layoffs-hit-13924-in-2026-as-asgc-tracker-forecast-71895.html</id>
-    <updated>2027-01-02T06:45:18Z</updated>
-    <summary>Last Updated On: Jan 2, 2027 7:13 am CET. The games industry lost 13,924 jobs in 2026, according to the final year-end count from Amir Satvat’s ASGC Games Industry Layoffs Tracker. The total came from 232 itemized layoff events. Another 67 games companies closed during the year. ...</summary>
-  </entry>
-  <entry>
-    <title>Industry News: 2027 Nvidia Forecast Hinges on AI Spending and Margin Recovery</title>
-    <link href="https://slametalbarkah.github.io/allnews3/artikel/industry-news-2027-nvidia-forecast-hinges-on-ai-spending-and-marg-72343.html"/>
-    <id>https://slametalbarkah.github.io/allnews3/artikel/industry-news-2027-nvidia-forecast-hinges-on-ai-spending-and-marg-72343.html</id>
-    <updated>2027-01-02T06:57:11Z</updated>
-    <summary>Nvidia enters 2027 with a question for investors: how much are they willing to pay for a company forecasting rapid growth when its stock has already lost more than 40% from its high? In a recent development, the organization is still generating substantial revenue and cash. Manag...</summary>
   </entry>
   <entry>
     <title>Tesla Thailand prices rise up to 940,000 baht as 35% EV tax starts</title>
@@ -141,61 +148,11 @@
     <summary>Tesla has raised its Thailand prices on every model by 520,000 to 940,000 baht, or roughly 45%, after a 35% excise tax on fully imported electric cars took effect yesterday, January 1, while models assembled in Thailand keep their 2% rate. Sources indicate that according to Khaos...</summary>
   </entry>
   <entry>
-    <title>“They can choose to go somewhere else”: Microsoft President on workers who don’t like AI-driven work, weeks before its exit offer for 60,000 staff closed</title>
-    <link href="https://slametalbarkah.github.io/allnews3/artikel/they-can-choose-to-go-somewhere-else-microsoft-president-on-worke-73182.html"/>
-    <id>https://slametalbarkah.github.io/allnews3/artikel/they-can-choose-to-go-somewhere-else-microsoft-president-on-worke-73182.html</id>
-    <updated>2027-01-02T07:19:53Z</updated>
-    <summary>December 31 was the last day at Microsoft for employees who took the infamous Voluntary Exit Offer, which was open to about 60,000 people in four countries. Three weeks earlier, Microsoft President Brad Smith had told shareholders that technology is changing jobs at the manufactu...</summary>
-  </entry>
-  <entry>
-    <title>Weigel: Understanding your health insurance premium</title>
-    <link href="https://slametalbarkah.github.io/allnews3/artikel/weigel-understanding-your-health-insurance-premium-74185.html"/>
-    <id>https://slametalbarkah.github.io/allnews3/artikel/weigel-understanding-your-health-insurance-premium-74185.html</id>
-    <updated>2027-01-02T07:46:46Z</updated>
-    <summary>Open enrollment for health insurance has recently closed for many Vermonters. Whether you’re buying your insurance through Vermont Health Connect, the state’s Affordable Care Act (ACA) marketplace, or enrolling in an employer-sponsored proposal, you’ll likely pay a higher monthly...</summary>
-  </entry>
-  <entry>
-    <title>How our world is changing from climate change</title>
-    <link href="https://slametalbarkah.github.io/allnews3/artikel/how-our-world-is-changing-from-climate-change-70960.html"/>
-    <id>https://slametalbarkah.github.io/allnews3/artikel/how-our-world-is-changing-from-climate-change-70960.html</id>
-    <updated>2027-01-02T06:19:50Z</updated>
-    <summary>Our world is changing at an unprecedented pace due to climate change, and the signs are now impossible to ignore. From record-breaking summer temperatures to increasingly severe weather, the environmental shifts we once spoke of as future threats are happening right now, with rec...</summary>
-  </entry>
-  <entry>
-    <title>Postdoc Portrait: Lauren Ward Studies How Chemical Exposures Affect Health</title>
-    <link href="https://slametalbarkah.github.io/allnews3/artikel/postdoc-portrait-lauren-ward-studies-how-chemical-exposures-affec-69877.html"/>
-    <id>https://slametalbarkah.github.io/allnews3/artikel/postdoc-portrait-lauren-ward-studies-how-chemical-exposures-affec-69877.html</id>
-    <updated>2027-01-02T05:47:48Z</updated>
-    <summary>Lauren Ward is a postdoctoral researcher at the University of Michigan. She investigates how everyday chemical exposures—including per- and polyfluoroalkyl substances (PFAS), metals, and pesticides—intersect with immunity and infectious disease. In this Postdoc Portrait interview...</summary>
-  </entry>
-  <entry>
-    <title>Inside the ScyllaDB breach: a build-monitor zero-day that reached the cloud control plane in 17 hours</title>
-    <link href="https://slametalbarkah.github.io/allnews3/artikel/inside-the-scylladb-breach-a-build-monitor-zero-day-that-reached--69553.html"/>
-    <id>https://slametalbarkah.github.io/allnews3/artikel/inside-the-scylladb-breach-a-build-monitor-zero-day-that-reached--69553.html</id>
-    <updated>2027-01-02T05:39:17Z</updated>
-    <summary>Written by 
-        Krishi Chowdhary. We adhere to a strict editorial policy, ensuring that our content is crafted by an in-house team of experts in technology, hardware, software, and more. With years of experience in tech news and product reviews, we focus on providing reliabl...</summary>
-  </entry>
-  <entry>
-    <title>EV Range Dropping This Winter? Blame The Heater More Than The Battery</title>
-    <link href="https://slametalbarkah.github.io/allnews3/artikel/ev-range-dropping-this-winter-blame-the-heater-more-than-the-batt-70746.html"/>
-    <id>https://slametalbarkah.github.io/allnews3/artikel/ev-range-dropping-this-winter-blame-the-heater-more-than-the-batt-70746.html</id>
-    <updated>2027-01-02T06:14:51Z</updated>
-    <summary>In a recent development, has your EV been showing fewer kilometres on a full charge lately? Do not rush to the service centre just yet. Chances are, your battery is fine. With a cold wave in North India and Delhi’s mornings down to around 5 degrees Celsius, almost every EV will l...</summary>
-  </entry>
-  <entry>
-    <title>Latest Update: Nvidia Is Down 28% for 2026. Here's What History Says About the Year After a Down Year. (Hint: It's a Smart Time to Buy)</title>
-    <link href="https://slametalbarkah.github.io/allnews3/artikel/latest-update-nvidia-is-down-28-for-2026-heres-what-history-says--72332.html"/>
-    <id>https://slametalbarkah.github.io/allnews3/artikel/latest-update-nvidia-is-down-28-for-2026-heres-what-history-says--72332.html</id>
-    <updated>2027-01-02T06:56:46Z</updated>
-    <summary>By Keithen Drury – Jan 1, 2027 at 10:00PM EST. 10 stocks we like better than Nvidia ›. According to recent reports, nvidia (NVDA -1.33%) has had a rough end to 2026. For the first nine months of the year, Nvidia was up about 30%, but after some major concerns came to light, the s...</summary>
-  </entry>
-  <entry>
-    <title>A Small Change to The Way You Walk Could Help Protect Your Knees From Osteoarthritis, Study Finds</title>
-    <link href="https://slametalbarkah.github.io/allnews3/artikel/a-small-change-to-the-way-you-walk-could-help-protect-your-knees--71002.html"/>
-    <id>https://slametalbarkah.github.io/allnews3/artikel/a-small-change-to-the-way-you-walk-could-help-protect-your-knees--71002.html</id>
-    <updated>2027-01-02T06:20:35Z</updated>
-    <summary>The painful and debilitating joint disease osteoarthritis affects more than 1 in 5 people over 40 – but fresh research suggests personalized changes in walking gait could keep the condition at bay in the knee, managing pain and limiting further damage. According to a team from th...</summary>
+    <title>Crypto.com Notes Vendor ScyllaDB Breach May Have Exposed Exchange Transaction Data</title>
+    <link href="https://slametalbarkah.github.io/allnews3/artikel/cryptocom-notes-vendor-scylladb-breach-may-have-exposed-exchange--79196.html"/>
+    <id>https://slametalbarkah.github.io/allnews3/artikel/cryptocom-notes-vendor-scylladb-breach-may-have-exposed-exchange--79196.html</id>
+    <updated>2027-01-02T13:33:11Z</updated>
+    <summary>Crypto.com said on December 31 that a breach at database vendor ScyllaDB may have exposed Exchange customers’ transaction data, and that customer funds were never at risk. In a post on X, the exchange wrote: “ScyllaDB, one of our third-party service providers, notified us of a se...</summary>
   </entry>
   <entry>
     <title>NFL AI Predictions Week 17: ATS Picks &amp; Score Projections for Every Game</title>
@@ -205,17 +162,63 @@
     <summary>Our AI model projects the final score for every game in NFL Week 17, along with ATS best bets, upset picks, and Over/Under plays for every matchup. Sources indicate that following a strong debut week for our rebuilt NFL AI predictions — finishing 13-3 straight up, 8-7-1 against t...</summary>
   </entry>
   <entry>
-    <title>Tesla set to end two-year sales slump as Model Y drives deliveries</title>
-    <link href="https://slametalbarkah.github.io/allnews3/artikel/tesla-set-to-end-two-year-sales-slump-as-model-y-drives-deliverie-72411.html"/>
-    <id>https://slametalbarkah.github.io/allnews3/artikel/tesla-set-to-end-two-year-sales-slump-as-model-y-drives-deliverie-72411.html</id>
-    <updated>2027-01-02T06:58:32Z</updated>
-    <summary>Tesla Inc.’s vehicle sales largely rest on one car: the wildly popular Model Y crossover SUV. Wall Street expects the Austin, Texas-based company to sell 481,925 vehicles globally in the fourth quarter, according to analysts’ estimates compiled by Bloomberg. In a recent developme...</summary>
+    <title>College Football AI Picks &amp; Score Predictions for Every Bowl Game</title>
+    <link href="https://slametalbarkah.github.io/allnews3/artikel/college-football-ai-picks-score-predictions-for-every-bowl-game-75664.html"/>
+    <id>https://slametalbarkah.github.io/allnews3/artikel/college-football-ai-picks-score-predictions-for-every-bowl-game-75664.html</id>
+    <updated>2027-01-02T08:30:06Z</updated>
+    <summary>We trained our custom AI model with 25,000 simulations for every bowl game to deliver ATS picks, score predictions, and our best bets for bowl season based on live odds from BetMGM. After projecting every single game in the regular season, our college football AI predictions have...</summary>
   </entry>
   <entry>
-    <title>Industry News: College Football Playoff: Live updates, schedule, scores for the quarterfinals</title>
-    <link href="https://slametalbarkah.github.io/allnews3/artikel/industry-news-college-football-playoff-live-updates-schedule-scor-70582.html"/>
-    <id>https://slametalbarkah.github.io/allnews3/artikel/industry-news-college-football-playoff-live-updates-schedule-scor-70582.html</id>
-    <updated>2027-01-02T06:08:51Z</updated>
-    <summary>Georgia punched the third ticket to the 2026 College Football Playoff semifinals with a 31-15 win over BYU in the Peach Bowl. The Bulldogs jumped out to a 17-0 lead and held off surges from BYU in the second half to secure the win. According to recent reports, the game started ch...</summary>
+    <title>Three moments that defined the property market in 2026</title>
+    <link href="https://slametalbarkah.github.io/allnews3/artikel/three-moments-that-defined-the-property-market-in-2026-77758.html"/>
+    <id>https://slametalbarkah.github.io/allnews3/artikel/three-moments-that-defined-the-property-market-in-2026-77758.html</id>
+    <updated>2027-01-02T09:48:47Z</updated>
+    <summary>There’s something comforting about the property industry’s annual tradition of predicting the year ahead, given how wrong we can be about the year we’ve just had. According to recent reports, this time last year, we were poised for interest rate cuts and prosperity. Sadly, the wo...</summary>
+  </entry>
+  <entry>
+    <title>3 Indian Bank Stocks With Retail Credit Exposure In A Higher Rate Cycle</title>
+    <link href="https://slametalbarkah.github.io/allnews3/artikel/3-indian-bank-stocks-with-retail-credit-exposure-in-a-higher-rate-79713.html"/>
+    <id>https://slametalbarkah.github.io/allnews3/artikel/3-indian-bank-stocks-with-retail-credit-exposure-in-a-higher-rate-79713.html</id>
+    <updated>2027-01-02T13:48:00Z</updated>
+    <summary>Sources indicate that india's private banks are being tested by rising inflation, RBI rate hikes and a restless rupee, yet credit demand and cleaner balance sheets keep the story alive. That mix creates both room for gains and scope for disappointment, depending on which stocks y...</summary>
+  </entry>
+  <entry>
+    <title>Industry News: Former OpenAI engineer Pham Hy Hieu claims AGI has been achieved, indicates staff now eye ASI</title>
+    <link href="https://slametalbarkah.github.io/allnews3/artikel/industry-news-former-openai-engineer-pham-hy-hieu-claims-agi-has--78866.html"/>
+    <id>https://slametalbarkah.github.io/allnews3/artikel/industry-news-former-openai-engineer-pham-hy-hieu-claims-agi-has--78866.html</id>
+    <updated>2027-01-02T13:21:09Z</updated>
+    <summary>The ex-OpenAI researcher claims many inside the organization consider AGI a reality, though OpenAI has not confirmed the claim. Fri 1 Jan 2027 · 17:23 EST
+·
+                            2 min read. In                                 AI. Sources indicate that former OpenAI engineer...</summary>
+  </entry>
+  <entry>
+    <title>Former OpenAI engineer Pham Hy Hieu claims AGI has been achieved, says staff now eye ASI</title>
+    <link href="https://slametalbarkah.github.io/allnews3/artikel/former-openai-engineer-pham-hy-hieu-claims-agi-has-been-achieved--76573.html"/>
+    <id>https://slametalbarkah.github.io/allnews3/artikel/former-openai-engineer-pham-hy-hieu-claims-agi-has-been-achieved--76573.html</id>
+    <updated>2027-01-02T09:03:11Z</updated>
+    <summary>The ex-OpenAI researcher indicates many inside the company consider AGI a reality, though OpenAI has not confirmed the claim. Fri 1 Jan 2027 · 17:23 EST
+·
+                            2 min read. In                                 AI. Industry observers note that former OpenAI eng...</summary>
+  </entry>
+  <entry>
+    <title>Crypto Market Today, Jan. 1: Bitcoin Starts 2027 in the Red After a Brutal Year. Can Crypto Stage a Comeback?</title>
+    <link href="https://slametalbarkah.github.io/allnews3/artikel/crypto-market-today-jan-1-bitcoin-starts-2027-in-the-red-after-a--79198.html"/>
+    <id>https://slametalbarkah.github.io/allnews3/artikel/crypto-market-today-jan-1-bitcoin-starts-2027-in-the-red-after-a--79198.html</id>
+    <updated>2027-01-02T13:33:12Z</updated>
+    <summary>By RJ Fulton – Jan 1, 2027 at 4:45PM EST. Cryptocurrency markets started 2027 on a weak note Friday as Bitcoin's latest recovery attempt faded amid persistent macroeconomic uncertainty. As of early evening on Jan. 1, Bitcoin (BTC -4.95%) declined 2.04% to $48,316.28, extending it...</summary>
+  </entry>
+  <entry>
+    <title>ChatGPT Desktop sent plaintext Git code to OpenAI even with training and analytics off</title>
+    <link href="https://slametalbarkah.github.io/allnews3/artikel/chatgpt-desktop-sent-plaintext-git-code-to-openai-even-with-train-78934.html"/>
+    <id>https://slametalbarkah.github.io/allnews3/artikel/chatgpt-desktop-sent-plaintext-git-code-to-openai-even-with-train-78934.html</id>
+    <updated>2027-01-02T13:23:38Z</updated>
+    <summary>Security researchers at Mooth have found that ChatGPT Desktop on macOS can still upload local source code even after you turn off both model training and analytics. In tests on build 26.1218.102019, researcher Clark Holton disabled every training toggle in his account settings an...</summary>
+  </entry>
+  <entry>
+    <title>Earl Zimmerman | First Climate and Energy News Roundup of 2027</title>
+    <link href="https://slametalbarkah.github.io/allnews3/artikel/earl-zimmerman-first-climate-and-energy-news-roundup-of-2027-76324.html"/>
+    <id>https://slametalbarkah.github.io/allnews3/artikel/earl-zimmerman-first-climate-and-energy-news-roundup-of-2027-76324.html</id>
+    <updated>2027-01-02T08:56:26Z</updated>
+    <summary>According to recent reports, the Harrisonburg School Board approved intends for solar panels at Rocktown High School, which could meet up to about 94% of the school’s current electricity needs. The recently built school is also heated and cooled with energy efficient geothermal h...</summary>
   </entry>
 </feed>
