@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linux containers guide: An introduction to containers</title>
+    <meta name="description" content="In a recent development, containers are a method of running virtualized applications on your computer, similar to virtual machines, but using a different s">
+    <meta name="keywords" content="linux, containers, guide, introduction">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews3/artikel/linux-containers-guide-an-introduction-to-containers-72561.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Linux containers guide: An introduction to containers">
+    <meta property="og:description" content="In a recent development, containers are a method of running virtualized applications on your computer, similar to virtual machines, but using a different s">
+    <meta property="og:image" content="https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2023/11/docker-linux.jpg?w=1600&h=900&fit=crop">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews3/artikel/linux-containers-guide-an-introduction-to-containers-72561.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2027-01-02T14:01:53+07:00">
+    <meta name="pubdate" content="2023-11-11T17:00:20+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Linux containers guide: An introduction to containers", "image": ["https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2023/11/docker-linux.jpg?w=1600&h=900&fit=crop"], "datePublished": "2023-11-11T17:00:20+07:00", "dateModified": "2027-01-02T14:01:53+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews3/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews3/artikel/linux-containers-guide-an-introduction-to-containers-72561.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews3/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnews3/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Linux containers guide: An introduction to containers", "item": "https://slametalbarkah.github.io/allnews3/artikel/linux-containers-guide-an-introduction-to-containers-72561.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Linux containers guide: An introduction to containers?", "acceptedAnswer": {"@type": "Answer", "text": "In a recent development, containers are a method of running virtualized applications on your computer, similar to virtual machines, but using a different set of underlying technologies. They can be complex to understand, but they're essential for running everything from Minecraft servers to Google. "}}, {"@type": "Question", "name": "What are the key details about Linux containers guide: An introduction to containers?", "acceptedAnswer": {"@type": "Answer", "text": "We'll be using Linux, an operating system built with a focus on portability, modularity, and stability. Linux is in everything from servers to microwaves to video game consoles. Containers aren't limited to running on Linux, but the technologies behind them are best suited to and run best on Linux. "}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2023-11-11T17:00:20+07:00">
+    <meta property="article:modified_time" content="2027-01-02T14:01:53+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Linux containers guide: An introduction to containers">
+    <meta name="twitter:description" content="In a recent development, containers are a method of running virtualized applications on your computer, similar to virtual machines, but using a different s">
+    <meta name="twitter:image" content="https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2023/11/docker-linux.jpg?w=1600&h=900&fit=crop">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Linux containers guide: An introduction to containers</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 <time datetime="2023-11-11T17:00:20+07:00">11 Nov 2023, 17:00 (1148 days ago)</time> &bull; ⏱️ 7 min read (1415 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Linux containers guide: An introduction to containers%20https://slametalbarkah.github.io/allnews3/artikel/linux-containers-guide-an-introduction-to-containers-72561.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Linux containers guide: An introduction to containers&url=https://slametalbarkah.github.io/allnews3/artikel/linux-containers-guide-an-introduction-to-containers-72561.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>In a recent development, containers are a method of running virtualized applications on your computer, similar to virtual machines, but using a different set of underlying technologies.</li><li style='margin-bottom:6px;'>We'll be using Linux, an operating system built with a focus on portability, modularity, and stability.</li><li style='margin-bottom:6px;'>In a recent development, containers can be a complex topic, but it’s best to start with one key point: A container is not a virtual machine.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-72561"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-72561"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-72561"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Linux containers guide: An introduction to containers" loading="lazy" src="https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2023/11/docker-linux.jpg?w=1600&amp;h=900&amp;fit=crop" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-72561">In a recent development, containers are a method of running virtualized applications on your computer, similar to virtual machines, but using a different set of underlying technologies. They can be complex to understand, but they're essential for running everything from Minecraft servers to Google. And we're going to show you how to set them up.</p>
+<p>We'll be using Linux, an operating system built with a focus on portability, modularity, and stability. Linux is in everything from servers to microwaves to video game consoles. Containers aren't limited to running on Linux, but the technologies behind them are best suited to and run best on Linux. If you're newly introduced to Linux, we'd recommend you check out our beginner's guide before diving in.</p>
+<p>In a recent development, containers can be a complex topic, but it’s best to start with one key point: A container is not a virtual machine. A virtual machine is a simulated version of specific hardware and its software that runs in what's known as a hypervisor. If you’ve ever used software like VirtualBox or multipass, then you’ve used a hypervisor.</p>
+<p>The hypervisor usually runs either as its own operating system (known as a type 1 hypervisor) or within the confines of another operating system like Windows or Ubuntu (a type 2 hypervisor). The hypervisor's responsibility is to present the guest operating system with the simulated hardware it requires to run. The full operating system can then run on top. This includes everything from a simulated CPU and RAM to data buses, disk drives, or network adapters. This simulation is computationally expensive, so virtual machines typically have significant overhead.</p>
+<p>A container is similar to a virtual machine in that it contains and runs software in an isolated environment on a host system. However, containers replace traditional hardware virtualization by relying on the host operating system directly. Containers share the libraries and binaries of the host operating system and only have the resources and dependencies needed to run the specific application they contain. This means there's no need for a full operating system per container, as all containers running on a system can share the single host operating system while retaining the segregation you get with virtual machines.</p>
+<p>According to recent reports, containers access the host operating system through a container engine, which manages running containers and controls their access to the underlying operating system. This might include enforcing security between containers and granting or denying access to operating system files or network connections.</p>
+<p>While virtual machines and containers are similar, using containers does have its drawbacks. For one, virtual machines are considered more secure, as the attack surface to "escape" the virtual machine is significantly smaller and harder to penetrate. A container might not be suitable for testing out malware, for example.</p>
+<p>The major benefit of using containers is that they're lightweight, avoiding the need to virtualize an entire operating system means minimal startup times and reduced system overhead. This means that many more containers can run on one host, which wouldn't be possible with virtual machines.</p>
+<p>Sources indicate that because containers don’t require a full operating system, they can easily be packaged into smaller images and distributed. While a full virtual machine image might easily be tens of gigabytes, containers can come in images as small as 15Kb. This makes it extremely easy to distribute and use containers. We’ll demonstrate this by running some simple example containers in Docker.</p>
+<p>That’s a lot of theory, so let’s get practical. To show you how to set up a container, we’ll be installing Docker in Ubuntu 23.10 and using it to run a simple Hello World container. Our steps are tested on a virtual machine, but you could also dual-boot from your Windows PC or use a great laptop for Linux.</p>
+<p>Docker has rapidly become the de-facto containerization tool. While other tools do exist, Docker is widely adopted and is perfect for all but the most demanding applications. There’s documentation on the different ways to install Docker, but we’ll be using the convenience install script. This command will download a script from get.docker.com to your local machine:.</p>
+<p>$ curl -fsSL https://get.docker.com -o get-docker.sh.</p>
+<p>Recent findings suggest that you can then run this script to install Docker. You can verify that Docker is installed correctly by checking the version with:.</p>
+<p>Followed by a version check with:.</p>
+<p>You can also verify that the docker service is running in the background with:.</p>
+<p>It should indicate ‘active (running)’ in green text, as highlighted in the screenshot below. The version of the Docker engine should also be printed without error.</p>
+<p>Sources indicate that now that Docker is installed, you can use it to download a container image. Container images are a lot like ISOs for virtual machines, except they’re usually smaller and easier to build. Download a simple hello-world container image with the following command:.</p>
+<p id="sec-mid-72561">Once that image is downloaded, you can verify by listing the images downloaded on your system using the following:.</p>
+<p>You should now see hello-world downloaded. Note the very small size (13Kb on our test machine), as well as its tag. The tag of an image is effectively its version. By default, Docker will download the latest version of an image. Run a container based on this image using:.</p>
+<p>$ sudo docker run hello-world:latest.</p>
+<p>This will output Dockers' hello-world spiel, which runs from a very small C program (which you can check out on GitHub).</p>
+<p>Industry observers note that congratulations; you’ve run your first container! In this case, the program has outputted its result and finished its execution. The container is now dead and no longer running.</p>
+<p>Having run a basic container, we can now build a more complex example that doesn’t immediately exit once it’s completed a task. Containers are often built around a single process, which may spawn more processes. Once this base process exits, the whole container will exit with it. This might sound like a limitation, but it's actually very similar to how init systems in the full Linux kernel function.</p>
+<p>It has been revealed that to run a persistent example, we can pull an image for Nginx, which is a web server used to host a significant percentage of the world's websites. We’ve chosen Nginx for this example because it’s simple, requires no advanced configuration, and is lightweight. Download the latest Nginx image with the following command:.</p>
+<p>We've added the -p flag here to configure port forwarding from the container to the host operating system. Port 80 is used for unencrypted HTTP (i.e. web) traffic. This will allow you to access the container from your host machine:.</p>
+<p>$ sudo docker run -p 80:80 nginx.</p>
+<p>Recent findings suggest that this command will run in your terminal in attached mode which means the container is literally attached to your terminal, so all logs from the container will be printed there. Once the container has started up, open http://localhost in your web browser. You’ll see a Nginx welcome screen similar to below:.</p>
+<p>The Nginx container is now running inside your container engine. While Nginx runs in attached mode, it’ll only continue running as long as it’s open. You can exit the Nginx container by pressing Ctrl + C in your terminal.</p>
+<p>To run Nginx in the background, we'll add another flag, -d, for detached mode. This will start the container detached from your terminal, meaning that it's in the background. For example:.</p>
+<p>$ sudo docker run -d -p 80:80 nginx.</p>
+<p>You can list running containers on a system. Notice how your Nginx container is now running in the background and has been assigned an ID.</p>
+<p>It has been revealed that A running background container can be killed using its ID. You might also notice that the container has been given a name. When one is not specified, Docker will give each container a random, unique name.</p>
+<p>However, you could test this out with some more interesting images. There are plenty available over at the Docker hub, which functions as a central repository for public container images.</p>
+<p id="sec-end-72561">According to recent reports, this has been a brief introduction to containers. Containers can be limitlessly complex, but they're a foundational building block of the highly distributed systems that run much of our modern internet. That power doesn’t take away from their use on a smaller scale, though. Familiarity with the basics of containers and Docker can be the gateway to running useful local services like a Minecraft server or Plex on an old PC.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="latest-update-an-abridged-guide-to-the-enterprise-linux-landscape-72560.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Latest Update: An Abridged Guide to the Enterprise Linux Landscape</a></li><li><a href="linux-a-getting-started-guide-72559.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Linux: A Getting-Started Guide</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b38a0e0d9c64b9e9823533c37c09f68&amp;url=https%3a%2f%2fwww.xda-developers.com%2flinux-containers-guide%2f&amp;c=7207975412179593330&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="apple-watch-protection-is-insurance-worth-it-69102.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #69102. Apple Watch Protection: Is Insurance Worth It?</a></div>
+        <div><a href="the-marvels-actor-park-seo-joon-movies-tv-indicates-list-itaewon--77053.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #77053. The Marvels Actor Park Seo-Joon Movies &amp; TV Indicates L &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="latest-update-an-abridged-guide-to-the-enterprise-linux-landscape-72560.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #72560. Latest Update: An Abridged Guide to the Enterprise Linux Landscape
+        </a>
+        
+        <a href="linux-a-getting-started-guide-72559.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #72559. Linux: A Getting-Started Guide
+        </a>
+        
+        <a href="a-meta-developers-linux-patch-could-boost-steam-deck-frame-rates--78658.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #78658. A Meta developer's Linux patch could boost Steam Deck frame rates by up to 32%
+        </a>
+        
+        <a href="linux-foundation-and-meta-expand-open-source-connectivity-project-78657.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #78657. Linux Foundation and Meta expand open-source connectivity projects for network service providers
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="nvidia-stock-investors-just-got-great-news-from-wall-street-hint--78671.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #78671. Nvidia Stock Investors Just Got Great News From Wall Street (Hint: Analysts Expect the Stock to Soar)</a></li><li style="margin-bottom:5px;"><a href="gary-black-compares-tesla-bulls-to-titanic-captain-indicates-robo-78739.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #78739. Gary Black Compares Tesla Bulls To Titanic Captain, Indicates Robotaxi Success Isn&#x27;t Enough To Save TSLA Stock — &#x27;Never Saw The Giant Iceberg&#x27;</a></li><li style="margin-bottom:5px;"><a href="latest-update-microsofts-cheap-ai-bug-hunter-trails-gpt-6-cyber-a-78390.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #78390. Latest Update: Microsoft’s cheap AI bug hunter trails GPT-6 Cyber at 11% of the cost</a></li><li style="margin-bottom:5px;"><a href="microsoft-ai-ceo-mustafa-suleyman-says-microsofts-chip-matches-nv-78389.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #78389. Microsoft AI CEO Mustafa Suleyman says Microsoft’s chip matches Nvidia’s GB300 at about 70% of the cost</a></li><li style="margin-bottom:5px;"><a href="breaking-meta-is-pro-distributed-acceleration-jeff-bezos-backs-ma-78567.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #78567. Breaking: &quot;Meta is pro distributed acceleration&quot;: Jeff Bezos backs Mark Zuckerberg&#x27;s take on Superintelligence</a></li><li style="margin-bottom:5px;"><a href="industry-news-watch-tesla-fsd-v1521-handle-la-downpours-in-nearly-75896.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #75896. Industry News: Watch Tesla FSD v15.2.1 handle LA downpours in nearly zero visibility</a></li><li style="margin-bottom:5px;"><a href="5-best-newly-introduced-cars-of-2027-fords-28350-electric-truck-a-75839.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #75839. 5 Best Newly introduced Cars of 2027: Ford&#x27;s $28,350 Electric Truck, a 468-Mile BMW and Toyota&#x27;s Wild V8 Supercar</a></li><li style="margin-bottom:5px;"><a href="what-is-the-difference-between-affiliation-and-autonomy-in-higher-74350.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #74350. What is the difference between affiliation and autonomy in higher education institutions?</a></li><li style="margin-bottom:5px;"><a href="did-openais-ai-just-settle-a-30-year-old-bet-against-stephen-hawk-76570.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #76570. Did OpenAI&#x27;s AI just settle a 30-year-old bet against Stephen Hawking?</a></li><li style="margin-bottom:5px;"><a href="breaking-broadcoms-ai-business-is-growing-at-a-245-pace-is-the-st-73081.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #73081. Breaking: Broadcom&#x27;s AI Business Is Growing at a 245% Pace. Is the Stock Still a Buy for 2027?</a></li><li style="margin-bottom:5px;"><a href="free-google-antigravity-app-lets-you-run-laptop-tasks-from-your-p-75021.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #75021. Free Google Antigravity App Lets You Run Laptop Tasks from Your Phone</a></li><li style="margin-bottom:5px;"><a href="cyprus-crypto-firms-face-new-guidance-on-employee-qualifications-73443.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #73443. Cyprus crypto firms face new guidance on employee qualifications</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

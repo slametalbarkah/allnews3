@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Is it finally time to remove the Python GIL?</title>
+    <meta name="description" content="Powerful, flexible, and programmer-friendly, Python is widely used for everything from web development to machine learning. By the two most-cited measures,">
+    <meta name="keywords" content="finally, time, remove, python">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews3/artikel/is-it-finally-time-to-remove-the-python-gil-72662.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Is it finally time to remove the Python GIL?">
+    <meta property="og:description" content="Powerful, flexible, and programmer-friendly, Python is widely used for everything from web development to machine learning. By the two most-cited measures,">
+    <meta property="og:image" content="https://www.infoworld.com/wp-content/uploads/2024/06/shutterstock_120020251-100937878-orig.jpg?quality=50&strip=all&w=1024">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews3/artikel/is-it-finally-time-to-remove-the-python-gil-72662.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2027-01-02T14:04:34+07:00">
+    <meta name="pubdate" content="2023-02-27T17:00:00+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Is it finally time to remove the Python GIL?", "image": ["https://www.infoworld.com/wp-content/uploads/2024/06/shutterstock_120020251-100937878-orig.jpg?quality=50&strip=all&w=1024"], "datePublished": "2023-02-27T17:00:00+07:00", "dateModified": "2027-01-02T14:04:34+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews3/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews3/artikel/is-it-finally-time-to-remove-the-python-gil-72662.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews3/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://slametalbarkah.github.io/allnews3/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Is it finally time to remove the Python GIL?", "item": "https://slametalbarkah.github.io/allnews3/artikel/is-it-finally-time-to-remove-the-python-gil-72662.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Is it finally time to remove the Python GIL??", "acceptedAnswer": {"@type": "Answer", "text": "Powerful, flexible, and programmer-friendly, Python is widely used for everything from web development to machine learning. By the two most-cited measures, Python has even surpassed the likes of Java and C to become the most popular programming language of all. After years of soaring popularity, Pyt"}}, {"@type": "Question", "name": "What are the key details about Is it finally time to remove the Python GIL??", "acceptedAnswer": {"@type": "Answer", "text": "But Python faces at least one massive obstacle to its future growth as a programming language. It’s called the GIL, the global interpreter lock, and Python developers have been trying to remove it from the default implementation of Python for decades now."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2023-02-27T17:00:00+07:00">
+    <meta property="article:modified_time" content="2027-01-02T14:04:34+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Is it finally time to remove the Python GIL?">
+    <meta name="twitter:description" content="Powerful, flexible, and programmer-friendly, Python is widely used for everything from web development to machine learning. By the two most-cited measures,">
+    <meta name="twitter:image" content="https://www.infoworld.com/wp-content/uploads/2024/06/shutterstock_120020251-100937878-orig.jpg?quality=50&strip=all&w=1024">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Is it finally time to remove the Python GIL?</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 <time datetime="2023-02-27T17:00:00+07:00">27 Feb 2023, 17:00 (1405 days ago)</time> &bull; ⏱️ 9 min read (1883 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Is it finally time to remove the Python GIL?%20https://slametalbarkah.github.io/allnews3/artikel/is-it-finally-time-to-remove-the-python-gil-72662.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Is it finally time to remove the Python GIL?&url=https://slametalbarkah.github.io/allnews3/artikel/is-it-finally-time-to-remove-the-python-gil-72662.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Powerful, flexible, and programmer-friendly, Python is widely used for everything from web development to machine learning.</li><li style='margin-bottom:6px;'>But Python faces at least one massive obstacle to its future growth as a programming language.</li><li style='margin-bottom:6px;'>According to recent reports, although the GIL serves a critical purpose, namely ensuring thread safety, it also creates a serious bottleneck for multithreaded programs.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-72662"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-72662"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-72662"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Is it finally time to remove the Python GIL?" loading="lazy" src="https://www.infoworld.com/wp-content/uploads/2024/06/shutterstock_120020251-100937878-orig.jpg?quality=50&amp;strip=all&amp;w=1024" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-72662">Powerful, flexible, and programmer-friendly, Python is widely used for everything from web development to machine learning. By the two most-cited measures, Python has even surpassed the likes of Java and C to become the most popular programming language of all. After years of soaring popularity, Python might well seem unstoppable.</p>
+<p>But Python faces at least one massive obstacle to its future growth as a programming language. It’s called the GIL, the global interpreter lock, and Python developers have been trying to remove it from the default implementation of Python for decades now.</p>
+<p>According to recent reports, although the GIL serves a critical purpose, namely ensuring thread safety, it also creates a serious bottleneck for multithreaded programs. In short, the GIL prevents Python from taking full advantage of multiprocessor systems. For Python to be a first-class language for concurrent programming, many believe the GIL has to go.</p>
+<p>In a recent development, so far, attempts to remove the GIL have failed. But a new wave of efforts is mounting to make the GIL a thing of the past, and make Python even more fully equipped to meet programming requirements of the future.</p>
+<p>In a recent development, strictly speaking, the global interpreter lock isn’t part of Python in the abstract. It’s a component of the most commonly used Python implementation, CPython, which is maintained by the Python Software Foundation.</p>
+<p>Sources indicate that the GIL ensures thread safety in CPython by allowing only one running thread at a time to execute Python bytecode. CPython’s memory management systems aren’t thread-safe, so the GIL is used to serialize access to objects and memory to prevent race conditions. If CPython didn’t have a GIL, it would have to handle concurrency and race conditions in some other way.</p>
+<p>Sources indicate that what makes the GIL such a problem? For one, it prevents true multithreading in the CPython interpreter. That makes a whole class of code accelerations—optimizations that are readily available in other programming languages—far harder to implement in Python.</p>
+<p>Most developers work around the GIL in one form or another. The multiprocessing module, for instance, makes it possible to run concurrent instances of the Python interpreter (each on its own physical thread) and share work between them. However, because sharing data between Python instances incurs a lot of overhead, multiprocessing only works well for certain classes of problems.</p>
+<p>Industry observers note that another workaround is to use Python extensions, typically written in C. These run outside the Python interpreter, so the processing they perform isn’t beholden to the GIL. The problem is this only holds true as long as the work doesn’t involve Python objects, just C code and C data structures. So, like multiprocessing, C extensions only solve a small class of problems.</p>
+<p>Industry observers note that as Python’s popularity grows, so does the embarrassment over a deficit like the GIL in the language. And so various efforts, past and present, have been launched to do away with the GIL.</p>
+<p>The problem, as you might guess, is that getting rid of the GIL is far easier stated than done. The GIL serves an notable purpose. Its replacement must not only ensure thread safety but fulfill a number of other requirements besides.</p>
+<p>Among the many goals a GIL replacement must meet, these are the most crucial:.</p>
+<p>Industry observers note that enable concurrency. The significant payoff for having a GIL-less Python is true concurrency in the language. Replacing the GIL with another mechanism that doesn’t enable concurrency is not progress.</p>
+<p>Sources indicate that not slow down single-threaded programs. Any GIL replacement that causes single-threaded programs to run slower is a net loss, because the vast majority of Python software is single-threaded.</p>
+<p>Industry observers note that not break backwards compatibility. Existing Python software not only must run as fast as before, but should behave as expected.</p>
+<p>According to recent reports, not incur a major maintenance cost. Python’s development team doesn’t have infinite resources or manpower. A GIL-less Python would need to be at least as easy to maintain as the existing interpreter.</p>
+<p>Given the high bar for a GIL substitute, it’s no wonder all previous attempts to remove the GIL have either stalled or come to naught.</p>
+<p>Pablo Galindo, one of the five members of the Python Steering Council that determines the direction of Python’s development, does believe that removing the GIL is a realistic goal for Python, “but also a very tricky one.”.</p>
+<p>Industry observers note that “The question is not really if it is possible (we know it is certainly possible),” Galindo mentioned in an email interview. “The question is what is the real price? and if we, as a community, want to pay that price. This too is a complicated matter, because the price to pay is also not distributed equally.”.</p>
+<p id="sec-mid-72662">The price of removing the GIL is paid not only by Python’s core developers, but by all of the developers who use Python, and by those who maintain packages for the Python language as well.</p>
+<p>Getting rid of the GIL isn’t a fresh idea. Previous efforts to de-GIL Python offer examples of the difficulties Galindo talks about.</p>
+<p>Sources indicate that the first formal attempts to ditch the GIL date as far back as 1996, when Python was at version 1.4. Greg Stein created a patch to remove the GIL, chiefly as an experiment. It worked, but single-threaded programs took a significant performance hit. Not only was the patch not adopted, but the experience made it clear that removing the GIL was difficult. It would come at a whopping developmental cost.</p>
+<p>Industry observers note that in the last few years, as Python’s popularity soared, more GIL removal projects have come to the fore. One widely discussed effort was Larry Hastings’s Gilectomy project, a fork of Python employing several significant changes to reference counting and other internal mechanisms. The Gilectomy revealed some promise, but broke most of the existing CPython API, and even the most valiant work on Hastings’s part couldn’t make the Gilectomy as performant as CPython.</p>
+<p>Industry observers note that several other projects involved forking Python and rewriting it to better support parallelism. PyParallel, one such project, removed the GIL as a limitation to better parallelism without actually removing the GIL. PyParallel added a latest module, parallel, that allowed objects to communicate with each other via the TCP stack. While PyParallel successfully circumvented the GIL, the approach had limitations. For one, parallel code had to communicate via the TCP stack (slow), instead of by a shared memory mechanism (fast). PyParallel hasn’t been updated since 2016.</p>
+<p>In a recent development, pyPy, the JIT-compiling Python alternative, not only has a GIL of its own, but also a GIL-removal project. The goal of STM (Software Transactional Memory) was to speed up multiple threads in parallel in PyPy, but here too the cost was a significant hit to single-threaded performance, anywhere from 20% to 2x slower. The STM branch of PyPy is no longer under active development either.</p>
+<p>It has been revealed that the bad track record for previous attempts to remove the GIL has spurred some new thinking about the way forward. Maybe the best approach is not to remove the GIL, but—as PyParallel attempted—to make it less of an obstacle to parallelism by sidestepping it, then offer that functionality to the average Python developer.</p>
+<p>In theory, Python modules like multiprocessing and third-party projects like Dask already do this. One spins up multiple, distinct copies of the interpreter, splits a task among them, and serializes object data between them if needed. But multiprocessing comes with a lot of overhead, and third-party projects are just that—third-party offerings, not native components built into Python.</p>
+<p>Recent findings suggest that A few Python proposals are in the works to improve this situation. None of them by themselves constitutes a solution; all are still just proposals. But collectively, they hint at the direction Python is moving in.</p>
+<p>One project, PEP 684, is the “per-interpreter GIL” project. The idea is to have multiple Python interpreters, each with its own GIL, running in a single process. In fact Python has supported doing this since version 1.5, but interpreters in the same process have always shared too much global state to achieve true parallelism. PEP 684 moves as much of the shared state as possible into each interpreter, so they can run side by side with minimal interdependency.</p>
+<p>But one substantial problem with this approach is how to share Python objects between interpreters. Sharing raw data, like streams of bytes, isn’t difficult, but it’s also not very useful. Sharing rich Python objects is far more useful, but also far more difficult. Nevertheless, any plan to allow true concurrency must include a way to share Python objects.</p>
+<p>Galindo indicates the subinterpreter approach (as it’s also called) is a prime candidate for working around the GIL, and for providing a strategy for handling Python objects across interpreters. As Galindo put it in an email to me:.</p>
+<p>Industry observers note that one of the attractive prospects of multiple interpreters is that it may be possible to channel objects between these interpreters in the same memory space, without the need to marshal them across processes. This may also help with some aspects of the copy-on-write problem that CPython has with multiple interpreters, but this is still to be seen, as we are lacking a complete implementation with a fully-defined surface API.</p>
+<p>In other words, there’s a lot more work to be done on CPython’s internals before a per-interpreter GIL can happen.</p>
+<p>According to recent reports, another proposal, originally raised in 2017, goes hand in hand with PEP 684. PEP 554 exposes multiple-interpreter functionality for the average Python user as part of the standard library, instead of requiring them to write a C extension. This way, as multiple interpreters become more genuinely useful, Python developers will have a standard way to work with them.</p>
+<p>Yet another proposal, raised in January 2023 and at the moment under active debate, provides a way for developers to work on a GIL-less Python side by side with existing Python.</p>
+<p>PEP 703 adds a build option to CPython to allow compiling the interpreter without a GIL. The default would still be to include the GIL, but Python developers could work on removing the GIL as part of CPython development directly, instead of in a separate project. In time, and with enough work, the GIL-less version of Python could become the default build mode.</p>
+<p>But this approach comes with multiple downsides. A major one is a larger maintenance cost, not only for CPython but also for extensions that might break because of assumptions about CPython’s internals. Further, as with all previous attempts to remove the GIL, the PEP 703 changes would result in a performance hit for single-threaded programs.</p>
+<p id="sec-end-72662">It has been revealed that whether Python makes the GIL optional, adopts subinterpreters, or takes another approach, the long history of efforts and experimentation shows there is no easy way to remove the GIL—not without huge development costs or setting Python back in other ways. But as data sets grow ever larger, and AI, machine learning, and other data processing workloads demand greater parallelism, finding an answer to the GIL will be a key element to making Python a language for the future and not just the present.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="latest-update-python-moves-to-remove-the-gil-and-boost-concurrenc-72661.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Latest Update: Python moves to remove the GIL and boost concurrency</a></li><li><a href="we-finally-know-how-ancient-roman-concrete-stood-the-test-of-time-71004.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">We Finally Know How Ancient Roman Concrete Stood The Test of Time</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b38a1815c764a18bbb163ae4857e977&amp;url=https%3a%2f%2fwww.infoworld.com%2farticle%2f2337804%2fis-it-finally-time-to-remove-the-python-gil.html&amp;c=6776923655809307404&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="how-to-prepare-your-business-for-the-cloud-6-factors-to-consider-70249.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #70249. How To Prepare Your Business for the Cloud: 6 Factors T</a></div>
+        <div><a href="breaking-learn-how-to-code-with-the-best-python-courses-for-2023-73419.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #73419. Breaking: Learn How to Code With the Best Python Course &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="latest-update-python-moves-to-remove-the-gil-and-boost-concurrenc-72661.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #72661. Latest Update: Python moves to remove the GIL and boost concurrency
+        </a>
+        
+        <a href="microsofts-python-environment-tool-finally-tackles-developers-big-78479.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #78479. Microsoft's Python Environment Tool Finally Tackles Developers' Biggest Headache
+        </a>
+        
+        <a href="congratulations-to-monty-python-fans-there-is-finally-an-rpg-for--75534.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #75534. Congratulations to Monty Python fans, there is finally an RPG for you
+        </a>
+        
+        <a href="tech-report-reducing-pythons-startup-time-74843.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #74843. Tech Report: Reducing Python's startup time
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="nvidia-stock-investors-just-got-great-news-from-wall-street-hint--78671.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #78671. Nvidia Stock Investors Just Got Great News From Wall Street (Hint: Analysts Expect the Stock to Soar)</a></li><li style="margin-bottom:5px;"><a href="gary-black-compares-tesla-bulls-to-titanic-captain-indicates-robo-78739.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #78739. Gary Black Compares Tesla Bulls To Titanic Captain, Indicates Robotaxi Success Isn&#x27;t Enough To Save TSLA Stock — &#x27;Never Saw The Giant Iceberg&#x27;</a></li><li style="margin-bottom:5px;"><a href="latest-update-microsofts-cheap-ai-bug-hunter-trails-gpt-6-cyber-a-78390.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #78390. Latest Update: Microsoft’s cheap AI bug hunter trails GPT-6 Cyber at 11% of the cost</a></li><li style="margin-bottom:5px;"><a href="microsoft-ai-ceo-mustafa-suleyman-says-microsofts-chip-matches-nv-78389.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #78389. Microsoft AI CEO Mustafa Suleyman says Microsoft’s chip matches Nvidia’s GB300 at about 70% of the cost</a></li><li style="margin-bottom:5px;"><a href="breaking-meta-is-pro-distributed-acceleration-jeff-bezos-backs-ma-78567.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #78567. Breaking: &quot;Meta is pro distributed acceleration&quot;: Jeff Bezos backs Mark Zuckerberg&#x27;s take on Superintelligence</a></li><li style="margin-bottom:5px;"><a href="industry-news-watch-tesla-fsd-v1521-handle-la-downpours-in-nearly-75896.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #75896. Industry News: Watch Tesla FSD v15.2.1 handle LA downpours in nearly zero visibility</a></li><li style="margin-bottom:5px;"><a href="5-best-newly-introduced-cars-of-2027-fords-28350-electric-truck-a-75839.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #75839. 5 Best Newly introduced Cars of 2027: Ford&#x27;s $28,350 Electric Truck, a 468-Mile BMW and Toyota&#x27;s Wild V8 Supercar</a></li><li style="margin-bottom:5px;"><a href="what-is-the-difference-between-affiliation-and-autonomy-in-higher-74350.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #74350. What is the difference between affiliation and autonomy in higher education institutions?</a></li><li style="margin-bottom:5px;"><a href="did-openais-ai-just-settle-a-30-year-old-bet-against-stephen-hawk-76570.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #76570. Did OpenAI&#x27;s AI just settle a 30-year-old bet against Stephen Hawking?</a></li><li style="margin-bottom:5px;"><a href="breaking-broadcoms-ai-business-is-growing-at-a-245-pace-is-the-st-73081.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #73081. Breaking: Broadcom&#x27;s AI Business Is Growing at a 245% Pace. Is the Stock Still a Buy for 2027?</a></li><li style="margin-bottom:5px;"><a href="free-google-antigravity-app-lets-you-run-laptop-tasks-from-your-p-75021.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #75021. Free Google Antigravity App Lets You Run Laptop Tasks from Your Phone</a></li><li style="margin-bottom:5px;"><a href="cyprus-crypto-firms-face-new-guidance-on-employee-qualifications-73443.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #73443. Cyprus crypto firms face new guidance on employee qualifications</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

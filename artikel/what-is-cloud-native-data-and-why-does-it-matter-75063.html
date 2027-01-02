@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What Is &quot;Cloud-Native&quot; Data and Why Does It Matter?</title>
+    <meta name="description" content="InfoQ Homepage Articles What Is &quot;Cloud-Native&quot; Data and Why Does It Matter? Leia em PortuguÃªs. Nov 02, 2017 11 min read. You've likely heard about &quot;cloud-">
+    <meta name="keywords" content="cloud, native, data, does, matter">
+    <link rel="canonical" href="https://slametalbarkah.github.io/allnews3/artikel/what-is-cloud-native-data-and-why-does-it-matter-75063.html">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="What Is &quot;Cloud-Native&quot; Data and Why Does It Matter?">
+    <meta property="og:description" content="InfoQ Homepage Articles What Is &quot;Cloud-Native&quot; Data and Why Does It Matter? Leia em PortuguÃªs. Nov 02, 2017 11 min read. You've likely heard about &quot;cloud-">
+    <meta property="og:image" content="https://res.infoq.com/articles/cloud-native-data/en/headerimage/cloud-header-1509665408632.jpg">
+    <meta property="og:url" content="https://slametalbarkah.github.io/allnews3/artikel/what-is-cloud-native-data-and-why-does-it-matter-75063.html">
+    <meta property="og:type" content="article">
+    <meta property="og:updated_time" content="2027-01-02T15:12:25+07:00">
+    <meta name="pubdate" content="2017-11-03T00:15:00+07:00">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "What Is \"Cloud-Native\" Data and Why Does It Matter?", "image": ["https://res.infoq.com/articles/cloud-native-data/en/headerimage/cloud-header-1509665408632.jpg"], "datePublished": "2017-11-03T00:15:00+07:00", "dateModified": "2027-01-02T15:12:25+07:00", "inLanguage": "en", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://slametalbarkah.github.io/allnews3/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://slametalbarkah.github.io/allnews3/artikel/what-is-cloud-native-data-and-why-does-it-matter-75063.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://slametalbarkah.github.io/allnews3/"}, {"@type": "ListItem", "position": 2, "name": "AI & Tech", "item": "https://slametalbarkah.github.io/allnews3/category-ai-tech.html"}, {"@type": "ListItem", "position": 3, "name": "What Is \"Cloud-Native\" Data and Why Does It Matter?", "item": "https://slametalbarkah.github.io/allnews3/artikel/what-is-cloud-native-data-and-why-does-it-matter-75063.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding What Is \"Cloud-Native\" Data and Why Does It Matter??", "acceptedAnswer": {"@type": "Answer", "text": "InfoQ Homepage\nArticles\nWhat Is \"Cloud-Native\" Data and Why Does It Matter?"}}, {"@type": "Question", "name": "What are the key details about What Is \"Cloud-Native\" Data and Why Does It Matter??", "acceptedAnswer": {"@type": "Answer", "text": "Nov 02, 2017\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t11\n\t\t\t\t\t\t\t\t\tmin read."}}]}</script>
+    <meta property="article:section" content="AI &amp; Tech">
+    <meta property="article:published_time" content="2017-11-03T00:15:00+07:00">
+    <meta property="article:modified_time" content="2027-01-02T15:12:25+07:00">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="What Is &quot;Cloud-Native&quot; Data and Why Does It Matter?">
+    <meta name="twitter:description" content="InfoQ Homepage Articles What Is &quot;Cloud-Native&quot; Data and Why Does It Matter? Leia em PortuguÃªs. Nov 02, 2017 11 min read. You've likely heard about &quot;cloud-">
+    <meta name="twitter:image" content="https://res.infoq.com/articles/cloud-native-data/en/headerimage/cloud-header-1509665408632.jpg">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-ai-tech.html" class="cat-badge">AI & Tech</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>What Is "Cloud-Native" Data and Why Does It Matter?</h1>
+        <div class="meta-line">🌐 Source: <strong>Bing</strong> &bull; 📅 <time datetime="2017-11-03T00:15:00+07:00">03 Nov 2017, 00:15 (3347 days ago)</time> &bull; ⏱️ 11 min read (2279 words, 📚 Deep Dive, 🟡 Moderate)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=What Is &quot;Cloud-Native&quot; Data and Why Does It Matter?%20https://slametalbarkah.github.io/allnews3/artikel/what-is-cloud-native-data-and-why-does-it-matter-75063.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=What Is &quot;Cloud-Native&quot; Data and Why Does It Matter?&url=https://slametalbarkah.github.io/allnews3/artikel/what-is-cloud-native-data-and-why-does-it-matter-75063.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>InfoQ Homepage
+Articles
+What Is "Cloud-Native" Data and Why Does It Matter?</li><li style='margin-bottom:6px;'>Nov 02, 2017
+								
+								
+								
+									
+									11
+									min read.</li><li style='margin-bottom:6px;'>You've likely heard about "cloud-native apps." That term refers to software built for change, scale, resilience, and manageability.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-75063"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-75063"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-75063"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt='What Is "Cloud-Native" Data and Why Does It Matter?' loading="lazy" src="https://res.infoq.com/articles/cloud-native-data/en/headerimage/cloud-header-1509665408632.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-75063">InfoQ Homepage
+Articles
+What Is "Cloud-Native" Data and Why Does It Matter?</p>
+<p>Leia em
+					
+
+						PortuguÃªs.</p>
+<p>Nov 02, 2017
+								
+								
+								
+									
+									11
+									min read.</p>
+<p>You've likely heard about "cloud-native apps." That term refers to software built for change, scale, resilience, and manageability. Oftentimes it's equated with microservices and containers, but those aren't required. Whether running in public or private clouds, a cloud-native app takes advantage of the elasticity and automation offered by the host platform.</p>
+<p>But what are the implications for the data capabilities those apps depend on? While cloud-native apps have blueprints like the twelve factor criteria to steer design, your data services don't.</p>
+<p>Below, we look at ten characteristics of cloud-native data and why each one helps you deliver better software. To be sure, you may neither want, nor need, to follow each guidepost. That's fine. But these should give you a sense of what matters most when collecting, storing, and retrieving data in modern systems.</p>
+<p>Run container-based applications with lower TCO, stronger security, and assured SLAs using VMware Cloud Foundation.</p>
+<p>Sources indicate that fifteen years ago, where did you store your data? In all likelihood, you had a local or network attached file system, and a relational database to work with. You put binary content on file storage, and transactional data in a normalized database. That was it. Today, your cloud-native data is shaped in all different ways and resides in a number of places.</p>
+<p>Be aware that in cloud-native systems, the unified log often becomes the system of record. Materialized views show you a representation of that data for a given purpose. This is different way of thinking of data storage, and for many, turns the idea of a database inside out! The unified log holds individual transactions from your various inputs. Those items may inflate into objects or records in your applications or cache. This may be a newly introduced way for you to store data, but it’s proven to be an excellent solution at scale.</p>
+<p>Recent findings suggest that that noted, you don't have to throw out your trusty relational database. Instead, reassess how you use it. For example, if you've been using your relational database for application session state, consider introducing something like Redis and get familiar with key-value stores.</p>
+<p>It has been revealed that at the same time, introduce modern relational databases like Google Cloud Spanner that are designed for geographic resilience and cloud-scale performance on demand. Or welcome in NoSQL databases optimized for fast lookups and high availability. Object storage is an easy service to get started with. Get away from (local) file system dependencies where possible and refactor applications to use externalized storage instead.</p>
+<p>Overwhelming, you see cloud-native apps and services work with data in a JSON format. That remarked, you may also use protocol buffers, or classic XML to structure your data. Regardless, cloud-native apps prioritize adaptability. That means making it easy to accommodate change. That's hard to do if you have to constantly alter the table structure or regenerate typed classes when the shape of your data changes.</p>
+<p>To the point above, don't be afraid to diversify your storage options. If you require all data to conform to a fixed schema and slot neatly into SQL Server columns, you're unnecessarily constraining yourself. Consider reducing heavy use of ORMs and typed classes that make changes difficult.</p>
+<p>Sources indicate that if you like using structured data schemas, consider using a well-designed service facade in front of the database. To add new features or handle data changes, you can version the API.</p>
+<p>Industry observers note that what's one thing we're taught when learning software engineering? Don't repeat yourself. It's valuable guidance, but when looking at the data in your cloud-native apps, it may not rest in one place.</p>
+<p>It has been revealed that you'll find some excellent resilience in public cloud databases. Services like Amazon RDS make it easy to create asynchronously updated read-replicas. Microsoft Azure SQL Database supports geo-distribution. The data is mastered in one place, but duplicated elsewhere. When working with NoSQL-style databases, there's no "master" server that stores everything; data is replicated across a ring of machines. This provides resilience, but often sacrifices consistency to make it happen.</p>
+<p>As you introduce more vigorous caching, you'll find yourself doing both reads and writes into the cache. You may write-behind to the system of record, but again, the same data is spread around. Caching itself is a form of data duplication and this copy gives you better application performance and resilience.</p>
+<p>Data often flows from the edge to internal systems. That data may move untouched from devices, through cloud gateways, to apps, and to data stores. Or, that data may get saved, filtered or aggregated as it gets processed. That data may not disappear from those intermediate stages. It may be used later for comparison or calculation.</p>
+<p>While "system of record" is very notable, your cloud-native data might be duplicated many times over for processing, caching and multi-cloud storage purposes.</p>
+<p>In a recent development, take a look at the documentation for cloud-first databases like Google Cloud Spanner or Amazon DynamoDB. Notice something? The APIs are web service (REST) based. No drivers, no fixed IP addresses. To be fair, those same cloud providers offer traditional relational databases (e.g. Google Cloud SQL, Amazon RDS) that use standard client applications, drivers, and host names to interrogate the database. But you see a trend towards accessing cloud data through service APIs, not low level access to known servers and raw schemas. When you extract data from Salesforce.com, you have no option to hit the underlying Oracle database. Rather, you go through a carefully designed service API that governs usage and shapes data.</p>
+<p>Industry observers note that there's a whole fresh crop of integration platforms that cater to cloud endpoints. Microsoft offers Logic Apps, Dell delivers Dell Boomi, and there are even more consumer friendly tools like IFTTT. What all of these have in common is that they connect to a host of different cloud systems and integrate them via service interfaces. As you design your cloud-native data strategy, think about how to reveal data endpoints on your applications.</p>
+<p id="sec-mid-75063">One could argue that the primary reason cloud computing took off a dozen years ago is because of self-service. Enterprise developers were no longer held hostage by arcane corporate rules for acquiring hardware. And startups didn't have to make massive capital investments to experiment with business ideas.</p>
+<p>Industry observers note that A cloud-native data platform supports on-demand provisioning, and self-service configuration. That's non-negotiable. What's the point in having cloud-native apps that get continuously deployed and scales on a moments notice, if your corresponding data store can't keep up? No, cloud-native data is stored in databases, caches, and file stores that can be provisioned with ease and scaled automatically or with simple API calls. Loading or extracting data is done via known APIs. We can't ignore the need for shared identity, access, and storage policies, but these should be part of automated provisioning or capable of being audited after the fact.</p>
+<p>While the public cloud has set the bar for cloud-native data storage, it's not impossible to get these capabilities on site as well. If we assume that operating "cloud native" means software-run-by-software, then any on-premises data product must function as a platform.</p>
+<p>For performance, agility, and security reasons, cloud-native data isn't stashed in a single shared instance.</p>
+<p>Recent findings suggest that we're all used to building massive database instances designed to store all the things. But shared capacity--regardless of how much--is dangerous. Noisy neighbors have a cascading effect on everyone else. All tenants are stuck with the same software upgrade window and disaster-recovery strategy. From a security perspective, it's straightforward to add people with permissions on specific database objects. But as the number of tenants grow, you end up with a web of access control rules that may lead to elevated permissions for those who don't need it.</p>
+<p>In a recent development, cloud-native data supports per-tenant database instances. Whether on a shared cloud platform or on-premises environment, these databases are allocated to services and applications, not entire enterprises. This means that teams have control over when and how their upgrades happen, the capacity vectors to scale, and who exactly has access. These micro-databases offer greater agility as each team can pick the database engine and deployment model that makes the most sense for their application or service.</p>
+<p>Cloud-native: it’s software run by software. Platforms are the critical piece, especially for databases. It's the only way to effectively manage a growing set of database instances.</p>
+<p>Sources indicate that what does a managed database platform offer you? First, it's about installation and configuration. No longer are you lovingly installing Microsoft SQL Server by hand on a carefully constructed cluster. That's error prone and time consuming. Developers and app teams need to click a button or make an API call to get a properly configured database instance anywhere they want.</p>
+<p>Sources indicate that the second thing a managed platform offers you is "day 2" management. This means built-in monitoring, infrastructure scaling, patching, version upgrades, and failover recovery. Need a read-replica? It takes a few moments using Amazon RDS. Need high availability? Microsoft Azure Cosmos DB handles node (or region) failure without requiring changes to code. These aren't nice-to-have features. They represent the way that leading companies store and access cloud-native data.</p>
+<p>Industry observers note that besides thinking "flexibility" when you hear the word "cloud", you also probably think of the word "scale." The Internet is littered with stories of web companies and startups processing billions and trillions of data points. While you may not face that level of scale today, you should be planning for it. And just like cloud-native apps, your data capabilities should focus on scaling out, not up.</p>
+<p>Industry observers note that devices throw off unprecedented amounts of data. The hardware and software in your data centers emit diagnostic information. Services in the cloud now eagerly discharge events when things happen. Business apps generate and consume all sorts of data. As you embrace a cloud-native data approach, you learn to expect increasing volumes of data.</p>
+<p>Industry observers note that you're faced with more data, coming in more swiftly. Cloud-native data flies through real-time messaging or event-stream systems and gets stored by the petabyte. To make this a reality, you need to ensure that your messaging middleware is designed for bursts and always-on availability. Traditionally, this meant provisioning giant clusters up front. In a cloud-native world, your underlying platform should scale the messaging tier out as demand dictates.</p>
+<p>It has been revealed that your databases (and data microservices) must be capable of absorbing constant updates of small and large batches. This may impact the way you design a RDBMS schema, or your choice of a schema-less option for intensive workloads. Instead of using a massive, single database instance, you’ll want to consider databases that also scale out to more instances. Scaling out your databases may come with transactional tradeoffs, but in exchange, you get better agility. That means smaller initial footprints, and readiness for inevitable instance (and site!) failures.</p>
+<p>Purging data can be a mental hurdle to get over. We like storing data "just in case." But while cloud-native data is friendly to scale (see above), it's also about temporary usage.</p>
+<p>To be sure, plenty of your cloud-native data is persisted indefinitely. However, you'll notice that an increasing amount of data is processed (somewhere) and dropped. Maybe it's aggregated at the edge and a summary event is passed on to an on-premises system. Or it's used in a time-sensitive window to look for server performance anomalies and deleted afterwards. And it could be on-the-fly shopping recommendations generated by a machine-learning model and removed when the shopper leaves the site.</p>
+<p>In a recent development, don't feel the need to store everything. Recognize that you're now dealing with more transient data than ever, and figure out the necessary lifespan before planning it's storage medium.</p>
+<p>Sources indicate that streaming data is all the rage, but research firm Gartner indicates that 85% of enterprises still favor batch-oriented techniques. That number will decrease over time, but cloud-native data needs both real-time and batch processing cycles.</p>
+<p>Cloud-based streaming engines like AWS Kinesis or Azure Event Hubs make it simple to process an unbounded set of events. Customers uses these engines to detect fraud, revision pricing, or reveal performance problems for customers. But these engines also pump data into data warehouses where more sophisticated analytics occur in batch. There's a place for both spot analysis and more thoughtful analysis with the same data.</p>
+<p>It's early days for figuring out what cloud-native data looks like. How do we bring legacy data stores into cloud-native apps? What's the right approach for dealing with multi-cloud data needs? Where does lock-in and portability come in? There aren't answers to all these questions yet, but this article took a first look at how cloud-native concepts apply to the data world. In the months and years ahead, I suspect that we'll spend significantly more time exploring this area of focus.</p>
+<p>In a recent development, richard Seroter is a Senior Director of Product at Pivotal, with a master's degree in Engineering from the University of Colorado. He's also a 10-time Microsoft MVP, trainer for developer-centric training manufacturer Pluralsight, speaker, the lead InfoQ editor for cloud computing, and author of multiple books on application integration strategies. Richard maintains a regularly updated blog on topics of architecture and solution design and can be found on Twitter as @rseroter.</p>
+<p id="sec-end-75063">A round-up of last week’s content on InfoQ sent out every Tuesday. Join a community of over 250,000 senior developers. View an example.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="hyperscale-datas-alliance-cloud-installs-nvidia-b300-servers-at-m-75044.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Hyperscale Data’s Alliance Cloud installs Nvidia B300 servers at Michigan campus</a></li><li><a href="citrix-indicates-attacker-stole-customer-data-from-endpoint-manag-75060.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Citrix indicates attacker stole customer data from Endpoint Management cloud service</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="http://www.bing.com/news/apiclick.aspx?aid=&amp;tid=6b38b165c95a4c1bbbb64669ddc2d4b3&amp;url=https%3a%2f%2fwww.infoq.com%2farticles%2fcloud-native-data%2f&amp;c=745188805994049879&amp;mkt=en-us" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="christmas-music-could-affect-your-shopping-routine-more-than-you--69240.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #69240. Christmas Music Could Affect Your Shopping Routine More</a></div>
+        <div><a href="waypoint-ceo-wants-to-help-others-avoid-the-pain-of-data-collecti-77818.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #77818. Waypoint CEO Wants To Help Others Avoid The Pain Of Dat &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="suse-introduces-latest-cloud-native-features-compatible-with-amaz-78576.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #78576. SUSE Introduces Latest Cloud Native Features Compatible with Amazon Linux
+        </a>
+        
+        <a href="sisense-and-microsoft-bring-massive-data-analytics-to-the-windows-78494.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #78494. SiSense and Microsoft bring massive-data analytics to the Windows Azure cloud
+        </a>
+        
+        <a href="higher-education-data-centers-move-to-a-cloud-operating-model-77868.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #77868. Higher Education Data Centers Move to a Cloud Operating Model
+        </a>
+        
+        <a href="what-does-climate-change-sound-like-uconn-researcher-turns-sea-le-77159.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #77159. What does climate change sound like? UConn researcher turns sea level data into music
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="nvidia-stock-investors-just-got-great-news-from-wall-street-hint--78671.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #78671. Nvidia Stock Investors Just Got Great News From Wall Street (Hint: Analysts Expect the Stock to Soar)</a></li><li style="margin-bottom:5px;"><a href="gary-black-compares-tesla-bulls-to-titanic-captain-indicates-robo-78739.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #78739. Gary Black Compares Tesla Bulls To Titanic Captain, Indicates Robotaxi Success Isn&#x27;t Enough To Save TSLA Stock — &#x27;Never Saw The Giant Iceberg&#x27;</a></li><li style="margin-bottom:5px;"><a href="latest-update-microsofts-cheap-ai-bug-hunter-trails-gpt-6-cyber-a-78390.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #78390. Latest Update: Microsoft’s cheap AI bug hunter trails GPT-6 Cyber at 11% of the cost</a></li><li style="margin-bottom:5px;"><a href="microsoft-ai-ceo-mustafa-suleyman-says-microsofts-chip-matches-nv-78389.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #78389. Microsoft AI CEO Mustafa Suleyman says Microsoft’s chip matches Nvidia’s GB300 at about 70% of the cost</a></li><li style="margin-bottom:5px;"><a href="breaking-meta-is-pro-distributed-acceleration-jeff-bezos-backs-ma-78567.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #78567. Breaking: &quot;Meta is pro distributed acceleration&quot;: Jeff Bezos backs Mark Zuckerberg&#x27;s take on Superintelligence</a></li><li style="margin-bottom:5px;"><a href="industry-news-watch-tesla-fsd-v1521-handle-la-downpours-in-nearly-75896.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #75896. Industry News: Watch Tesla FSD v15.2.1 handle LA downpours in nearly zero visibility</a></li><li style="margin-bottom:5px;"><a href="5-best-newly-introduced-cars-of-2027-fords-28350-electric-truck-a-75839.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #75839. 5 Best Newly introduced Cars of 2027: Ford&#x27;s $28,350 Electric Truck, a 468-Mile BMW and Toyota&#x27;s Wild V8 Supercar</a></li><li style="margin-bottom:5px;"><a href="what-is-the-difference-between-affiliation-and-autonomy-in-higher-74350.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #74350. What is the difference between affiliation and autonomy in higher education institutions?</a></li><li style="margin-bottom:5px;"><a href="did-openais-ai-just-settle-a-30-year-old-bet-against-stephen-hawk-76570.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #76570. Did OpenAI&#x27;s AI just settle a 30-year-old bet against Stephen Hawking?</a></li><li style="margin-bottom:5px;"><a href="breaking-broadcoms-ai-business-is-growing-at-a-245-pace-is-the-st-73081.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #73081. Breaking: Broadcom&#x27;s AI Business Is Growing at a 245% Pace. Is the Stock Still a Buy for 2027?</a></li><li style="margin-bottom:5px;"><a href="free-google-antigravity-app-lets-you-run-laptop-tasks-from-your-p-75021.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #75021. Free Google Antigravity App Lets You Run Laptop Tasks from Your Phone</a></li><li style="margin-bottom:5px;"><a href="cyprus-crypto-firms-face-new-guidance-on-employee-qualifications-73443.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #73443. Cyprus crypto firms face new guidance on employee qualifications</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>

@@ -5,363 +5,363 @@
   "feed_url": "https://slametalbarkah.github.io/allnews3/feed.json",
   "items": [
     {
-      "id": "67965",
-      "url": "https://slametalbarkah.github.io/allnews3/artikel/tesla-reveals-off-optimus-gen-3-robots-playing-soccer-lifting-a-s-67965.html",
-      "title": "Tesla reveals off Optimus Gen 3 robots playing soccer, lifting a sofa, and climbing slopes",
-      "content_text": "Tesla unveiled Optimus Gen 3 on December 31, 2026, releasing videos that show two humanoid robots playing one-on-one soccer autonomously at Tesla’s engineering headquarters in Palo Alto, California, alongside object-handling and mobility tests. Tesla stated that the demonstrated clips ran using onboard cameras and onboard AI computing without remote teleoperation, though independent third-party verification and raw telemetry/success rates were not released. In a recent development, footage demon",
-      "image": "https://www.thenews.com.pk/assets/uploads/2027-01-01/1429923_123226_updates.jpg",
-      "date_published": "2027-01-02T02:32:00+07:00",
-      "language": "en",
-      "tags": [
-        "EV & Auto"
-      ]
-    },
-    {
-      "id": "67570",
-      "url": "https://slametalbarkah.github.io/allnews3/artikel/amazon-canada-customer-pays-72-higher-premium-for-an-rtx-5070-ord-67570.html",
-      "title": "Amazon Canada Customer Pays 72% Higher Premium For An RTX 5070 Order, Receives A Dummy GPU With An RTX 5090 Label In Its Place",
-      "content_text": "The DRAM shortage and the very nature of the graphics card business mean that buyers will likely never be able to purchase their GPU of choice at the firm’s MSRP, but that didn’t stop one customer from forking over $1,369.99 CAD (around $948.10) for an RTX 5070, with the order placed on Amazon Canada. Unfortunately, despite being shipped a proper GPU retail box from the online retailer, with no third-party marketplace seller involved, the customer still found a dummy graphics card labeled “GeFor",
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2027/01/RTX-5070-order-delivers-a-dummy-RTX-5090-6.jpeg",
-      "date_published": "2027-01-02T02:14:25+07:00",
+      "id": "78671",
+      "url": "https://slametalbarkah.github.io/allnews3/artikel/nvidia-stock-investors-just-got-great-news-from-wall-street-hint--78671.html",
+      "title": "Nvidia Stock Investors Just Got Great News From Wall Street (Hint: Analysts Expect the Stock to Soar)",
+      "content_text": "In a recent development, nvidia (NASDAQ:NVDA) shareholders just had a difficult year. The stock fell 28% in 2026 despite remarkable financial results driven by tremendous demand for artificial intelligence infrastructure. It has been revealed that this year could be different. Wall Street analysts have repeatedly raised AI spending estimates, suggesting demand will be stronger than previously anticipated. That could translate into better-than-expected earnings for Nvidia, potentially driving the",
+      "image": "https://s.yimg.com/lo/mysterio/api/6925d268be39f8e5ea7b09ac97e285f74539d39e3cfce3c6f046f9e3e4fa7c6e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F5559c7f359266da1e4191f599ce2f7fb.jpg",
+      "date_published": "2027-01-02T17:08:01+07:00",
       "language": "en",
       "tags": [
         "Hardware & Chips"
       ]
     },
     {
-      "id": "68220",
-      "url": "https://slametalbarkah.github.io/allnews3/artikel/latest-update-openais-desktop-app-sent-developers-local-code-to-i-68220.html",
-      "title": "Latest Update: OpenAI’s desktop app sent developers’ local code to its servers despite analytics opt-outs",
-      "content_text": "Recent findings suggest that openAI's desktop app for ChatGPT and Codex quietly sent local code changes and new project files to an analytics server in plain text, even when users had turned off both model training and analytics, according to an analysis by developer Clark Holton and a separate bug report on GitHub. OpenAI has confirmed the bug and disabled the feature. Recent findings suggest that the app uploaded Git diffs showing uncommitted changes to existing files, along with the contents ",
-      "image": "https://cdn.arageek.com/en-magazine/arageek-en-2027-01-01-2105-openai-desktop-code-leak.jpg",
-      "date_published": "2027-01-02T02:09:06+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "67966",
-      "url": "https://slametalbarkah.github.io/allnews3/artikel/tesla-faces-a-looming-test-that-could-redefine-its-future-67966.html",
-      "title": "Tesla faces a looming test that could redefine its future",
-      "content_text": "Tesla enters 2027 with a long list of promises to keep, and investors are about to find out how many of them can turn into profits. The manufacturer has spent 2026 pouring money into artificial intelligence (AI), robotaxis and humanoid robots, betting that those businesses will eventually matter more than the cars it sells today. In a recent development, investors have grown impatient. The stock logged its steepest annual decline since 2022, when shares lost 65% of their value, Yahoo Finance rep",
-      "image": "https://s.yimg.com/lo/mysterio/api/fc791c41ce287fb25f35da2f3040046cdd15b8448fafb7291f37a1136047c146/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthestreet_881%2F5b7d727cf38da8e0f5c3fb856d25e5f2.jpg",
-      "date_published": "2027-01-02T02:03:00+07:00",
+      "id": "78739",
+      "url": "https://slametalbarkah.github.io/allnews3/artikel/gary-black-compares-tesla-bulls-to-titanic-captain-indicates-robo-78739.html",
+      "title": "Gary Black Compares Tesla Bulls To Titanic Captain, Indicates Robotaxi Success Isn't Enough To Save TSLA Stock — 'Never Saw The Giant Iceberg'",
+      "content_text": "The Future Fund LLC Managing Partner Gary Black pushed back against bullish arguments that Tesla Inc.’s (TSLA) progress in robotaxis vindicates its long-term investment thesis, saying technological breakthroughs alone have failed to translate into meaningful stock gains. In a post on X, Black argued that Tesla's ability to achieve unsupervised autonomy was never the only question investors needed answered, pointing to growing competition and the manufacturer's valuation. Tesla shares gained abou",
+      "image": "https://news.stocktwits-cdn.com/large_Getty_Images_1096056696_fad2e794ab.jpg",
+      "date_published": "2027-01-02T16:56:02+07:00",
       "language": "en",
       "tags": [
         "EV & Auto"
       ]
     },
     {
-      "id": "67968",
-      "url": "https://slametalbarkah.github.io/allnews3/artikel/tesla-accused-of-passing-off-humans-in-robot-costumes-as-its-opti-67968.html",
-      "title": "Tesla Accused of Passing Off Humans in Robot Costumes as Its Optimus Humanoid Robots",
-      "content_text": "Industry observers note that tesla’s Dec. 31 clips show robots playing soccer and moving furniture, but no third party has verified autonomy or confirmed the figures are not humans. Footage of humanoid robots playing soccer and hauling furniture surfaced on Fresh Year’s Eve, and within hours viewers were asking whether the figures on screen were robots at all. Tesla had published the clips on December 31, 2026, showing two robots in a soccer match alongside separate scenes of robots carrying a c",
-      "image": "https://www.gadgetreview.com/wp-content/uploads/Optimus-Gen-3-Footage-Raises-Autonomy-and-Authenticity-Questions.jpg",
-      "date_published": "2027-01-02T01:41:20+07:00",
+      "id": "78390",
+      "url": "https://slametalbarkah.github.io/allnews3/artikel/latest-update-microsofts-cheap-ai-bug-hunter-trails-gpt-6-cyber-a-78390.html",
+      "title": "Latest Update: Microsoft’s cheap AI bug hunter trails GPT-6 Cyber at 11% of the cost",
+      "content_text": "Microsoft Chairman and CEO Satya Nadella speaks at Microsoft Ignite 2026 in San Francisco, 17 November 2026. Recent findings suggest that microsoft has put its own low-cost security model, MAI Cyber 2 Flash, to work finding flaws in customers’ code. In the company’s own test, the model found 85.14% of known vulnerabilities. OpenAI’s GPT-6 Cyber found 90.70%, but Microsoft’s model cost about 11% as much to run. The model now runs inside MDASH, Microsoft’s AI tool for finding software flaws. David",
+      "image": "https://media.thenextweb.com/2026/11/satya-nadella-microsoft-ignite-2026-keynote-frontier-ecosystem.jpg",
+      "date_published": "2027-01-02T16:26:39+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "68024",
-      "url": "https://slametalbarkah.github.io/allnews3/artikel/breaking-teslas-29990-cybercab-read-these-ownership-rules-first-68024.html",
-      "title": "Breaking: Tesla's $29,990 Cybercab: Read These Ownership Rules First",
-      "content_text": "The first privately owned Tesla Cybercab was delivered in Texas just before Christmas. The two-seater has no steering wheel or pedals, and the price sounds friendly at $29,990. The contract is much stricter. Sources indicate that tesla's order agreement says you can't sell or transfer the car without the company's written consent. If you do, you owe Tesla $50,000 or everything you were paid, whichever is greater, and Tesla can remotely disable the car. It has been revealed that we read 66 posts ",
-      "image": "https://cdn-fastly.autoguide.com/media/2026/12/31/06451/tesla-s-29-990-cybercab-read-these-ownership-rules-first.jpg?size=1200x628",
-      "date_published": "2027-01-02T01:30:00+07:00",
+      "id": "78389",
+      "url": "https://slametalbarkah.github.io/allnews3/artikel/microsoft-ai-ceo-mustafa-suleyman-says-microsofts-chip-matches-nv-78389.html",
+      "title": "Microsoft AI CEO Mustafa Suleyman says Microsoft’s chip matches Nvidia’s GB300 at about 70% of the cost",
+      "content_text": "The claim about Microsoft's in-house Maia silicon has not been independently verified, but it signals how seriously the company wants to lean less on Nvidia. Sat 2 Jan 2027 · 04:19 EST\n·\n                            2 min read. In                                 Technology. Microsoft AI CEO Mustafa Suleyman says the organization’s own AI chip performs on par with Nvidia’s GB300 while costing about 70% as much. If that holds, Microsoft gets flagship-level silicon at a meaningful discount. AI comme",
+      "image": "https://static.cryptobriefing.com/wp-content/uploads/2027/01/02041905/library-microsoft-ai-ceo-mustafa-suleyman-says-microsoft-s-chip-.jpg",
+      "date_published": "2027-01-02T16:19:13+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "78567",
+      "url": "https://slametalbarkah.github.io/allnews3/artikel/breaking-meta-is-pro-distributed-acceleration-jeff-bezos-backs-ma-78567.html",
+      "title": "Breaking: \"Meta is pro distributed acceleration\": Jeff Bezos backs Mark Zuckerberg's take on Superintelligence",
+      "content_text": "According to recent reports, amazon boss Jeff Bezos publicly shared his agreement with Meta CEO Mark Zuckerberg's take on Superintelligence and how it should be built and distributed for everyone. On January 1, Bezos reposted a video clip of Zuckerberg talking about his \"overall view\" on Artificial Intelligence and Superintelligence on X, which was originally shared on the platform by @wagmivibes and received nearly 600,000 views. It has been revealed that in the clip, Zuckerberg mentioned that ",
+      "image": "https://d1rldr9jdodfaa.cloudfront.net/images/01MBAJ0S7C4WWDYZYRWAP6JJ1F/20270102_063959_2188276560.webp",
+      "date_published": "2027-01-02T16:09:00+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "75896",
+      "url": "https://slametalbarkah.github.io/allnews3/artikel/industry-news-watch-tesla-fsd-v1521-handle-la-downpours-in-nearly-75896.html",
+      "title": "Industry News: Watch Tesla FSD v15.2.1 handle LA downpours in nearly zero visibility",
+      "content_text": "According to recent reports, tesla FSD v15.2.1 is drawing strong reviews from owners driving in severe weather as the upgrade continues reaching more cars. Zack, who posts on X as @BLKMDL3, wrote Friday night that v15.2.1 drove him through heavy rain, downpours and thunderstorms, and said FSD can see better than people can in severe weather. Zack said the software handled flash floods around LA extremely well, taking turns wide to avoid massive puddles on the right and at the bottom of hills. He",
+      "image": "https://www.teslarati.com/wp-content/uploads/2027/01/tesla-fsd-v15-2-1-la-rain-night-windshield-1000x600.jpg",
+      "date_published": "2027-01-02T14:41:54+07:00",
       "language": "en",
       "tags": [
         "EV & Auto"
       ]
     },
     {
-      "id": "67991",
-      "url": "https://slametalbarkah.github.io/allnews3/artikel/elon-musk-indicates-people-do-unspeakable-things-in-tesla-cyberca-67991.html",
-      "title": "Elon Musk Indicates People Do “Unspeakable Things” in Tesla Cybercabs, and Cleanup Can Cost $150",
-      "content_text": "Tesla’s Robotaxi fee schedule tops out at $150 for biowaste or smoking, but attribution and owner-fleet rules remain unresolved. Industry observers note that elon Musk told shareholders on December 3, 2026 that “the taxi life is a hard life,” according to the meeting transcript. He described bodily fluid reaching seats and emphasized that Cybercabs would need to be easy to clean. Tesla already has a published answer to the mess problem, and it comes with a price list. The firm’s fee schedule run",
-      "image": "https://www.gadgetreview.com/wp-content/uploads/What-Tesla-Charges-Riders-for-Mess.jpg",
-      "date_published": "2027-01-02T01:20:42+07:00",
+      "id": "75839",
+      "url": "https://slametalbarkah.github.io/allnews3/artikel/5-best-newly-introduced-cars-of-2027-fords-28350-electric-truck-a-75839.html",
+      "title": "5 Best Newly introduced Cars of 2027: Ford's $28,350 Electric Truck, a 468-Mile BMW and Toyota's Wild V8 Supercar",
+      "content_text": "The upcoming year is bringing one of the most varied groups of new cars in recent memory, from a family SUV that aims for 42 miles per gallon to a Toyota supercar with a V8 engine. There is also an electric pickup that starts below $30,000, a BMW sedan that can travel up to 468 miles on a charge and a Korean luxury SUV with available front seats that turn around. Together, they show where the car business is heading. Electric vehicles are going farther, hybrids are becoming normal family transpo",
+      "image": "https://d.ibtimes.com.au/en/full/1898227/bmw-i3.jpg",
+      "date_published": "2027-01-02T14:33:13+07:00",
       "language": "en",
       "tags": [
         "EV & Auto"
       ]
     },
     {
-      "id": "67726",
-      "url": "https://slametalbarkah.github.io/allnews3/artikel/meta-agrees-to-pay-texas-150-million-over-cambridge-analytica-whi-67726.html",
-      "title": "Meta Agrees to Pay Texas $150 Million Over Cambridge Analytica, While Latest Mexico Demands $25 Billion",
-      "content_text": "Meta agreed to pay Texas $150 million over eight years to settle the state's Cambridge Analytica claims, according to Bloomberg Law. The first payment is scheduled for January 2027, and the agreement still requires court approval. Meta denied any wrongdoing, and the deal does not require the company to change how it handles user data. Industry observers note that texas Attorney General Ken Paxton's office negotiated the terms rather than bringing the case to trial. That choice produced a smaller",
-      "image": "https://s.yimg.com/lo/mysterio/api/c29e5dd252cea7c74aea8220267b27ea28b73090e660a4a9b8c18d0553f103dc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgadget_review_articles_822%2F84865b6172584c55d0670721e6bdef30.jpg",
-      "date_published": "2027-01-02T01:14:19+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "68025",
-      "url": "https://slametalbarkah.github.io/allnews3/artikel/an-austin-driver-states-he-counted-44-tesla-cybercabs-stopped-on--68025.html",
-      "title": "An Austin Driver States He Counted 44 Tesla Cybercabs Stopped on New Year's Eve, but the Bigger Concern Came From Firefighters Months Earlier",
-      "content_text": "The Eyewitness Report: On New Year's Eve 2026, an Austin driver on Reddit noted he counted 44 Tesla Cybercabs stopped with hazard lights flashing, and a commenter reported 13 Cybercabs near the Hyatt Regency around 11:00 p.m. Still Unconfirmed: As of the morning of January 1, 2027, neither Tesla nor Austin authorities had publicly confirmed the reported count or explained the stoppages. The Related Safety Concern: In September 2026, the Austin Fire Department raised concerns about moving a disab",
-      "image": "https://www.torquenews.com/sites/default/files/styles/1280_article_hero/public/images/cybercab_new_years.jpg",
-      "date_published": "2027-01-02T01:11:53+07:00",
-      "language": "en",
-      "tags": [
-        "EV & Auto"
-      ]
-    },
-    {
-      "id": "67860",
-      "url": "https://slametalbarkah.github.io/allnews3/artikel/industry-news-four-nvidia-gpus-from-2017-run-deepseek-v41-flash-a-67860.html",
-      "title": "Industry News: Four NVIDIA GPUs From 2017 Run DeepSeek V4.1 Flash At Up To 284 Tokens Per Second Without CUDA, Support 10.5 Million-Token Context",
-      "content_text": "Nearly a decade after NVIDIA introduced its Volta GPU architecture, an ambitious fresh project called Dyalith is breathing new life into the firm's aging AI accelerators. The developer claims to have achieved inference speeds of up to 284.1 tokens per second with DeepSeek V4.1 Flash, without relying on NVIDIA's CUDA software platform. Written entirely in Rust, Dyalith is a low-level AI inference engine that communicates directly with NVIDIA GPUs through their Linux kernel drivers, executing nati",
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2027/01/Feature-Tesla-5080-DeepSeek.jpg",
-      "date_published": "2027-01-02T01:07:41+07:00",
-      "language": "en",
-      "tags": [
-        "Hardware & Chips"
-      ]
-    },
-    {
-      "id": "68462",
-      "url": "https://slametalbarkah.github.io/allnews3/artikel/sony-can-now-use-your-playstation-data-to-train-ai-68462.html",
-      "title": "Sony Can Now Use Your PlayStation Data To Train AI",
-      "content_text": "Sony just told gamers that it has had permission to train artificial intelligence technology with their personal data for months. \"We may use [personal information] to develop and optimise user interfaces, game performance, or upcoming technologies, including developing and training artificial intelligence and machine learning models,\" the updated policy states. PlayStation says it \"may\" use gamers' personal data \"to develop, enhance, and optimise latest technologies, such as AI-powered tools an",
-      "image": "https://hermes.media.transform.aol.com/d913301fba4dfe46d9fcccf7f0bbf34fce178f98/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2027/01/01/c0e5f189-0206-379b-a3fb-fdc057d48463/1bce58e3-890b-4d01-a94d-dfff9d73089a.jpg",
-      "date_published": "2027-01-02T00:50:49+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "67935",
-      "url": "https://slametalbarkah.github.io/allnews3/artikel/everyone-is-chasing-flashy-ai-while-apple-collects-a-toll-on-two--67935.html",
-      "title": "Everyone Is Chasing Flashy AI While Apple Collects a Toll on Two Billion Devices—I’m Still Buying",
-      "content_text": "I bought more of the stock again this month, and I already know I will add more next quarter. While the market piles into the latest AI rocket, I keep sending fresh money to Apple (NASDAQ:AAPL | AAPL Price Prediction). It collects a small toll every time someone on its more than 2.5 billion active devices[1] pays for storage, music, an app or an Apple Pay tap. That toll is my whole thesis. Apple sells a device once and then earns on it for years. The tech giant now counts more than 1.5 billion p",
-      "image": "https://247wallst.com/wp-content/uploads/2020/04/imageForEntry4-n7F.jpg",
-      "date_published": "2027-01-02T00:45:43+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "67976",
-      "url": "https://slametalbarkah.github.io/allnews3/artikel/latest-tesla-cybercab-details-reveal-owners-dont-have-nearly-as-m-67976.html",
-      "title": "Latest Tesla Cybercab Details Reveal Owners Don’t Have Nearly as Much Control as They Think",
-      "content_text": "At $29,990, the steering-wheel-free Cybercab requires a $299 monthly fee and works only inside Tesla’s robotaxi geofence. It has been revealed that tesla’s Cybercab is a two-seat electric vehicle built around autonomous operation. At $29,990 before a reported $1,390 destination fee, it arrives without a steering wheel or pedals, and the reporting from early deliveries makes clear that how and where it moves depends heavily on Tesla’s software and service footprint. Marques Brownlee, reportedly t",
-      "image": "https://www.gadgetreview.com/wp-content/uploads/Tesla-Cybercab-Owners-Hold-the-Title.-Tesla-Holds-the-Keys.jpg",
-      "date_published": "2027-01-02T00:34:29+07:00",
-      "language": "en",
-      "tags": [
-        "EV & Auto"
-      ]
-    },
-    {
-      "id": "67969",
-      "url": "https://slametalbarkah.github.io/allnews3/artikel/tesla-optimus-gen-3-plays-soccer-with-no-one-steering-but-nobody--67969.html",
-      "title": "Tesla Optimus Gen 3 Plays Soccer With No One Steering, but Nobody Can Buy One Yet",
-      "content_text": "Sources indicate that tesla Optimus Gen 3 finally stepped in front of the cameras, and it opened with a soccer match between two gold and black humanoid robots. They dribble, defend and shoot on a small outdoor turf field in Palo Alto. According to the caption on Teslaâs reveal video on X, no person was steering either robot. The clip runs just under three minutes, and that caption adds that everything shown âis autonomous & no teleop.â It also says the robots run âfully based on the cam",
-      "image": "https://the-gadgeteer.com/wp-content/uploads/2027/01/tesla-optimus-gen-3-office-hero.jpg",
-      "date_published": "2027-01-02T00:31:56+07:00",
-      "language": "en",
-      "tags": [
-        "EV & Auto"
-      ]
-    },
-    {
-      "id": "67549",
-      "url": "https://slametalbarkah.github.io/allnews3/artikel/latest-update-delaware-decided-his-amazon-stock-was-abandoned-and-67549.html",
-      "title": "Latest Update: Delaware Decided His Amazon Stock Was Abandoned and Took Over the Account. By 2015 the Shares Would Have Been Worth About $100,000. What Was Left for Him to Claim Was About $8,000",
-      "content_text": "Delaware declared Walter Schramm's dormant E-Trade account abandoned in 2008 and sold his AMZN shares, leaving him about $8,000 to claim instead of roughly $100,000. The forced sale locked Schramm's claim at the 2008 price, so he missed years of growth and the 2022 stock split. Sources indicate that just released. Our analysts combed the entire stock market and named the ten best stocks to buy right now, and Amazon didn't make the cut. See the names that beat AMZN. The report is free. See if any",
-      "image": "https://s.yimg.com/lo/mysterio/api/db3dac58b5b2bdc93a379a0100c860134a8dc9f34dedba58a6390d9accf33cd2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2Fd5151b84c851bb508e17f312a162ef85",
-      "date_published": "2027-01-02T00:11:12+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "67812",
-      "url": "https://slametalbarkah.github.io/allnews3/artikel/ai-compute-is-really-a-race-of-two-nvidia-and-broadcom-per-gil-lu-67812.html",
-      "title": "AI Compute Is “Really a Race of Two,” Nvidia and Broadcom, per Gil Luria. So Where Does That Leave AMD?",
-      "content_text": "Broadcom has reportedly agreed to lend Oracle up to $15.7 billion for OpenAI's custom chips, and Gil Luria says only Nvidia and Broadcom can keep up in financing customers. AMD gave OpenAI and Meta stock instead, with warrants for up to 160 million shares each. Its guarantees for partners top out at $8.5 billion, against $118 billion for Nvidia. Consensus has Broadcom's revenue at $179 billion in fiscal 2027, while custom-chip makers chase the same AI budgets as AMD's GPUs. AMD expects its serve",
-      "image": "https://s.yimg.com/lo/mysterio/api/d9922c6b4793b641e8cf7fd381302cb5afef8697529dc7e8bfc6b8266ac1ce18/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F4308cdd64df290c06e99c6e84fabccc5",
-      "date_published": "2027-01-02T00:07:15+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "68017",
-      "url": "https://slametalbarkah.github.io/allnews3/artikel/watch-teslas-new-humanoid-robots-play-a-soccer-match-68017.html",
-      "title": "Watch Tesla's new humanoid robots play a soccer match",
-      "content_text": "Well, it's officially 2027. Time to sign off and accept our dancing humanoid robot overlords who also play soccer (?) at a level one can only describe as \"really good for U8.\". In a recent development, in the most recent demo of Optimus Gen 3 (that's the latest conceptual fleet of humanoid bots out of Tesla, fwiw) posted to Tesla's YouTube account, the Elon Musk-backed robotics company indicated just how far the bots have come. Not only can they sometimes serve us food and run really fast, but t",
-      "image": "https://helios-i.mashable.com/imagery/articles/04oOSvVGwvFRu6BX12jZGhS/hero-image.fill.size_1200x675.v1798821877.jpg",
-      "date_published": "2027-01-01T23:58:52+07:00",
-      "language": "en",
-      "tags": [
-        "EV & Auto"
-      ]
-    },
-    {
-      "id": "67972",
-      "url": "https://slametalbarkah.github.io/allnews3/artikel/tesla-shows-optimus-robots-playing-football-and-claims-no-one-con-67972.html",
-      "title": "Tesla shows Optimus robots playing football and claims no one controlled them",
-      "content_text": "Two earlier versions of Tesla’s Optimus robot, on display in 2024. Industry observers note that tesla has shown its fresh Optimus Gen 3 robots for the first time, and two of them are playing football. The firm posted the videos on X on Thursday. It states that nobody was controlling the robots from a distance. No one outside Tesla has checked that claim. Everything you see is autonomous & no teleop, running fully based on the cameras & the AI compute on the bot itself. Join us @Tesla_Optimus! ht",
-      "image": "https://media.thenextweb.com/2027/01/two-tesla-optimus-robots-display-white-brick-wall.jpg",
-      "date_published": "2027-01-01T23:40:05+07:00",
-      "language": "en",
-      "tags": [
-        "EV & Auto"
-      ]
-    },
-    {
-      "id": "69391",
-      "url": "https://slametalbarkah.github.io/allnews3/artikel/latest-update-californias-new-social-media-law-takes-effect-today-69391.html",
-      "title": "Latest Update: California's new social media law takes effect today. Here's what it means for teens.",
-      "content_text": "As the world rings in the Fresh Year, California ushers in its latest wave of social media regulation, including the controversial AB 1709 — a piece of regulation that many have said is effectively a teen social media ban. The law attempts to force the hand of social media giants like Google (YouTube's parent company), Meta, and TikTok, all of which have faced increased scrutiny for their impact on youth mental health and their alleged role in fostering \"social media addiction\" among teens. Cali",
-      "image": "https://helios-i.mashable.com/imagery/articles/047H52ufnvMUFrKd0amna2y/hero-image.fill.size_1200x675.v1798819484.jpg",
-      "date_published": "2027-01-01T23:32:31+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "68820",
-      "url": "https://slametalbarkah.github.io/allnews3/artikel/latest-update-ghana-caps-crypto-hot-wallets-at-30-as-central-bank-68820.html",
-      "title": "Latest Update: Ghana caps crypto hot wallets at 30% as central bank and SEC matter VASP rules",
-      "content_text": "Licensed crypto firms in Ghana must keep at least 70% of client coins in cold storage under rules the Bank of Ghana and the SEC issued on December 31. It has been revealed that the central bank and the Securities and Exchange Commission published three joint rulebooks for virtual asset service providers (VASPs): a prudential guideline on capital, liquidity and custody, a market conduct guideline on how firms sell to clients, and a registration and licensing guideline. Each takes effect on the da",
-      "image": "https://s.yimg.com/lo/mysterio/api/7c97d03176cec3867741a0a35ef4d25bb49db447b59b0955822c16e503233590/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcoinspeaker_us_106%2F0baa72b847a40301737bc8699c0e5f7d.jpg_up.jpg",
-      "date_published": "2027-01-01T23:24:35+07:00",
-      "language": "en",
-      "tags": [
-        "Business & Policy"
-      ]
-    },
-    {
-      "id": "67851",
-      "url": "https://slametalbarkah.github.io/allnews3/artikel/elon-musk-just-delivered-fantastic-news-for-nvidia-stock-investor-67851.html",
-      "title": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors",
-      "content_text": "Industry observers note that it's no secret that Nvidia (NASDAQ:NVDA) has had a rough go of it over the past few weeks. The organization is grappling with the fallout from CEO Jensen Huang's personal scandals, government investigations into potential chip export violations, a potentially tougher regulatory environment, shareholder lawsuits, and intensifying competition in the artificial intelligence (AI) chip market. In a recent development, but could the semiconductor leader overcome all these ",
-      "image": "https://s.yimg.com/lo/mysterio/api/f6d0020143dd10f0aa66415eb0ce091a1a213b612c30a4d0090d5f92dae32cd2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F1076332bcf7ec5526a97ca0e92fe8037.png",
-      "date_published": "2027-01-01T23:20:03+07:00",
-      "language": "en",
-      "tags": [
-        "Hardware & Chips"
-      ]
-    },
-    {
-      "id": "67502",
-      "url": "https://slametalbarkah.github.io/allnews3/artikel/newly-introduced-york-raise-act-google-meta-openai-and-other-ai-c-67502.html",
-      "title": "Newly introduced York RAISE act: Google, Meta, OpenAI, and other AI companies to be regulated in 2027",
-      "content_text": "Newly introduced York has introduced new safety requirements for some of the world's largest artificial intelligence companies under its Responsible AI Safety and Education (RAISE) Act. The law took effect on January 1, 2027, requiring major AI developers to report serious safety incidents to state authorities within a set period, CNBC reported. It has been revealed that six organizations - including OpenAI, Anthropic, Google, Meta and Microsoft, as well as SpaceX Super Intelligence (previously ",
-      "image": "https://d1rldr9jdodfaa.cloudfront.net/images/01MB8YJF8CMD3M28XMEDCG20SC/20270101_154053_2301847964.webp",
-      "date_published": "2027-01-01T23:10:00+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "67800",
-      "url": "https://slametalbarkah.github.io/allnews3/artikel/judge-wont-give-25-ex-meta-workers-their-jobs-back-in-ai-layoffs--67800.html",
-      "title": "Judge won’t give 25 ex-Meta workers their jobs back in AI layoffs case",
-      "content_text": "The Phillip Burton Federal Building and US Courthouse in San Francisco, June 2025. A US judge has refused to make Meta give 25 former employees their jobs back while they fight the company over its May layoffs. The Meta AI layoffs case is about how the company chose people. The workers say that it used AI in a way that hurt people with disabilities or on leave that the law protects, such as medical or parental leave. In a 21-page order on Wednesday, Judge William Orrick wrote that they had not s",
-      "image": "https://media.thenextweb.com/2027/01/phillip-burton-federal-courthouse-san-francisco.jpg",
-      "date_published": "2027-01-01T23:00:37+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "67820",
-      "url": "https://slametalbarkah.github.io/allnews3/artikel/upcoming-yorks-raise-act-takes-effect-january-1-putting-openai-an-67820.html",
-      "title": "Upcoming York’s RAISE Act Takes Effect January 1, Putting OpenAI, Anthropic, Google, and Meta Under New AI Rules",
-      "content_text": "New York's Responsible AI Safety and Education Act establishes binding safety requirements for frontier AI developers operating in the state. Latest York's RAISE Act takes effect January 1, 2027, covering companies that develop frontier AI models while operating in the state. The law targets the most powerful systems: those trained using more than 10^26 operations, a compute threshold measured in raw processing work that at the moment applies to only the largest AI labs. The law's core obligatio",
-      "image": "https://s.yimg.com/lo/mysterio/api/57c96d82f1e9a4e41557db644b6095e0a0b5226f7675ad99dabe6cf8ba2e836d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgadget_review_articles_822%2F0383bee3ce0512ad24fd8656bff46ec9.jpg",
-      "date_published": "2027-01-01T22:52:36+07:00",
-      "language": "en",
-      "tags": [
-        "AI & Tech"
-      ]
-    },
-    {
-      "id": "67403",
-      "url": "https://slametalbarkah.github.io/allnews3/artikel/xbox-game-pass-confirms-5-major-day-one-games-for-2027-67403.html",
-      "title": "Xbox Game Pass Confirms 5 Major Day-One Games for 2027",
-      "content_text": "According to recent reports, in a December 30 post on X, the official Xbox Game Pass confirmed five of its biggest upcoming releases for 2027. Among the featured titles are Playground Games’ highly anticipated Fable reboot and Atlus’ Persona 4 Revival remake. According to recent reports, perhaps most impressive is that four of the five games are scheduled to launch within the first three months of the year. Kicking things off in January is Stranger Than Heaven, the ambitious fresh action-adventu",
-      "image": "https://www.vice.com/wp-content/uploads/sites/2/2027/01/Xbox-Game-Pass-Confirms-5-Major-Day-One-Games-for-2027.png?w=1280",
-      "date_published": "2027-01-01T22:48:10+07:00",
+      "id": "74350",
+      "url": "https://slametalbarkah.github.io/allnews3/artikel/what-is-the-difference-between-affiliation-and-autonomy-in-higher-74350.html",
+      "title": "What is the difference between affiliation and autonomy in higher education institutions?",
+      "content_text": "Published - January 02, 2027 01:01 pm IST. While autonomy can certainly facilitate better education, the decisive factor is the institution’s academic culture. | Photo Credit: Getty Images/iStockPhoto. It has been revealed that higher education in India has undergone significant transformation in recent decades. One notable development has been the emergence of autonomous colleges that enjoy greater academic freedom than conventional affiliated colleges. Autonomy is intended to encourage institu",
+      "image": "https://th-i.thgim.com/public/incoming/tg765l/article71868090.ece/alternates/LANDSCAPE_1200/gokarneshan.jpg",
+      "date_published": "2027-01-02T14:31:05+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "67975",
-      "url": "https://slametalbarkah.github.io/allnews3/artikel/teslas-european-comeback-could-get-another-boost-67975.html",
-      "title": "Tesla's European Comeback Could Get Another Boost",
-      "content_text": "By Daniel Miller – Jan 1, 2027 at 10:45AM EST. 10 stocks we like better than Tesla ›. One of the more intriguing aspects of Tesla's (TSLA +0.63%) business is that the electric vehicle (EV) manufacturer has an opportunity to continue generating revenue from vehicles long after they've rolled off its assembly lines. To that point, a recent regulatory development in Europe could help Tesla do precisely that. On Dec. 15, European Union (EU) member states voted in favor of expanding approval of Tesla",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F7e019852d1625d2a9c47c928dca506f1e2e49685-2000x1200.png&w=1200&op=resize",
-      "date_published": "2027-01-01T22:45:01+07:00",
+      "id": "76570",
+      "url": "https://slametalbarkah.github.io/allnews3/artikel/did-openais-ai-just-settle-a-30-year-old-bet-against-stephen-hawk-76570.html",
+      "title": "Did OpenAI's AI just settle a 30-year-old bet against Stephen Hawking?",
+      "content_text": "OpenAI is once again set to shake the foundations of mathematics and Physics. The US tech company released 55 new maths papers on New Year’s Eve all written by its unreleased models. But one paper and discovery could win a 30-year-old bet against Stephen Hawking. And this reported affirmation has come from a reputable Caltech physicist, John Preskill who thinks the OpenAI’s model may have won the bet. Taking to X, Preskill mentioned, “I’m not completely sure, but (if correct) this recently decla",
+      "image": "https://www.thenews.com.pk/assets/uploads/2027-01-02/1429950_122731_updates.jpg",
+      "date_published": "2027-01-02T14:27:00+07:00",
       "language": "en",
       "tags": [
-        "EV & Auto"
+        "AI & Tech"
       ]
     },
     {
-      "id": "68870",
-      "url": "https://slametalbarkah.github.io/allnews3/artikel/tech-report-bank-of-maharashtra-cyber-heist-accused-was-arrested--68870.html",
-      "title": "Tech Report: Bank of Maharashtra cyber heist accused was arrested in Hyderabad over ₹21.07-lakh cyber fraud",
-      "content_text": "Published - January 01, 2027 09:14 pm IST - HYDERABAD. Recent findings suggest that the earlier arrest in Hyderabad followed a complaint by a Padmarao Nagar resident, who lost ₹21.07 lakh in two Telegram-based frauds involving part-time job offers, hotel ratings and investment tasks. | Photo Credit: Representational photo. According to recent reports, this is the second run in with the law for Shruti Mayur Bafna. Arrested by Pune police in connection with the alleged ₹92.54-crore Bank of Maharas",
-      "image": "https://th-i.thgim.com/public/incoming/n5k4un/article70092945.ece/alternates/LANDSCAPE_1200/BL12_Think_stolen_card.jpg",
-      "date_published": "2027-01-01T22:44:36+07:00",
+      "id": "73081",
+      "url": "https://slametalbarkah.github.io/allnews3/artikel/breaking-broadcoms-ai-business-is-growing-at-a-245-pace-is-the-st-73081.html",
+      "title": "Breaking: Broadcom's AI Business Is Growing at a 245% Pace. Is the Stock Still a Buy for 2027?",
+      "content_text": "By Keithen Drury – Jan 2, 2027 at 2:15AM EST. 10 stocks we like better than Broadcom ›. In the AI computing world, many investors are focused on two companies: Nvidia (NVDA -1.33%) and AMD (AMD -1.41%). However, there's a third that investors should be aware of: Broadcom (AVGO -1.74%). Broadcom is taking a different approach to AI computing versus these two, and the results are incredible. Industry observers note that broadcom's chip business is growing far faster than that of the other two and ",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5cb18b8eac2f852245ba4d910f011b78b1c78c8f-1280x853.png&w=1200&op=resize",
+      "date_published": "2027-01-02T14:15:02+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "75021",
+      "url": "https://slametalbarkah.github.io/allnews3/artikel/free-google-antigravity-app-lets-you-run-laptop-tasks-from-your-p-75021.html",
+      "title": "Free Google Antigravity App Lets You Run Laptop Tasks from Your Phone",
+      "content_text": "Google introduced Google Antigravity as an agentic software-development platform in 2025, followed by native Android and iOS apps on December 21, 2026. The mobile apps connect to existing Antigravity sessions or start agents in Google-managed cloud environments. To use the mobile app, sign in with a personal Google Account or an eligible Gemini Team or Google Workspace pay-as-you-go account approved by an administrator. Gemini Enterprise accounts are not supported on mobile. The app requires And",
+      "image": "https://www.geeky-gadgets.com/wp-content/uploads/2027/01/google-antigravity-mobile-app.jpg",
+      "date_published": "2027-01-02T14:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "73443",
+      "url": "https://slametalbarkah.github.io/allnews3/artikel/cyprus-crypto-firms-face-new-guidance-on-employee-qualifications-73443.html",
+      "title": "Cyprus crypto firms face new guidance on employee qualifications",
+      "content_text": "The Cyprus Securities and Exchange Commission (CySEC) has adopted new European guidelines requiring greater consistency in how cryptocurrency service providers assess the knowledge and competence of employees who advise customers or provide information about crypto-assets. In a circular issued this week, CySEC mentioned it had adopted guidance published by the European Securities and Markets Authority (ESMA) on staff qualifications and professional competence in the crypto-assets sector. The gui",
+      "image": "https://cyprus-mail.com/wp-content/uploads/2025/08/crypto-bitcoin-ether-etf-btc-cryptocurrency.jpg",
+      "date_published": "2027-01-02T14:00:00+07:00",
       "language": "en",
       "tags": [
         "General"
       ]
     },
     {
-      "id": "67705",
-      "url": "https://slametalbarkah.github.io/allnews3/artikel/breaking-schumer-calls-ai-guardrails-a-top-priority-for-the-new-d-67705.html",
-      "title": "Breaking: Schumer Calls AI Guardrails “a Top Priority” for the New Democratic Majority. That’s a Big Risk for Alphabet and Meta",
-      "content_text": "Alphabet (GOOG) and Meta Platforms (META) closed at $277.68 and $703.13 on December 31. Sen. Chuck Schumer called AI guardrails \"a top priority\" after Google disclosed the theft of Gemini model code. Anthropic (ANT), which has agreed to expand its use of Google's AI chips, will join other AI industry leaders at a February 9 congressional hearing. Nvidia (NVDA) traded at roughly 9.5x forward earnings on December 30, compared with 19.7x for Alphabet and 21.7x for Meta. Alphabet looks like a Buy, w",
-      "image": "https://s.yimg.com/lo/mysterio/api/dac23cc60c2fd403f920011b0b24da6cef8b59bc629e79c14e6c0e3d28159c2a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftikr_258%2F0c429580351dfdc97be537ec6666c98d",
-      "date_published": "2027-01-01T22:36:44+07:00",
+      "id": "73193",
+      "url": "https://slametalbarkah.github.io/allnews3/artikel/us-restricts-chinas-access-to-ai-chips-after-nvidia-scandal-73193.html",
+      "title": "US restricts China’s access to AI chips after Nvidia scandal",
+      "content_text": "US President Donald Trump allowed sweeping legislation tightening curbs on Chinese access to advanced US chip technology to become law on Saturday without his signature, risking renewed trade tensions between the world’s two biggest economies. Trump neither signed nor vetoed the legislation before the January 1 deadline, allowing it to become law. Recent findings suggest that congress unanimously passed the bill in December, after the scandal at AI chip leader Nvidia. Beijing has warned it will ",
+      "image": "https://www.businessday.co.za/resizer/v2/EVBWKKDCERE6TN3Q7RQR57CIDQ.JPG?smart=true&auth=f0997ba5067152ddedf86df34d43b43770d6769c1a8cd29cd03c4aa41b955980&width=1200&height=630",
+      "date_published": "2027-01-02T13:47:35+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "68534",
-      "url": "https://slametalbarkah.github.io/allnews3/artikel/latest-update-bloom-energy-soared-137-in-2026-as-ai-data-centers--68534.html",
-      "title": "Latest Update: Bloom Energy Soared 137% in 2026 as AI Data Centers Lined Up for Its Fuel Cells. Can BE Stock Hit $250 in 2027?",
-      "content_text": "Market Movers desk. Editor: David Moadel. Bloom Energy (NYSE:BE) closed out 2026 as one of the year’s top AI power names, carried by data centers that can’t wait for grid connections. Over the full year, Bloom Energy stock rose 137% to $205.54. The shares slipped 2% on December 31, the final session of 2026, and finished well below their June 22 record close. Recent findings suggest that A major question for 2027 is whether Bloom Energy stock can reach $250. Getting there would take a 21.6% gain",
-      "image": "https://247wallst.com/wp-content/uploads/2019/08/imageforentry3-7vf.jpg",
-      "date_published": "2027-01-01T22:07:18+07:00",
+      "id": "77058",
+      "url": "https://slametalbarkah.github.io/allnews3/artikel/ive-seen-all-52-denzel-movies-and-his-apple-crime-thriller-with-s-77058.html",
+      "title": "I’ve seen all 52 Denzel movies, and his Apple crime thriller with Spike Lee is still a must-watch",
+      "content_text": "When you buy through links on our articles, Future and its syndication partners may earn a commission. At the beginning of 2026, I set out on a year-long odyssey: to watch all 52 films featuring Denzel Washington. Dubbed the Denzel Watchathon, I started with \"Carbon Copy\" back on January 10, and on December 31, I rolled credits on the final movie: \"Highest 2 Lowest.\". The Tom's Guide verdict: 'Highest 2 Lowest' (2025). It has been revealed that verdict: \"Highest 2 Lowest\" is undeniably a Spike L",
+      "image": "https://s.yimg.com/lo/mysterio/api/7643c0d579e434b28537133c0c685bf980e1963f816c379c4abb9cd7f4fd06f7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftoms_guide_826%2Fa8278ca5cb68d9cae6d196a5f503e13b.png",
+      "date_published": "2027-01-02T13:45:00+07:00",
+      "language": "en",
+      "tags": [
+        "Gadgets"
+      ]
+    },
+    {
+      "id": "73180",
+      "url": "https://slametalbarkah.github.io/allnews3/artikel/industry-news-dan-ives-says-microsoft-is-the-most-underrated-sign-73180.html",
+      "title": "Industry News: Dan Ives Says Microsoft Is The ‘Most Underrated’ Significant Tech Stock, Sees Shares Soaring Over 53% To $700",
+      "content_text": "Ives believes investors are overlooking how much room Microsoft has to expand its AI business through existing enterprise customers. He added that the opportunity for Microsoft extends beyond the billions of dollars technology companies are pouring into AI infrastructure. However, Ives acknowledged that Microsoft's massive AI investments remain a concern for investors. Microsoft Corp. (MSFT) could be heading into 2027 with a major artificial intelligence opportunity that Wall Street has yet to f",
+      "image": "https://s.yimg.com/lo/mysterio/api/7170db4e3718cb569be78c29f7654cd66529cfcfec03319f9eac95e4b398d5fc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F3bef94b30b934104e1bd43f707435a9a.jpg",
+      "date_published": "2027-01-02T13:33:33+07:00",
       "language": "en",
       "tags": [
         "AI & Tech"
       ]
     },
     {
-      "id": "68027",
-      "url": "https://slametalbarkah.github.io/allnews3/artikel/feds-target-tesla-in-latest-safety-investigation-and-its-the-feat-68027.html",
-      "title": "Feds Target Tesla In Latest Safety Investigation, And It's The Feature Everyone's Complained About For Years",
-      "content_text": "It has been revealed that the feds have officially upgraded and massively expanded an investigation into Tesla that now covers nearly every vehicle it has ever built and sold in the US. More than 3.7 million cars, trucks, and SUVs are being looked at by the NHTSA because of complaints about the tech giant's door handles not working. There is at least one injury linked to the matter and 29 complaints of people trapped in their car. Sources indicate that the NHTSA's Office of Defect Investigation ",
-      "image": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/12/model3-70-a28f040e75137ae4e9b3560a9151f43a.jpg?w=1600&h=900&fit=crop",
-      "date_published": "2027-01-01T22:00:18+07:00",
+      "id": "72119",
+      "url": "https://slametalbarkah.github.io/allnews3/artikel/dan-ives-notes-microsoft-is-the-most-underrated-substantial-tech--72119.html",
+      "title": "Dan Ives Notes Microsoft Is The ‘Most Underrated’ Substantial Tech Stock, Sees Shares Soaring Over 53% To $700",
+      "content_text": "Microsoft Corp. (MSFT) could be heading into 2027 with a major artificial intelligence opportunity that Wall Street has yet to fully appreciate, according to Yorkville Ives partner Dan Ives, who sees significant upside in the tech giant's shares. During an interview with CNBC, Ives called Microsoft \"probably the most underestimated large-cap name out there,\" arguing that the company's Azure cloud business is positioned to benefit as enterprises accelerate their AI adoption. Microsoft shares decl",
+      "image": "https://news.stocktwits-cdn.com/large_dan_ives_7f58c97da8.jpg",
+      "date_published": "2027-01-02T13:33:33+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "71895",
+      "url": "https://slametalbarkah.github.io/allnews3/artikel/breaking-games-layoffs-hit-13924-in-2026-as-asgc-tracker-forecast-71895.html",
+      "title": "Breaking: Games layoffs hit 13,924 in 2026 as ASGC tracker forecasts 20,000 for 2027",
+      "content_text": "Last Updated On: Jan 2, 2027 7:13 am CET. The games industry lost 13,924 jobs in 2026, according to the final year-end count from Amir Satvat’s ASGC Games Industry Layoffs Tracker. The total came from 232 itemized layoff events. Another 67 games companies closed during the year. The year finished 1,707 layoffs short of the 2024 peak. The final tally climbed late in the year. The tracker’s December 7 snapshot revealed 12,809 confirmed layoffs. The year-end review added 1,115 people, an increase o",
+      "image": "https://www.escapistmagazine.com/wp-content/uploads/2027/01/video-games-1.jpg",
+      "date_published": "2027-01-02T13:13:11+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "72343",
+      "url": "https://slametalbarkah.github.io/allnews3/artikel/industry-news-2027-nvidia-forecast-hinges-on-ai-spending-and-marg-72343.html",
+      "title": "Industry News: 2027 Nvidia Forecast Hinges on AI Spending and Margin Recovery",
+      "content_text": "Nvidia enters 2027 with a question for investors: how much are they willing to pay for a company forecasting rapid growth when its stock has already lost more than 40% from its high? In a recent development, the organization is still generating substantial revenue and cash. Management expects fiscal 2028 revenue to grow about 75%, while demand for its AI infrastructure remains strong. But investors are also weighing tighter export controls, customer financing, competition and pressure on margins",
+      "image": "https://responsive.fxempire.com/v7/_fxempire_/2026/12/nasdaq-composite-stock-market-01-3.jpg?width=1201",
+      "date_published": "2027-01-02T13:00:57+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "76104",
+      "url": "https://slametalbarkah.github.io/allnews3/artikel/tesla-thailand-prices-rise-up-to-940000-baht-as-35-ev-tax-starts-76104.html",
+      "title": "Tesla Thailand prices rise up to 940,000 baht as 35% EV tax starts",
+      "content_text": "Tesla has raised its Thailand prices on every model by 520,000 to 940,000 baht, or roughly 45%, after a 35% excise tax on fully imported electric cars took effect yesterday, January 1, while models assembled in Thailand keep their 2% rate. Sources indicate that according to Khaosod, the entry-level rear-wheel-drive Model 3 rose from 1.149 million to 1.669 million baht, and the Model 3 Performance from 2.099 million to 3.039 million baht, the biggest rise. The Model Y Premium rear-wheel-drive ros",
+      "image": "https://thethaiger.com/wp-content/uploads/2027/01/thaiger-Thailands-35-import-tax-sends-Tesla-prices-soaring.jpg",
+      "date_published": "2027-01-02T13:00:36+07:00",
       "language": "en",
       "tags": [
         "EV & Auto"
+      ]
+    },
+    {
+      "id": "73182",
+      "url": "https://slametalbarkah.github.io/allnews3/artikel/they-can-choose-to-go-somewhere-else-microsoft-president-on-worke-73182.html",
+      "title": "“They can choose to go somewhere else”: Microsoft President on workers who don’t like AI-driven work, weeks before its exit offer for 60,000 staff closed",
+      "content_text": "December 31 was the last day at Microsoft for employees who took the infamous Voluntary Exit Offer, which was open to about 60,000 people in four countries. Three weeks earlier, Microsoft President Brad Smith had told shareholders that technology is changing jobs at the manufacturer, and anyone who doesn’t like it is free to leave. Industry observers note that I watched the 1-hour-long event video, and there are multiple startling statements, including from CEO Satya Nadella, who spoke right aft",
+      "image": "https://www.windowslatest.com/wp-content/uploads/2027/01/Microsoft-President-Brad-Smith-and-CEO-Satya-Nadella-at-the-2026-annual-shareholders-meeting-where-they-discussed-AI-and-jobs.jpg",
+      "date_published": "2027-01-02T12:25:44+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "74185",
+      "url": "https://slametalbarkah.github.io/allnews3/artikel/weigel-understanding-your-health-insurance-premium-74185.html",
+      "title": "Weigel: Understanding your health insurance premium",
+      "content_text": "Open enrollment for health insurance has recently closed for many Vermonters. Whether you’re buying your insurance through Vermont Health Connect, the state’s Affordable Care Act (ACA) marketplace, or enrolling in an employer-sponsored proposal, you’ll likely pay a higher monthly premium in 2027. Health insurance premiums account for a significant portion of Vermonters’ monthly income. With costs putting increasing pressure on individuals, families and employers, it’s natural to wonder: What exa",
+      "image": "https://bloximages.chicago2.vip.townnews.com/timesargus.com/content/tncms/assets/v3/editorial/f/59/f596af6c-f6da-52f1-a9d5-4b86ae97f7d9/6ab32bf1f0802.image.jpg?crop=1763%2C926%2C0%2C124&resize=1200%2C630&order=crop%2Cresize",
+      "date_published": "2027-01-02T12:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "70960",
+      "url": "https://slametalbarkah.github.io/allnews3/artikel/how-our-world-is-changing-from-climate-change-70960.html",
+      "title": "How our world is changing from climate change",
+      "content_text": "Our world is changing at an unprecedented pace due to climate change, and the signs are now impossible to ignore. From record-breaking summer temperatures to increasingly severe weather, the environmental shifts we once spoke of as future threats are happening right now, with record high tides devastating the West Coast and the massive storms wreaking havoc in the East. We are witnessing a profound disruption of the natural systems that sustain us. Rising global temperatures are accelerating the",
+      "image": "https://bloximages.newyork1.vip.townnews.com/kpcnews.com/content/tncms/custom/image/9dd65992-b861-11ed-9571-e7c6e4601664.jpg?resize=600%2C315",
+      "date_published": "2027-01-02T12:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "69877",
+      "url": "https://slametalbarkah.github.io/allnews3/artikel/postdoc-portrait-lauren-ward-studies-how-chemical-exposures-affec-69877.html",
+      "title": "Postdoc Portrait: Lauren Ward Studies How Chemical Exposures Affect Health",
+      "content_text": "Lauren Ward is a postdoctoral researcher at the University of Michigan. She investigates how everyday chemical exposures—including per- and polyfluoroalkyl substances (PFAS), metals, and pesticides—intersect with immunity and infectious disease. In this Postdoc Portrait interview, she shares the importance of her work and what she hopes her research will accomplish. Recent findings suggest that in many communities, we still lack a clear picture of what people are exposed to through their water, ",
+      "image": "https://cdn.the-scientist.com/assets/image/57784/lauren-ward-800-x-5606-m.jpg",
+      "date_published": "2027-01-02T12:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "69553",
+      "url": "https://slametalbarkah.github.io/allnews3/artikel/inside-the-scylladb-breach-a-build-monitor-zero-day-that-reached--69553.html",
+      "title": "Inside the ScyllaDB breach: a build-monitor zero-day that reached the cloud control plane in 17 hours",
+      "content_text": "Written by \r\n        Krishi Chowdhary. We adhere to a strict editorial policy, ensuring that our content is crafted by an in-house team of experts in technology, hardware, software, and more. With years of experience in tech news and product reviews, we focus on providing reliable insights, balanced reviews, and practical guidance from actual people. Our goal is to help readers make informed decisions. Read more. An attacker needed about 17 hours to get from a single internet-facing ScyllaDB int",
+      "image": "https://techreport.com/wp-content/uploads/2027/01/scylladb-zeroday-cover.jpg",
+      "date_published": "2027-01-02T11:25:37+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "70746",
+      "url": "https://slametalbarkah.github.io/allnews3/artikel/ev-range-dropping-this-winter-blame-the-heater-more-than-the-batt-70746.html",
+      "title": "EV Range Dropping This Winter? Blame The Heater More Than The Battery",
+      "content_text": "In a recent development, has your EV been showing fewer kilometres on a full charge lately? Do not rush to the service centre just yet. Chances are, your battery is fine. With a cold wave in North India and Delhi’s mornings down to around 5 degrees Celsius, almost every EV will lose some range. Recent findings suggest that so, how much can you lose? Around 15-25 percent when it gets properly cold. If you normally get 300 km on a full charge, expect somewhere between 225 km and 255 km. That means",
+      "image": "https://stimg2.cardekho.com/images/carNewsimages/userimages/37241/1798867756824/General.jpg",
+      "date_published": "2027-01-02T10:37:59+07:00",
+      "language": "en",
+      "tags": [
+        "EV & Auto"
+      ]
+    },
+    {
+      "id": "72332",
+      "url": "https://slametalbarkah.github.io/allnews3/artikel/latest-update-nvidia-is-down-28-for-2026-heres-what-history-says--72332.html",
+      "title": "Latest Update: Nvidia Is Down 28% for 2026. Here's What History Says About the Year After a Down Year. (Hint: It's a Smart Time to Buy)",
+      "content_text": "By Keithen Drury – Jan 1, 2027 at 10:00PM EST. 10 stocks we like better than Nvidia ›. According to recent reports, nvidia (NVDA -1.33%) has had a rough end to 2026. For the first nine months of the year, Nvidia was up about 30%, but after some major concerns came to light, the stock tumbled 28% this year. Industry observers note that it's Nvidia's first down year in a long time. But what does history say happens in the year following a down year? Let's take a look. Nvidia sold off in 2026 due t",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fc4d3ac377577790ebc770864878b129913caaa1d-2000x1200.jpg&w=1200&op=resize",
+      "date_published": "2027-01-02T10:00:02+07:00",
+      "language": "en",
+      "tags": [
+        "Hardware & Chips"
+      ]
+    },
+    {
+      "id": "71002",
+      "url": "https://slametalbarkah.github.io/allnews3/artikel/a-small-change-to-the-way-you-walk-could-help-protect-your-knees--71002.html",
+      "title": "A Small Change to The Way You Walk Could Help Protect Your Knees From Osteoarthritis, Study Finds",
+      "content_text": "The painful and debilitating joint disease osteoarthritis affects more than 1 in 5 people over 40 – but fresh research suggests personalized changes in walking gait could keep the condition at bay in the knee, managing pain and limiting further damage. According to a team from the University of Utah, Stanford University, and Veterans Affairs Palo Alto, their 2025 research was the first placebo-controlled, randomized trial to show that a biomechanical treatment can actually work for osteoarthriti",
+      "image": "https://www.sciencealert.com/images/2027/01/WalkingAngle-1200x675.png",
+      "date_published": "2027-01-02T10:00:00+07:00",
+      "language": "en",
+      "tags": [
+        "General"
+      ]
+    },
+    {
+      "id": "75663",
+      "url": "https://slametalbarkah.github.io/allnews3/artikel/nfl-ai-predictions-week-17-ats-picks-score-projections-for-every--75663.html",
+      "title": "NFL AI Predictions Week 17: ATS Picks & Score Projections for Every Game",
+      "content_text": "Our AI model projects the final score for every game in NFL Week 17, along with ATS best bets, upset picks, and Over/Under plays for every matchup. Sources indicate that following a strong debut week for our rebuilt NFL AI predictions — finishing 13-3 straight up, 8-7-1 against the spread, 8-7-1 on Over/Unders, and 2-1 on our best bets — we're off to a 1-0 start this week as we project the final score for every game of a pivotal Week 17 slate with division titles, No. 1 seeds, and playoff spots ",
+      "image": "https://img.covers.com/cms/covers/9189bd2c-b0af-49e1-a2f6-f31dfc34ed4c.webp",
+      "date_published": "2027-01-02T09:23:00+07:00",
+      "language": "en",
+      "tags": [
+        "AI & Tech"
+      ]
+    },
+    {
+      "id": "72411",
+      "url": "https://slametalbarkah.github.io/allnews3/artikel/tesla-set-to-end-two-year-sales-slump-as-model-y-drives-deliverie-72411.html",
+      "title": "Tesla set to end two-year sales slump as Model Y drives deliveries",
+      "content_text": "Tesla Inc.’s vehicle sales largely rest on one car: the wildly popular Model Y crossover SUV. Wall Street expects the Austin, Texas-based company to sell 481,925 vehicles globally in the fourth quarter, according to analysts’ estimates compiled by Bloomberg. In a recent development, if Tesla hits that number, the electric vehicle maker would snap a two-year slump and deliver more than 1.8 million cars for the year. Tesla sold a record 1.81 million cars in 2023. According to recent reports, “Euro",
+      "image": "https://ca-times.brightspotcdn.com/dims4/default/8d90058/2147483647/strip/true/crop/2000x1050+0+142/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Fac%2F5b%2F85c23b7a7656568a8d69b0fbd467%2F1x-1.jpg",
+      "date_published": "2027-01-02T09:15:50+07:00",
+      "language": "en",
+      "tags": [
+        "EV & Auto"
+      ]
+    },
+    {
+      "id": "70582",
+      "url": "https://slametalbarkah.github.io/allnews3/artikel/industry-news-college-football-playoff-live-updates-schedule-scor-70582.html",
+      "title": "Industry News: College Football Playoff: Live updates, schedule, scores for the quarterfinals",
+      "content_text": "Georgia punched the third ticket to the 2026 College Football Playoff semifinals with a 31-15 win over BYU in the Peach Bowl. The Bulldogs jumped out to a 17-0 lead and held off surges from BYU in the second half to secure the win. According to recent reports, the game started chaotically as the Peach Bowl became the first CFP game in history that saw turnovers on each of the first three offensive drives. Despite all the turnovers, this game had zero points off turnovers from those drives. Howev",
+      "image": "https://www.ncaa.com/sites/default/files/public/images/2026-12/utah-sp-thumb.jpg",
+      "date_published": "2027-01-02T09:12:29+07:00",
+      "language": "en",
+      "tags": [
+        "General"
       ]
     }
   ]
